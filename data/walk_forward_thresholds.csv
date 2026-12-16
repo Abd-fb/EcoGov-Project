@@ -1,0 +1,9 @@
+Model,Target,Evaluation_Year,Selected_Threshold,Fixed_Threshold,OOF_Observations,OOF_Positive_Observations
+Stagflation,Stagflation,2018,0.47506300042055893,0.47,224,26
+Stagflation,Stagflation,2019,0.47506300042055893,0.47,280,32
+Stagflation,Stagflation,2020,0.47506300042055893,0.47,336,43
+Stagflation,Stagflation,2021,0.47506300042055893,0.47,392,45
+Growth Slowdown,Growth_Slowdown,2018,0.587079064939085,0.3,224,40
+Growth Slowdown,Growth_Slowdown,2019,0.5087817883062655,0.3,280,50
+Growth Slowdown,Growth_Slowdown,2020,0.30563041068406754,0.3,336,101
+Growth Slowdown,Growth_Slowdown,2021,0.30563041068406754,0.3,392,104

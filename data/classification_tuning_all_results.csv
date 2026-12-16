@@ -1,0 +1,55 @@
+Target,Model,Feature_Set,Configuration,CV_PR_AUC,CV_ROC_AUC,OOF_F1,OOF_Threshold
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 1.0, ""class_weight"": null}",0.5143166216711302,0.719483224631966,0.4803921568627451,0.30000000000000004
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 1.0, ""class_weight"": ""balanced""}",0.5138879097062635,0.7186061152252928,0.48936170212765956,0.30000000000000004
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 1.0, ""class_weight"": {""0"": 1, ""1"": 1.5}}",0.5133860208749356,0.7186603042881186,0.48257372654155495,0.21000000000000002
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 0.1, ""class_weight"": ""balanced""}",0.5118115323339041,0.6937161512153076,0.47232472324723246,0.45000000000000007
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 1.0, ""class_weight"": {""0"": 1, ""1"": 2}}",0.5103983801080696,0.7191177381638634,0.4823848238482385,0.25000000000000006
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 0.1, ""class_weight"": {""0"": 1, ""1"": 2}}",0.5092774622700198,0.6977174873374876,0.48507462686567165,0.39000000000000007
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 0.1, ""class_weight"": null}",0.5052459864699803,0.6934381342223352,0.46886446886446886,0.25000000000000006
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 0.1, ""class_weight"": {""0"": 1, ""1"": 1.5}}",0.5039189863481149,0.6965139414133129,0.4825174825174825,0.32000000000000006
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 10.0, ""class_weight"": null}",0.5008681519856006,0.7053240463642345,0.48760330578512395,0.24000000000000005
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 10.0, ""class_weight"": {""0"": 1, ""1"": 1.5}}",0.49660085265856474,0.7053742322172866,0.49612403100775193,0.28
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 10.0, ""class_weight"": {""0"": 1, ""1"": 2}}",0.4946528695727033,0.7033683809432789,0.490272373540856,0.33
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 10.0, ""class_weight"": ""balanced""}",0.49141146342737735,0.7048014106482507,0.488,0.4000000000000001
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 0.01, ""class_weight"": {""0"": 1, ""1"": 2}}",0.46957072582147386,0.6643749594389694,0.4424778761061947,0.43000000000000005
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 0.01, ""class_weight"": ""balanced""}",0.4639722572448647,0.6604301682158931,0.44954128440366975,0.49000000000000005
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 0.01, ""class_weight"": {""0"": 1, ""1"": 1.5}}",0.463571801756139,0.6614069419632592,0.4218181818181818,0.35000000000000003
+Growth_Slowdown,Logistic Regression,Original_11,"{""C"": 0.01, ""class_weight"": null}",0.45806987030529867,0.6570860030923673,0.42857142857142855,0.28
+Growth_Slowdown,XGBoost,Original_11,"{""n_estimators"": 200, ""max_depth"": 3, ""learning_rate"": 0.03, ""subsample"": 0.8, ""colsample_bytree"": 0.8, ""reg_lambda"": 2, ""min_child_weight"": 1, ""scale_pos_weight"": 3}",0.5334619588464468,0.7094510969904441,0.5092592592592593,0.4800000000000001
+Growth_Slowdown,XGBoost,Original_11,"{""n_estimators"": 200, ""max_depth"": 3, ""learning_rate"": 0.03, ""subsample"": 0.8, ""colsample_bytree"": 0.8, ""reg_lambda"": 2, ""min_child_weight"": 1, ""scale_pos_weight"": 1}",0.5325996945472397,0.6990496346198453,0.5065502183406113,0.25000000000000006
+Growth_Slowdown,XGBoost,Original_11,"{""n_estimators"": 200, ""max_depth"": 2, ""learning_rate"": 0.03, ""subsample"": 0.8, ""colsample_bytree"": 0.8, ""reg_lambda"": 2, ""min_child_weight"": 1, ""scale_pos_weight"": 1}",0.5311124329785465,0.6817235849177554,0.5133689839572193,0.31000000000000005
+Growth_Slowdown,XGBoost,Original_11,"{""n_estimators"": 200, ""max_depth"": 2, ""learning_rate"": 0.03, ""subsample"": 0.8, ""colsample_bytree"": 0.8, ""reg_lambda"": 2, ""min_child_weight"": 1, ""scale_pos_weight"": 3}",0.5288850229952818,0.6954667339992504,0.4857142857142857,0.45000000000000007
+Growth_Slowdown,XGBoost,Original_11,"{""n_estimators"": 200, ""max_depth"": 2, ""learning_rate"": 0.03, ""subsample"": 0.8, ""colsample_bytree"": 0.8, ""reg_lambda"": 2, ""min_child_weight"": 1, ""scale_pos_weight"": 2}",0.5277883947719508,0.6893261323947084,0.4942528735632184,0.4800000000000001
+Growth_Slowdown,XGBoost,Original_11,"{""n_estimators"": 200, ""max_depth"": 3, ""learning_rate"": 0.03, ""subsample"": 0.8, ""colsample_bytree"": 0.8, ""reg_lambda"": 2, ""min_child_weight"": 1, ""scale_pos_weight"": 2}",0.5239921468786829,0.7002460520213529,0.49162011173184356,0.4600000000000001
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 0.1, ""class_weight"": ""balanced""}",0.32422602302965164,0.7443157394005753,0.3850267379679144,0.5300000000000001
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 1.0, ""class_weight"": ""balanced""}",0.3231318975163905,0.713541801100822,0.4056603773584906,0.4700000000000001
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 0.1, ""class_weight"": {""0"": 1, ""1"": 3}}",0.3221672644972094,0.7415183684469564,0.3956043956043956,0.4000000000000001
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 0.1, ""class_weight"": {""0"": 1, ""1"": 2}}",0.317893436764336,0.743477076981681,0.3804878048780488,0.30000000000000004
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 10.0, ""class_weight"": ""balanced""}",0.31350463183517374,0.6841803769267739,0.375,0.4000000000000001
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 0.1, ""class_weight"": null}",0.31192406915426973,0.7410948242445438,0.36752136752136755,0.17000000000000004
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 1.0, ""class_weight"": {""0"": 1, ""1"": 3}}",0.3076454666631042,0.7101595013550963,0.4,0.34
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 1.0, ""class_weight"": {""0"": 1, ""1"": 2}}",0.30613732103066477,0.7116874105796037,0.39631336405529954,0.26000000000000006
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 10.0, ""class_weight"": {""0"": 1, ""1"": 3}}",0.30048726268158127,0.6803796978521527,0.36893203883495146,0.28
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 1.0, ""class_weight"": null}",0.299635750367838,0.7204513235028139,0.3867403314917127,0.19
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 10.0, ""class_weight"": null}",0.29530135636703797,0.6866223285475931,0.37623762376237624,0.14
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 10.0, ""class_weight"": {""0"": 1, ""1"": 2}}",0.29436532487025946,0.6828180024044345,0.3711340206185567,0.23000000000000004
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 0.01, ""class_weight"": {""0"": 1, ""1"": 3}}",0.28590041936281435,0.715133501500343,0.3492063492063492,0.37000000000000005
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 0.01, ""class_weight"": ""balanced""}",0.2826773996164103,0.7085820047191304,0.34615384615384615,0.5200000000000001
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 0.01, ""class_weight"": {""0"": 1, ""1"": 2}}",0.2820056476469823,0.7084413070885482,0.3448275862068966,0.29000000000000004
+Stagflation,Logistic Regression,Expanded_18,"{""C"": 0.01, ""class_weight"": null}",0.2729060479980146,0.6938805341193308,0.33220338983050846,0.16000000000000003
+Stagflation,Logistic Regression,Original_11,"{""C"": 0.1, ""class_weight"": {""0"": 1, ""1"": 2}}",0.3081358945033579,0.7272431032676346,0.375,0.28
+Stagflation,Logistic Regression,Original_11,"{""C"": 0.1, ""class_weight"": {""0"": 1, ""1"": 3}}",0.3070789343342337,0.7300521714382986,0.37130801687763715,0.35000000000000003
+Stagflation,Logistic Regression,Original_11,"{""C"": 0.1, ""class_weight"": ""balanced""}",0.30688996084629555,0.7359219309347274,0.38222222222222224,0.49000000000000005
+Stagflation,Logistic Regression,Original_11,"{""C"": 10.0, ""class_weight"": {""0"": 1, ""1"": 3}}",0.30205361411764503,0.6914191907329824,0.375,0.39000000000000007
+Stagflation,Logistic Regression,Original_11,"{""C"": 0.1, ""class_weight"": null}",0.30052525238451205,0.7193470972514604,0.35714285714285715,0.17000000000000004
+Stagflation,Logistic Regression,Original_11,"{""C"": 10.0, ""class_weight"": ""balanced""}",0.29818670210170256,0.6892728453645253,0.3875,0.5200000000000001
+Stagflation,Logistic Regression,Original_11,"{""C"": 10.0, ""class_weight"": {""0"": 1, ""1"": 2}}",0.297955810857782,0.6902013285910745,0.3670886075949367,0.32000000000000006
+Stagflation,Logistic Regression,Original_11,"{""C"": 1.0, ""class_weight"": ""balanced""}",0.2966439838697502,0.711042126633852,0.38009049773755654,0.4600000000000001
+Stagflation,Logistic Regression,Original_11,"{""C"": 1.0, ""class_weight"": {""0"": 1, ""1"": 2}}",0.29092637978022295,0.7010703372799731,0.36936936936936937,0.25000000000000006
+Stagflation,Logistic Regression,Original_11,"{""C"": 1.0, ""class_weight"": {""0"": 1, ""1"": 3}}",0.2906075053574442,0.7000672850175245,0.37333333333333335,0.32000000000000006
+Stagflation,Logistic Regression,Original_11,"{""C"": 0.01, ""class_weight"": {""0"": 1, ""1"": 3}}",0.2898993307853795,0.7022901002919274,0.3435114503816794,0.36000000000000004
+Stagflation,Logistic Regression,Original_11,"{""C"": 0.01, ""class_weight"": ""balanced""}",0.28921917458377866,0.6999144406105173,0.34686346863468637,0.49000000000000005
+Stagflation,Logistic Regression,Original_11,"{""C"": 1.0, ""class_weight"": null}",0.2884983195647266,0.7024468693089541,0.35833333333333334,0.14
+Stagflation,Logistic Regression,Original_11,"{""C"": 10.0, ""class_weight"": null}",0.28804986205697913,0.6879305564614201,0.36036036036036034,0.12000000000000001
+Stagflation,Logistic Regression,Original_11,"{""C"": 0.01, ""class_weight"": {""0"": 1, ""1"": 2}}",0.28745249232149117,0.6951832863710017,0.33217993079584773,0.27
+Stagflation,Logistic Regression,Original_11,"{""C"": 0.01, ""class_weight"": null}",0.2806612473346485,0.6841624451450825,0.3274021352313167,0.16000000000000003

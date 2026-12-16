@@ -1,0 +1,17 @@
+Target,Feature_Set,Model,Threshold
+Stagflation,Original_11,Logistic Regression,0.4600000000000001
+Stagflation,Original_11,Random Forest,0.22000000000000003
+Stagflation,Original_11,XGBoost,0.11000000000000001
+Stagflation,Original_11,SVM,0.16000000000000003
+Stagflation,Expanded_18,Logistic Regression,0.4700000000000001
+Stagflation,Expanded_18,Random Forest,0.26000000000000006
+Stagflation,Expanded_18,XGBoost,0.11000000000000001
+Stagflation,Expanded_18,SVM,0.16000000000000003
+Growth_Slowdown,Original_11,Logistic Regression,0.30000000000000004
+Growth_Slowdown,Original_11,Random Forest,0.4100000000000001
+Growth_Slowdown,Original_11,XGBoost,0.25000000000000006
+Growth_Slowdown,Original_11,SVM,0.21000000000000002
+Growth_Slowdown,Expanded_18,Logistic Regression,0.45000000000000007
+Growth_Slowdown,Expanded_18,Random Forest,0.38000000000000006
+Growth_Slowdown,Expanded_18,XGBoost,0.36000000000000004
+Growth_Slowdown,Expanded_18,SVM,0.26000000000000006

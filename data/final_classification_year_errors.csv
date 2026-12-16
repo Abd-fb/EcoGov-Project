@@ -1,0 +1,7 @@
+Year,Observations,Actual_Positive,Predicted_Positive,True_Positive,False_Positive,False_Negative,True_Negative,Task
+2022,56,4,14,1,13,3,39,Stagflation
+2023,56,9,21,7,14,2,33,Stagflation
+2024,56,4,22,2,20,2,32,Stagflation
+2022,56,21,45,19,26,2,9,Growth_Slowdown
+2023,56,8,29,6,23,2,25,Growth_Slowdown
+2024,56,3,29,3,26,0,27,Growth_Slowdown

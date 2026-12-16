@@ -1,0 +1,113 @@
+Country,Observations,Actual_Positive,Predicted_Positive,True_Positive,False_Positive,False_Negative,True_Negative,Task
+Albania,3,0,0,0,0,0,3,Stagflation
+Argentina,3,1,3,1,2,0,0,Stagflation
+Azerbaijan,3,0,0,0,0,0,3,Stagflation
+Bahrain,3,0,2,0,2,0,1,Stagflation
+Bangladesh,3,2,0,0,0,2,1,Stagflation
+Bhutan,3,0,1,0,1,0,2,Stagflation
+Brazil,3,0,0,0,0,0,3,Stagflation
+Brunei Darussalam,3,0,3,0,3,0,0,Stagflation
+Cambodia,3,0,0,0,0,0,3,Stagflation
+China,3,0,3,0,3,0,0,Stagflation
+Colombia,3,1,2,1,1,0,1,Stagflation
+"Egypt, Arab Rep.",3,2,2,1,1,1,0,Stagflation
+Ethiopia,3,0,1,0,1,0,2,Stagflation
+Fiji,3,0,1,0,1,0,2,Stagflation
+Ghana,3,0,0,0,0,0,3,Stagflation
+India,3,0,2,0,2,0,1,Stagflation
+Indonesia,3,0,0,0,0,0,3,Stagflation
+"Iran, Islamic Rep.",3,1,0,0,0,1,2,Stagflation
+Iraq,3,0,0,0,0,0,3,Stagflation
+Jamaica,3,0,2,0,2,0,1,Stagflation
+Jordan,3,0,3,0,3,0,0,Stagflation
+Kazakhstan,3,0,0,0,0,0,3,Stagflation
+Kenya,3,0,0,0,0,0,3,Stagflation
+Kuwait,3,0,2,0,2,0,1,Stagflation
+Kyrgyz Republic,3,0,0,0,0,0,3,Stagflation
+Lao PDR,3,0,0,0,0,0,3,Stagflation
+Lebanon,3,1,2,1,1,0,1,Stagflation
+Malaysia,3,0,0,0,0,0,3,Stagflation
+Maldives,3,0,2,0,2,0,1,Stagflation
+Mexico,3,0,0,0,0,0,3,Stagflation
+Moldova,3,1,0,0,0,1,2,Stagflation
+Mongolia,3,0,0,0,0,0,3,Stagflation
+Morocco,3,0,0,0,0,0,3,Stagflation
+Myanmar,3,0,0,0,0,0,3,Stagflation
+Nepal,3,0,3,0,3,0,0,Stagflation
+Nigeria,3,0,2,0,2,0,1,Stagflation
+Oman,3,0,0,0,0,0,3,Stagflation
+Pakistan,3,1,3,1,2,0,0,Stagflation
+Papua New Guinea,3,0,0,0,0,0,3,Stagflation
+Philippines,3,0,0,0,0,0,3,Stagflation
+Qatar,3,0,0,0,0,0,3,Stagflation
+Samoa,3,0,0,0,0,0,3,Stagflation
+Senegal,3,0,3,0,3,0,0,Stagflation
+Serbia,3,0,0,0,0,0,3,Stagflation
+South Africa,3,0,3,0,3,0,0,Stagflation
+Syrian Arab Republic,3,3,3,3,0,0,0,Stagflation
+Tajikistan,3,0,0,0,0,0,3,Stagflation
+Tanzania,3,0,0,0,0,0,3,Stagflation
+Thailand,3,0,0,0,0,0,3,Stagflation
+Tonga,3,0,0,0,0,0,3,Stagflation
+Tunisia,3,0,2,0,2,0,1,Stagflation
+Turkiye,3,0,2,0,2,0,1,Stagflation
+Ukraine,3,0,1,0,1,0,2,Stagflation
+Viet Nam,3,0,0,0,0,0,3,Stagflation
+West Bank and Gaza,3,2,1,0,1,2,0,Stagflation
+"Yemen, Rep.",3,2,3,2,1,0,0,Stagflation
+Albania,3,0,1,0,1,0,2,Growth_Slowdown
+Argentina,3,1,3,1,2,0,0,Growth_Slowdown
+Azerbaijan,3,2,2,2,0,0,1,Growth_Slowdown
+Bahrain,3,1,3,1,2,0,0,Growth_Slowdown
+Bangladesh,3,0,0,0,0,0,3,Growth_Slowdown
+Bhutan,3,0,3,0,3,0,0,Growth_Slowdown
+Brazil,3,0,3,0,3,0,0,Growth_Slowdown
+Brunei Darussalam,3,1,3,1,2,0,0,Growth_Slowdown
+Cambodia,3,0,1,0,1,0,2,Growth_Slowdown
+China,3,0,0,0,0,0,3,Growth_Slowdown
+Colombia,3,1,1,1,0,0,2,Growth_Slowdown
+"Egypt, Arab Rep.",3,1,2,1,1,0,1,Growth_Slowdown
+Ethiopia,3,0,1,0,1,0,2,Growth_Slowdown
+Fiji,3,2,3,2,1,0,0,Growth_Slowdown
+Ghana,3,0,3,0,3,0,0,Growth_Slowdown
+India,3,0,3,0,3,0,0,Growth_Slowdown
+Indonesia,3,0,0,0,0,0,3,Growth_Slowdown
+"Iran, Islamic Rep.",3,1,3,1,2,0,0,Growth_Slowdown
+Iraq,3,2,1,1,0,1,1,Growth_Slowdown
+Jamaica,3,2,2,2,0,0,1,Growth_Slowdown
+Jordan,3,0,1,0,1,0,2,Growth_Slowdown
+Kazakhstan,3,0,3,0,3,0,0,Growth_Slowdown
+Kenya,3,0,2,0,2,0,1,Growth_Slowdown
+Kuwait,3,1,1,1,0,0,2,Growth_Slowdown
+Kyrgyz Republic,3,0,3,0,3,0,0,Growth_Slowdown
+Lao PDR,3,0,0,0,0,0,3,Growth_Slowdown
+Lebanon,3,1,2,1,1,0,1,Growth_Slowdown
+Malaysia,3,1,2,1,1,0,1,Growth_Slowdown
+Maldives,3,1,1,1,0,0,2,Growth_Slowdown
+Mexico,3,0,3,0,3,0,0,Growth_Slowdown
+Moldova,3,0,0,0,0,0,3,Growth_Slowdown
+Mongolia,3,1,3,1,2,0,0,Growth_Slowdown
+Morocco,3,0,3,0,3,0,0,Growth_Slowdown
+Myanmar,3,1,0,0,0,1,2,Growth_Slowdown
+Nepal,3,1,1,1,0,0,2,Growth_Slowdown
+Nigeria,3,0,3,0,3,0,0,Growth_Slowdown
+Oman,3,1,2,1,1,0,1,Growth_Slowdown
+Pakistan,3,1,1,1,0,0,2,Growth_Slowdown
+Papua New Guinea,3,0,3,0,3,0,0,Growth_Slowdown
+Philippines,3,1,3,1,2,0,0,Growth_Slowdown
+Qatar,3,1,1,1,0,0,2,Growth_Slowdown
+Samoa,3,1,3,1,2,0,0,Growth_Slowdown
+Senegal,3,0,2,0,2,0,1,Growth_Slowdown
+Serbia,3,0,3,0,3,0,0,Growth_Slowdown
+South Africa,3,0,1,0,1,0,2,Growth_Slowdown
+Syrian Arab Republic,3,1,1,1,0,0,2,Growth_Slowdown
+Tajikistan,3,0,3,0,3,0,0,Growth_Slowdown
+Tanzania,3,0,0,0,0,0,3,Growth_Slowdown
+Thailand,3,0,3,0,3,0,0,Growth_Slowdown
+Tonga,3,0,2,0,2,0,1,Growth_Slowdown
+Tunisia,3,1,3,1,2,0,0,Growth_Slowdown
+Turkiye,3,0,3,0,3,0,0,Growth_Slowdown
+Ukraine,3,1,2,1,1,0,1,Growth_Slowdown
+Viet Nam,3,1,0,0,0,1,2,Growth_Slowdown
+West Bank and Gaza,3,2,1,1,0,1,1,Growth_Slowdown
+"Yemen, Rep.",3,0,0,0,0,0,3,Growth_Slowdown

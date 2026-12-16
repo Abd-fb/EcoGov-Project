@@ -1,0 +1,5 @@
+Model,Target,Feature_Set,Threshold,C,Training_Observations,Test_Observations,Features,Accuracy,Precision,Recall,F1,ROC_AUC,PR_AUC,True_Negatives,False_Positives,False_Negatives,True_Positives
+Stagflation,Stagflation,Expanded_18,0.47,1.0,1008,168,74,0.7083333333333334,0.16666666666666666,0.47058823529411764,0.24615384615384617,0.7304246201791975,0.36643457031239324,111,40,9,8
+Stagflation,Stagflation,Expanded_18,Majority baseline,N/A,1008,168,0,0.8988095238095238,0.0,0.0,0.0,0.5,0.10119047619047619,151,0,17,0
+Growth Slowdown,Growth_Slowdown,Original_11,0.3,1.0,1008,168,67,0.4642857142857143,0.25833333333333336,0.96875,0.40789473684210525,0.813189338235294,0.5743989694700039,47,89,1,31
+Growth Slowdown,Growth_Slowdown,Original_11,Majority baseline,N/A,1008,168,0,0.8095238095238095,0.0,0.0,0.0,0.5,0.19047619047619047,136,0,32,0

@@ -1,0 +1,3 @@
+Task,Observations,Actual_Positive,Predicted_Positive,True_Positive,False_Positive,False_Negative,True_Negative
+Stagflation,168,17,57,10,47,7,104
+Growth_Slowdown,168,32,103,28,75,4,61

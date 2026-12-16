@@ -1,0 +1,1345 @@
+Country,Year,Stagflation,Model,Predicted_Probability,Growth_Slowdown
+Albania,2018,0.0,Stag_Original_Logistic,0.27258613711936486,
+Albania,2019,0.0,Stag_Original_Logistic,0.3097440801457881,
+Albania,2020,0.0,Stag_Original_Logistic,0.4735321826123715,
+Albania,2021,0.0,Stag_Original_Logistic,0.18127153491983752,
+Argentina,2018,1.0,Stag_Original_Logistic,0.739054393113479,
+Argentina,2019,1.0,Stag_Original_Logistic,0.9224583276266446,
+Argentina,2020,0.0,Stag_Original_Logistic,0.8194569845081697,
+Argentina,2021,0.0,Stag_Original_Logistic,0.5266846288985975,
+Azerbaijan,2018,0.0,Stag_Original_Logistic,0.11833986643610078,
+Azerbaijan,2019,0.0,Stag_Original_Logistic,0.1602245465585354,
+Azerbaijan,2020,0.0,Stag_Original_Logistic,0.26813827324601264,
+Azerbaijan,2021,0.0,Stag_Original_Logistic,0.14524276848049922,
+Bahrain,2018,0.0,Stag_Original_Logistic,0.738008643152878,
+Bahrain,2019,0.0,Stag_Original_Logistic,0.7272148009444913,
+Bahrain,2020,0.0,Stag_Original_Logistic,0.7966610320035847,
+Bahrain,2021,0.0,Stag_Original_Logistic,0.5994058217225757,
+Bangladesh,2018,0.0,Stag_Original_Logistic,0.3150644050586902,
+Bangladesh,2019,0.0,Stag_Original_Logistic,0.3006098958428961,
+Bangladesh,2020,0.0,Stag_Original_Logistic,0.4338788752952853,
+Bangladesh,2021,0.0,Stag_Original_Logistic,0.3485151549001943,
+Bhutan,2018,0.0,Stag_Original_Logistic,0.6416295078548216,
+Bhutan,2019,1.0,Stag_Original_Logistic,0.4795295522883946,
+Bhutan,2020,0.0,Stag_Original_Logistic,0.8691815866878582,
+Bhutan,2021,0.0,Stag_Original_Logistic,0.6105125074657809,
+Brazil,2018,0.0,Stag_Original_Logistic,0.24407124806219355,
+Brazil,2019,0.0,Stag_Original_Logistic,0.29595151837961703,
+Brazil,2020,0.0,Stag_Original_Logistic,0.43028906054167565,
+Brazil,2021,0.0,Stag_Original_Logistic,0.31459736297028007,
+Brunei Darussalam,2018,0.0,Stag_Original_Logistic,0.5020249400510868,
+Brunei Darussalam,2019,0.0,Stag_Original_Logistic,0.46400678734123185,
+Brunei Darussalam,2020,0.0,Stag_Original_Logistic,0.5924704617734928,
+Brunei Darussalam,2021,1.0,Stag_Original_Logistic,0.7103751357231758,
+Cambodia,2018,0.0,Stag_Original_Logistic,0.13440650528436424,
+Cambodia,2019,0.0,Stag_Original_Logistic,0.1480806816241485,
+Cambodia,2020,0.0,Stag_Original_Logistic,0.39539480930049076,
+Cambodia,2021,0.0,Stag_Original_Logistic,0.21855356847220525,
+China,2018,1.0,Stag_Original_Logistic,0.6063436764583984,
+China,2019,1.0,Stag_Original_Logistic,0.6334169474254033,
+China,2020,0.0,Stag_Original_Logistic,0.7053968396121237,
+China,2021,0.0,Stag_Original_Logistic,0.5072542562507099,
+Colombia,2018,0.0,Stag_Original_Logistic,0.4713569293368233,
+Colombia,2019,0.0,Stag_Original_Logistic,0.42967994320088093,
+Colombia,2020,0.0,Stag_Original_Logistic,0.7182303191963022,
+Colombia,2021,0.0,Stag_Original_Logistic,0.25881093266664434,
+"Egypt, Arab Rep.",2018,0.0,Stag_Original_Logistic,0.35752540162972485,
+"Egypt, Arab Rep.",2019,0.0,Stag_Original_Logistic,0.4194041912625821,
+"Egypt, Arab Rep.",2020,0.0,Stag_Original_Logistic,0.41058253209062817,
+"Egypt, Arab Rep.",2021,0.0,Stag_Original_Logistic,0.43651433450434923,
+Ethiopia,2018,1.0,Stag_Original_Logistic,0.3626908637753825,
+Ethiopia,2019,1.0,Stag_Original_Logistic,0.35062419221475066,
+Ethiopia,2020,0.0,Stag_Original_Logistic,0.42189309940392283,
+Ethiopia,2021,0.0,Stag_Original_Logistic,0.5251568712835561,
+Fiji,2018,0.0,Stag_Original_Logistic,0.5744164735823901,
+Fiji,2019,0.0,Stag_Original_Logistic,0.689847449120655,
+Fiji,2020,0.0,Stag_Original_Logistic,0.8966951864901533,
+Fiji,2021,0.0,Stag_Original_Logistic,0.6299176453237857,
+Ghana,2018,0.0,Stag_Original_Logistic,0.05559496751865052,
+Ghana,2019,0.0,Stag_Original_Logistic,0.08172389081431482,
+Ghana,2020,0.0,Stag_Original_Logistic,0.1505744199389191,
+Ghana,2021,0.0,Stag_Original_Logistic,0.10238227524327398,
+India,2018,0.0,Stag_Original_Logistic,0.5999524932287432,
+India,2019,1.0,Stag_Original_Logistic,0.6158944884698736,
+India,2020,0.0,Stag_Original_Logistic,0.8445282468121696,
+India,2021,0.0,Stag_Original_Logistic,0.3883983998820929,
+Indonesia,2018,0.0,Stag_Original_Logistic,0.1310784772295545,
+Indonesia,2019,0.0,Stag_Original_Logistic,0.13425163896478404,
+Indonesia,2020,0.0,Stag_Original_Logistic,0.2381545720297376,
+Indonesia,2021,0.0,Stag_Original_Logistic,0.14246597847083087,
+"Iran, Islamic Rep.",2018,0.0,Stag_Original_Logistic,0.22057580113635253,
+"Iran, Islamic Rep.",2019,0.0,Stag_Original_Logistic,0.3468471147976139,
+"Iran, Islamic Rep.",2020,0.0,Stag_Original_Logistic,0.046946238214891765,
+"Iran, Islamic Rep.",2021,0.0,Stag_Original_Logistic,0.20729697613660947,
+Iraq,2018,0.0,Stag_Original_Logistic,0.1519149637521407,
+Iraq,2019,0.0,Stag_Original_Logistic,0.03162095976534691,
+Iraq,2020,0.0,Stag_Original_Logistic,0.2573852009533374,
+Iraq,2021,0.0,Stag_Original_Logistic,0.12450161885362968,
+Jamaica,2018,0.0,Stag_Original_Logistic,0.40946599039109527,
+Jamaica,2019,0.0,Stag_Original_Logistic,0.4672540282021222,
+Jamaica,2020,0.0,Stag_Original_Logistic,0.7648652544565665,
+Jamaica,2021,0.0,Stag_Original_Logistic,0.4009695600539034,
+Jordan,2018,0.0,Stag_Original_Logistic,0.5955297991638279,
+Jordan,2019,0.0,Stag_Original_Logistic,0.5178581007777068,
+Jordan,2020,0.0,Stag_Original_Logistic,0.6219115950416945,
+Jordan,2021,0.0,Stag_Original_Logistic,0.49881628082332885,
+Kazakhstan,2018,0.0,Stag_Original_Logistic,0.21382861552463167,
+Kazakhstan,2019,0.0,Stag_Original_Logistic,0.21530613121814807,
+Kazakhstan,2020,0.0,Stag_Original_Logistic,0.38691135788879566,
+Kazakhstan,2021,0.0,Stag_Original_Logistic,0.25627604031182305,
+Kenya,2018,0.0,Stag_Original_Logistic,0.23472848862259435,
+Kenya,2019,0.0,Stag_Original_Logistic,0.2712401865255802,
+Kenya,2020,0.0,Stag_Original_Logistic,0.4133382288468799,
+Kenya,2021,0.0,Stag_Original_Logistic,0.23164872673277787,
+Kuwait,2018,0.0,Stag_Original_Logistic,0.3578680062038364,
+Kuwait,2019,0.0,Stag_Original_Logistic,0.2455808429735826,
+Kuwait,2020,0.0,Stag_Original_Logistic,0.5785252177381757,
+Kuwait,2021,0.0,Stag_Original_Logistic,0.40719196797926777,
+Kyrgyz Republic,2018,0.0,Stag_Original_Logistic,0.10627613805931316,
+Kyrgyz Republic,2019,0.0,Stag_Original_Logistic,0.10403540350481837,
+Kyrgyz Republic,2020,0.0,Stag_Original_Logistic,0.34027622432193133,
+Kyrgyz Republic,2021,0.0,Stag_Original_Logistic,0.14525881593722825,
+Lao PDR,2018,0.0,Stag_Original_Logistic,0.12306503461297245,
+Lao PDR,2019,0.0,Stag_Original_Logistic,0.13900990320120965,
+Lao PDR,2020,0.0,Stag_Original_Logistic,0.23109105566860846,
+Lao PDR,2021,0.0,Stag_Original_Logistic,0.16939180601495585,
+Lebanon,2018,1.0,Stag_Original_Logistic,0.790565383804019,
+Lebanon,2019,1.0,Stag_Original_Logistic,0.8255518865136139,
+Lebanon,2020,0.0,Stag_Original_Logistic,0.9997418593416796,
+Lebanon,2021,0.0,Stag_Original_Logistic,0.9997939311083649,
+Malaysia,2018,0.0,Stag_Original_Logistic,0.31492281868472627,
+Malaysia,2019,0.0,Stag_Original_Logistic,0.37405442979606146,
+Malaysia,2020,1.0,Stag_Original_Logistic,0.5679190550294684,
+Malaysia,2021,0.0,Stag_Original_Logistic,0.38182483806415063,
+Maldives,2018,0.0,Stag_Original_Logistic,0.2709296941028329,
+Maldives,2019,0.0,Stag_Original_Logistic,0.35787532714507003,
+Maldives,2020,0.0,Stag_Original_Logistic,0.9712366407871792,
+Maldives,2021,0.0,Stag_Original_Logistic,0.019221433014405754,
+Mexico,2018,0.0,Stag_Original_Logistic,0.14668642806291524,
+Mexico,2019,0.0,Stag_Original_Logistic,0.1890040532608537,
+Mexico,2020,0.0,Stag_Original_Logistic,0.3475175757224092,
+Mexico,2021,0.0,Stag_Original_Logistic,0.08998104852609487,
+Moldova,2018,0.0,Stag_Original_Logistic,0.10818294666504427,
+Moldova,2019,0.0,Stag_Original_Logistic,0.12887869129042334,
+Moldova,2020,0.0,Stag_Original_Logistic,0.2949949526904897,
+Moldova,2021,1.0,Stag_Original_Logistic,0.04525674506335679,
+Mongolia,2018,0.0,Stag_Original_Logistic,0.21315474877205864,
+Mongolia,2019,0.0,Stag_Original_Logistic,0.3567756124067237,
+Mongolia,2020,0.0,Stag_Original_Logistic,0.5719555373307911,
+Mongolia,2021,0.0,Stag_Original_Logistic,0.4470230150274303,
+Morocco,2018,0.0,Stag_Original_Logistic,0.2956517928926491,
+Morocco,2019,0.0,Stag_Original_Logistic,0.3479908738084658,
+Morocco,2020,0.0,Stag_Original_Logistic,0.6000429960319701,
+Morocco,2021,0.0,Stag_Original_Logistic,0.2080568934977699,
+Myanmar,2018,0.0,Stag_Original_Logistic,0.38011104530639334,
+Myanmar,2019,0.0,Stag_Original_Logistic,0.3864229613903603,
+Myanmar,2020,0.0,Stag_Original_Logistic,0.6867579535494154,
+Myanmar,2021,0.0,Stag_Original_Logistic,0.7772771905745468,
+Nepal,2018,0.0,Stag_Original_Logistic,0.49917018974125277,
+Nepal,2019,0.0,Stag_Original_Logistic,0.6882217872131797,
+Nepal,2020,0.0,Stag_Original_Logistic,0.8461818671430068,
+Nepal,2021,0.0,Stag_Original_Logistic,0.682617645377556,
+Nigeria,2018,0.0,Stag_Original_Logistic,0.4549948635129887,
+Nigeria,2019,1.0,Stag_Original_Logistic,0.4856216740457207,
+Nigeria,2020,0.0,Stag_Original_Logistic,0.7095370212714779,
+Nigeria,2021,0.0,Stag_Original_Logistic,0.557716987930107,
+Oman,2018,0.0,Stag_Original_Logistic,0.35614761534672085,
+Oman,2019,0.0,Stag_Original_Logistic,0.32218232745766145,
+Oman,2020,0.0,Stag_Original_Logistic,0.3873615199904633,
+Oman,2021,0.0,Stag_Original_Logistic,0.21696645387562863,
+Pakistan,2018,1.0,Stag_Original_Logistic,0.5925282480098171,
+Pakistan,2019,1.0,Stag_Original_Logistic,0.7181180340383935,
+Pakistan,2020,0.0,Stag_Original_Logistic,0.7848287502497374,
+Pakistan,2021,0.0,Stag_Original_Logistic,0.5521313082693905,
+Papua New Guinea,2018,0.0,Stag_Original_Logistic,0.26807458533834316,
+Papua New Guinea,2019,0.0,Stag_Original_Logistic,0.15349851090509276,
+Papua New Guinea,2020,0.0,Stag_Original_Logistic,0.20647793663564937,
+Papua New Guinea,2021,0.0,Stag_Original_Logistic,0.20161203751397463,
+Philippines,2018,0.0,Stag_Original_Logistic,0.4256342499510608,
+Philippines,2019,0.0,Stag_Original_Logistic,0.3758599979250667,
+Philippines,2020,1.0,Stag_Original_Logistic,0.7666715449121841,
+Philippines,2021,0.0,Stag_Original_Logistic,0.39055152659608783,
+Qatar,2018,0.0,Stag_Original_Logistic,0.12964511709621312,
+Qatar,2019,0.0,Stag_Original_Logistic,0.08517869723488483,
+Qatar,2020,0.0,Stag_Original_Logistic,0.13595072096861902,
+Qatar,2021,0.0,Stag_Original_Logistic,0.10430336104220024,
+Samoa,2018,0.0,Stag_Original_Logistic,0.6983602939496272,
+Samoa,2019,0.0,Stag_Original_Logistic,0.38182544366775406,
+Samoa,2020,0.0,Stag_Original_Logistic,0.5365093719818881,
+Samoa,2021,0.0,Stag_Original_Logistic,0.7381218052883056,
+Senegal,2018,0.0,Stag_Original_Logistic,0.568825727658102,
+Senegal,2019,1.0,Stag_Original_Logistic,0.6737903910545785,
+Senegal,2020,0.0,Stag_Original_Logistic,0.7331373633181694,
+Senegal,2021,0.0,Stag_Original_Logistic,0.5703215923087863,
+Serbia,2018,0.0,Stag_Original_Logistic,0.034193331634195925,
+Serbia,2019,0.0,Stag_Original_Logistic,0.03974162863145716,
+Serbia,2020,0.0,Stag_Original_Logistic,0.09778322501076861,
+Serbia,2021,0.0,Stag_Original_Logistic,0.06210011808164231,
+South Africa,2018,0.0,Stag_Original_Logistic,0.6208627389535293,
+South Africa,2019,0.0,Stag_Original_Logistic,0.6566675210777481,
+South Africa,2020,0.0,Stag_Original_Logistic,0.7815126956213468,
+South Africa,2021,0.0,Stag_Original_Logistic,0.5444057155946979,
+Syrian Arab Republic,2018,0.0,Stag_Original_Logistic,0.14212957954225827,
+Syrian Arab Republic,2019,0.0,Stag_Original_Logistic,0.43505211711008235,
+Syrian Arab Republic,2020,0.0,Stag_Original_Logistic,0.6337904640469841,
+Syrian Arab Republic,2021,0.0,Stag_Original_Logistic,0.6137904697738288,
+Tajikistan,2018,0.0,Stag_Original_Logistic,0.2605854334017973,
+Tajikistan,2019,0.0,Stag_Original_Logistic,0.35774610933326734,
+Tajikistan,2020,0.0,Stag_Original_Logistic,0.43284239094352633,
+Tajikistan,2021,0.0,Stag_Original_Logistic,0.33435193467283963,
+Tanzania,2018,0.0,Stag_Original_Logistic,0.1355028350129059,
+Tanzania,2019,0.0,Stag_Original_Logistic,0.13714307052702632,
+Tanzania,2020,0.0,Stag_Original_Logistic,0.17005530958358075,
+Tanzania,2021,0.0,Stag_Original_Logistic,0.14424025452399583,
+Thailand,2018,0.0,Stag_Original_Logistic,0.31262831743154734,
+Thailand,2019,0.0,Stag_Original_Logistic,0.37594956967391646,
+Thailand,2020,0.0,Stag_Original_Logistic,0.577871857252588,
+Thailand,2021,0.0,Stag_Original_Logistic,0.36654736295344037,
+Tonga,2018,0.0,Stag_Original_Logistic,0.24326811985541935,
+Tonga,2019,0.0,Stag_Original_Logistic,0.19761422941363954,
+Tonga,2020,0.0,Stag_Original_Logistic,0.13085956054165412,
+Tonga,2021,0.0,Stag_Original_Logistic,0.20923284080520013,
+Tunisia,2018,1.0,Stag_Original_Logistic,0.6077384265498167,
+Tunisia,2019,1.0,Stag_Original_Logistic,0.6529824579365265,
+Tunisia,2020,0.0,Stag_Original_Logistic,0.8409859895400742,
+Tunisia,2021,0.0,Stag_Original_Logistic,0.499475298863717,
+Turkiye,2018,0.0,Stag_Original_Logistic,0.11854035942941228,
+Turkiye,2019,0.0,Stag_Original_Logistic,0.18765933889968925,
+Turkiye,2020,0.0,Stag_Original_Logistic,0.11758477359924174,
+Turkiye,2021,0.0,Stag_Original_Logistic,0.05462270865703796,
+Ukraine,2018,0.0,Stag_Original_Logistic,0.29587478015610064,
+Ukraine,2019,0.0,Stag_Original_Logistic,0.2870900142837341,
+Ukraine,2020,0.0,Stag_Original_Logistic,0.4703793505239997,
+Ukraine,2021,0.0,Stag_Original_Logistic,0.4581536796470013,
+Viet Nam,2018,0.0,Stag_Original_Logistic,0.22701868381625598,
+Viet Nam,2019,0.0,Stag_Original_Logistic,0.24125521063508104,
+Viet Nam,2020,0.0,Stag_Original_Logistic,0.3704525738620807,
+Viet Nam,2021,0.0,Stag_Original_Logistic,0.34263402226469897,
+West Bank and Gaza,2018,0.0,Stag_Original_Logistic,0.1880502926870283,
+West Bank and Gaza,2019,0.0,Stag_Original_Logistic,0.11134540728060845,
+West Bank and Gaza,2020,0.0,Stag_Original_Logistic,0.2813294604981756,
+West Bank and Gaza,2021,0.0,Stag_Original_Logistic,0.06450554148927894,
+"Yemen, Rep.",2018,0.0,Stag_Original_Logistic,0.305043972062267,
+"Yemen, Rep.",2019,1.0,Stag_Original_Logistic,0.5631798366400436,
+"Yemen, Rep.",2020,1.0,Stag_Original_Logistic,0.693297065232478,
+"Yemen, Rep.",2021,0.0,Stag_Original_Logistic,0.6392889312273803,
+Albania,2018,0.0,Stag_Expanded_Logistic,0.285394453543781,
+Albania,2019,0.0,Stag_Expanded_Logistic,0.32084069176131264,
+Albania,2020,0.0,Stag_Expanded_Logistic,0.4343236301008226,
+Albania,2021,0.0,Stag_Expanded_Logistic,0.09463494375321625,
+Argentina,2018,1.0,Stag_Expanded_Logistic,0.885595609917999,
+Argentina,2019,1.0,Stag_Expanded_Logistic,0.9558922668732291,
+Argentina,2020,0.0,Stag_Expanded_Logistic,0.9064445633526977,
+Argentina,2021,0.0,Stag_Expanded_Logistic,0.5899483872929546,
+Azerbaijan,2018,0.0,Stag_Expanded_Logistic,0.1138983358513906,
+Azerbaijan,2019,0.0,Stag_Expanded_Logistic,0.16034206574521248,
+Azerbaijan,2020,0.0,Stag_Expanded_Logistic,0.3101641131186247,
+Azerbaijan,2021,0.0,Stag_Expanded_Logistic,0.10732746473474618,
+Bahrain,2018,0.0,Stag_Expanded_Logistic,0.741001026514504,
+Bahrain,2019,0.0,Stag_Expanded_Logistic,0.7262978612413931,
+Bahrain,2020,0.0,Stag_Expanded_Logistic,0.7036324887045065,
+Bahrain,2021,0.0,Stag_Expanded_Logistic,0.4166486554103484,
+Bangladesh,2018,0.0,Stag_Expanded_Logistic,0.35159019837967664,
+Bangladesh,2019,0.0,Stag_Expanded_Logistic,0.3238096655067479,
+Bangladesh,2020,0.0,Stag_Expanded_Logistic,0.43408941262238254,
+Bangladesh,2021,0.0,Stag_Expanded_Logistic,0.34002125874660266,
+Bhutan,2018,0.0,Stag_Expanded_Logistic,0.6396101973947784,
+Bhutan,2019,1.0,Stag_Expanded_Logistic,0.4898192189712053,
+Bhutan,2020,0.0,Stag_Expanded_Logistic,0.7992297609357654,
+Bhutan,2021,0.0,Stag_Expanded_Logistic,0.4319417626167503,
+Brazil,2018,0.0,Stag_Expanded_Logistic,0.18258499927896008,
+Brazil,2019,0.0,Stag_Expanded_Logistic,0.33413212861549907,
+Brazil,2020,0.0,Stag_Expanded_Logistic,0.43393087218653054,
+Brazil,2021,0.0,Stag_Expanded_Logistic,0.21834999528309243,
+Brunei Darussalam,2018,0.0,Stag_Expanded_Logistic,0.4950104329181707,
+Brunei Darussalam,2019,0.0,Stag_Expanded_Logistic,0.4392997855200584,
+Brunei Darussalam,2020,0.0,Stag_Expanded_Logistic,0.5844444010274856,
+Brunei Darussalam,2021,1.0,Stag_Expanded_Logistic,0.6881381913136827,
+Cambodia,2018,0.0,Stag_Expanded_Logistic,0.16553869275063957,
+Cambodia,2019,0.0,Stag_Expanded_Logistic,0.1791894111625378,
+Cambodia,2020,0.0,Stag_Expanded_Logistic,0.30225555051645936,
+Cambodia,2021,0.0,Stag_Expanded_Logistic,0.17596783861613505,
+China,2018,1.0,Stag_Expanded_Logistic,0.6717483094723754,
+China,2019,1.0,Stag_Expanded_Logistic,0.686289477932462,
+China,2020,0.0,Stag_Expanded_Logistic,0.7249035902301848,
+China,2021,0.0,Stag_Expanded_Logistic,0.4511547004934978,
+Colombia,2018,0.0,Stag_Expanded_Logistic,0.5096305807172139,
+Colombia,2019,0.0,Stag_Expanded_Logistic,0.47102066199471004,
+Colombia,2020,0.0,Stag_Expanded_Logistic,0.6920749710669235,
+Colombia,2021,0.0,Stag_Expanded_Logistic,0.10338399867248663,
+"Egypt, Arab Rep.",2018,0.0,Stag_Expanded_Logistic,0.31201047703089857,
+"Egypt, Arab Rep.",2019,0.0,Stag_Expanded_Logistic,0.3450955131930839,
+"Egypt, Arab Rep.",2020,0.0,Stag_Expanded_Logistic,0.3675671937748326,
+"Egypt, Arab Rep.",2021,0.0,Stag_Expanded_Logistic,0.407831617622716,
+Ethiopia,2018,1.0,Stag_Expanded_Logistic,0.40717468683610775,
+Ethiopia,2019,1.0,Stag_Expanded_Logistic,0.4697656798444988,
+Ethiopia,2020,0.0,Stag_Expanded_Logistic,0.5907071630479158,
+Ethiopia,2021,0.0,Stag_Expanded_Logistic,0.6840465756411259,
+Fiji,2018,0.0,Stag_Expanded_Logistic,0.6046118649830214,
+Fiji,2019,0.0,Stag_Expanded_Logistic,0.6703844326461297,
+Fiji,2020,0.0,Stag_Expanded_Logistic,0.747011143695752,
+Fiji,2021,0.0,Stag_Expanded_Logistic,0.4261321395879137,
+Ghana,2018,0.0,Stag_Expanded_Logistic,0.04215242537233118,
+Ghana,2019,0.0,Stag_Expanded_Logistic,0.08105768884023126,
+Ghana,2020,0.0,Stag_Expanded_Logistic,0.13416944430897193,
+Ghana,2021,0.0,Stag_Expanded_Logistic,0.0927543536485736,
+India,2018,0.0,Stag_Expanded_Logistic,0.5950320044610757,
+India,2019,1.0,Stag_Expanded_Logistic,0.5914007532774369,
+India,2020,0.0,Stag_Expanded_Logistic,0.7638100702630595,
+India,2021,0.0,Stag_Expanded_Logistic,0.18005402484823615,
+Indonesia,2018,0.0,Stag_Expanded_Logistic,0.1536183048719626,
+Indonesia,2019,0.0,Stag_Expanded_Logistic,0.14970417563259614,
+Indonesia,2020,0.0,Stag_Expanded_Logistic,0.18615125940595864,
+Indonesia,2021,0.0,Stag_Expanded_Logistic,0.10341224503196794,
+"Iran, Islamic Rep.",2018,0.0,Stag_Expanded_Logistic,0.1268898774859368,
+"Iran, Islamic Rep.",2019,0.0,Stag_Expanded_Logistic,0.19978093329075997,
+"Iran, Islamic Rep.",2020,0.0,Stag_Expanded_Logistic,0.035184993956295756,
+"Iran, Islamic Rep.",2021,0.0,Stag_Expanded_Logistic,0.3912123956405511,
+Iraq,2018,0.0,Stag_Expanded_Logistic,0.10758984777576046,
+Iraq,2019,0.0,Stag_Expanded_Logistic,0.028266206299092024,
+Iraq,2020,0.0,Stag_Expanded_Logistic,0.17831262663985795,
+Iraq,2021,0.0,Stag_Expanded_Logistic,0.0654944163761764,
+Jamaica,2018,0.0,Stag_Expanded_Logistic,0.3996655174262146,
+Jamaica,2019,0.0,Stag_Expanded_Logistic,0.498454203498042,
+Jamaica,2020,0.0,Stag_Expanded_Logistic,0.6895530503412584,
+Jamaica,2021,0.0,Stag_Expanded_Logistic,0.22696419120677794,
+Jordan,2018,0.0,Stag_Expanded_Logistic,0.600861792067908,
+Jordan,2019,0.0,Stag_Expanded_Logistic,0.5327493671225877,
+Jordan,2020,0.0,Stag_Expanded_Logistic,0.6234751408074007,
+Jordan,2021,0.0,Stag_Expanded_Logistic,0.4720470560158667,
+Kazakhstan,2018,0.0,Stag_Expanded_Logistic,0.19410838481553858,
+Kazakhstan,2019,0.0,Stag_Expanded_Logistic,0.2571507392410009,
+Kazakhstan,2020,0.0,Stag_Expanded_Logistic,0.3593692980178852,
+Kazakhstan,2021,0.0,Stag_Expanded_Logistic,0.22224487575967267,
+Kenya,2018,0.0,Stag_Expanded_Logistic,0.2491546389869126,
+Kenya,2019,0.0,Stag_Expanded_Logistic,0.2870378104593346,
+Kenya,2020,0.0,Stag_Expanded_Logistic,0.40225775904344874,
+Kenya,2021,0.0,Stag_Expanded_Logistic,0.18801234976774772,
+Kuwait,2018,0.0,Stag_Expanded_Logistic,0.30338303989269755,
+Kuwait,2019,0.0,Stag_Expanded_Logistic,0.1822037669808057,
+Kuwait,2020,0.0,Stag_Expanded_Logistic,0.5559024277574843,
+Kuwait,2021,0.0,Stag_Expanded_Logistic,0.371278551864077,
+Kyrgyz Republic,2018,0.0,Stag_Expanded_Logistic,0.12473277941829806,
+Kyrgyz Republic,2019,0.0,Stag_Expanded_Logistic,0.13183505029132356,
+Kyrgyz Republic,2020,0.0,Stag_Expanded_Logistic,0.24365159406132095,
+Kyrgyz Republic,2021,0.0,Stag_Expanded_Logistic,0.07054420429067396,
+Lao PDR,2018,0.0,Stag_Expanded_Logistic,0.1250276249052743,
+Lao PDR,2019,0.0,Stag_Expanded_Logistic,0.13329332514015443,
+Lao PDR,2020,0.0,Stag_Expanded_Logistic,0.19532146361004685,
+Lao PDR,2021,0.0,Stag_Expanded_Logistic,0.16434620250030382,
+Lebanon,2018,1.0,Stag_Expanded_Logistic,0.7930741225827552,
+Lebanon,2019,1.0,Stag_Expanded_Logistic,0.8434003382071107,
+Lebanon,2020,0.0,Stag_Expanded_Logistic,0.9945004092564685,
+Lebanon,2021,0.0,Stag_Expanded_Logistic,0.9916322204351576,
+Malaysia,2018,0.0,Stag_Expanded_Logistic,0.31482362992514373,
+Malaysia,2019,0.0,Stag_Expanded_Logistic,0.37849999517516336,
+Malaysia,2020,1.0,Stag_Expanded_Logistic,0.44384700962557205,
+Malaysia,2021,0.0,Stag_Expanded_Logistic,0.2583089239078372,
+Maldives,2018,0.0,Stag_Expanded_Logistic,0.33759680863835173,
+Maldives,2019,0.0,Stag_Expanded_Logistic,0.45404235587426406,
+Maldives,2020,0.0,Stag_Expanded_Logistic,0.837483159766258,
+Maldives,2021,0.0,Stag_Expanded_Logistic,0.00018041263356112863,
+Mexico,2018,0.0,Stag_Expanded_Logistic,0.17408143338358512,
+Mexico,2019,0.0,Stag_Expanded_Logistic,0.2190692173856763,
+Mexico,2020,0.0,Stag_Expanded_Logistic,0.31099350390590536,
+Mexico,2021,0.0,Stag_Expanded_Logistic,0.04410687193011886,
+Moldova,2018,0.0,Stag_Expanded_Logistic,0.12931729917156512,
+Moldova,2019,0.0,Stag_Expanded_Logistic,0.1584924952586728,
+Moldova,2020,0.0,Stag_Expanded_Logistic,0.20818534915789477,
+Moldova,2021,1.0,Stag_Expanded_Logistic,0.012451943760358323,
+Mongolia,2018,0.0,Stag_Expanded_Logistic,0.1703178452680319,
+Mongolia,2019,0.0,Stag_Expanded_Logistic,0.4837135240592579,
+Mongolia,2020,0.0,Stag_Expanded_Logistic,0.5184382289136097,
+Mongolia,2021,0.0,Stag_Expanded_Logistic,0.4729870408032323,
+Morocco,2018,0.0,Stag_Expanded_Logistic,0.2700361058378005,
+Morocco,2019,0.0,Stag_Expanded_Logistic,0.35674166214215614,
+Morocco,2020,0.0,Stag_Expanded_Logistic,0.5221941467629487,
+Morocco,2021,0.0,Stag_Expanded_Logistic,0.09637461996808613,
+Myanmar,2018,0.0,Stag_Expanded_Logistic,0.48441983485089574,
+Myanmar,2019,0.0,Stag_Expanded_Logistic,0.4709922580755753,
+Myanmar,2020,0.0,Stag_Expanded_Logistic,0.5242555134419963,
+Myanmar,2021,0.0,Stag_Expanded_Logistic,0.6539513770209381,
+Nepal,2018,0.0,Stag_Expanded_Logistic,0.2833359507282138,
+Nepal,2019,0.0,Stag_Expanded_Logistic,0.6365265677102675,
+Nepal,2020,0.0,Stag_Expanded_Logistic,0.7852828361827378,
+Nepal,2021,0.0,Stag_Expanded_Logistic,0.57175180745136,
+Nigeria,2018,0.0,Stag_Expanded_Logistic,0.5291011215156934,
+Nigeria,2019,1.0,Stag_Expanded_Logistic,0.571148225673752,
+Nigeria,2020,0.0,Stag_Expanded_Logistic,0.7205022724885092,
+Nigeria,2021,0.0,Stag_Expanded_Logistic,0.5291015826211373,
+Oman,2018,0.0,Stag_Expanded_Logistic,0.3767779578433133,
+Oman,2019,0.0,Stag_Expanded_Logistic,0.3823135533597935,
+Oman,2020,0.0,Stag_Expanded_Logistic,0.43069193368379166,
+Oman,2021,0.0,Stag_Expanded_Logistic,0.1918460801896797,
+Pakistan,2018,1.0,Stag_Expanded_Logistic,0.5773798142555723,
+Pakistan,2019,1.0,Stag_Expanded_Logistic,0.6611221670509716,
+Pakistan,2020,0.0,Stag_Expanded_Logistic,0.7416930098764049,
+Pakistan,2021,0.0,Stag_Expanded_Logistic,0.5274357121249765,
+Papua New Guinea,2018,0.0,Stag_Expanded_Logistic,0.3121379260446742,
+Papua New Guinea,2019,0.0,Stag_Expanded_Logistic,0.17747592870414342,
+Papua New Guinea,2020,0.0,Stag_Expanded_Logistic,0.21312405314020255,
+Papua New Guinea,2021,0.0,Stag_Expanded_Logistic,0.21885045758419758,
+Philippines,2018,0.0,Stag_Expanded_Logistic,0.43350390195719524,
+Philippines,2019,0.0,Stag_Expanded_Logistic,0.3997516308059323,
+Philippines,2020,1.0,Stag_Expanded_Logistic,0.6056264497792,
+Philippines,2021,0.0,Stag_Expanded_Logistic,0.21968066547206097,
+Qatar,2018,0.0,Stag_Expanded_Logistic,0.1440080832672058,
+Qatar,2019,0.0,Stag_Expanded_Logistic,0.09812724176247972,
+Qatar,2020,0.0,Stag_Expanded_Logistic,0.13296730976107085,
+Qatar,2021,0.0,Stag_Expanded_Logistic,0.08944594690594417,
+Samoa,2018,0.0,Stag_Expanded_Logistic,0.669683411478888,
+Samoa,2019,0.0,Stag_Expanded_Logistic,0.3667644379686737,
+Samoa,2020,0.0,Stag_Expanded_Logistic,0.46075820395755085,
+Samoa,2021,0.0,Stag_Expanded_Logistic,0.6860477464072025,
+Senegal,2018,0.0,Stag_Expanded_Logistic,0.5877754656044947,
+Senegal,2019,1.0,Stag_Expanded_Logistic,0.684996978570877,
+Senegal,2020,0.0,Stag_Expanded_Logistic,0.7320538640981159,
+Senegal,2021,0.0,Stag_Expanded_Logistic,0.5613438018272946,
+Serbia,2018,0.0,Stag_Expanded_Logistic,0.027360741381937347,
+Serbia,2019,0.0,Stag_Expanded_Logistic,0.03066576415551435,
+Serbia,2020,0.0,Stag_Expanded_Logistic,0.07219956897247058,
+Serbia,2021,0.0,Stag_Expanded_Logistic,0.035476420711440304,
+South Africa,2018,0.0,Stag_Expanded_Logistic,0.673791944413329,
+South Africa,2019,0.0,Stag_Expanded_Logistic,0.7191543306545242,
+South Africa,2020,0.0,Stag_Expanded_Logistic,0.762941679331619,
+South Africa,2021,0.0,Stag_Expanded_Logistic,0.46564340782864616,
+Syrian Arab Republic,2018,0.0,Stag_Expanded_Logistic,0.03813889909817175,
+Syrian Arab Republic,2019,0.0,Stag_Expanded_Logistic,0.402976354434719,
+Syrian Arab Republic,2020,0.0,Stag_Expanded_Logistic,0.5620721887958114,
+Syrian Arab Republic,2021,0.0,Stag_Expanded_Logistic,0.74218583349595,
+Tajikistan,2018,0.0,Stag_Expanded_Logistic,0.276102259288368,
+Tajikistan,2019,0.0,Stag_Expanded_Logistic,0.3899684344811542,
+Tajikistan,2020,0.0,Stag_Expanded_Logistic,0.42261541111746775,
+Tajikistan,2021,0.0,Stag_Expanded_Logistic,0.3534626594311561,
+Tanzania,2018,0.0,Stag_Expanded_Logistic,0.1416903194879158,
+Tanzania,2019,0.0,Stag_Expanded_Logistic,0.1435710832700351,
+Tanzania,2020,0.0,Stag_Expanded_Logistic,0.16398850633174777,
+Tanzania,2021,0.0,Stag_Expanded_Logistic,0.14201800530341321,
+Thailand,2018,0.0,Stag_Expanded_Logistic,0.3654497921129158,
+Thailand,2019,0.0,Stag_Expanded_Logistic,0.42796885458615086,
+Thailand,2020,0.0,Stag_Expanded_Logistic,0.5136374748290575,
+Thailand,2021,0.0,Stag_Expanded_Logistic,0.3153041787149719,
+Tonga,2018,0.0,Stag_Expanded_Logistic,0.22232116560154505,
+Tonga,2019,0.0,Stag_Expanded_Logistic,0.20005259528452857,
+Tonga,2020,0.0,Stag_Expanded_Logistic,0.12877573662414943,
+Tonga,2021,0.0,Stag_Expanded_Logistic,0.1913863635837013,
+Tunisia,2018,1.0,Stag_Expanded_Logistic,0.6234916786948779,
+Tunisia,2019,1.0,Stag_Expanded_Logistic,0.7249154445387752,
+Tunisia,2020,0.0,Stag_Expanded_Logistic,0.8052369047105604,
+Tunisia,2021,0.0,Stag_Expanded_Logistic,0.3485341218573864,
+Turkiye,2018,0.0,Stag_Expanded_Logistic,0.10503627217520654,
+Turkiye,2019,0.0,Stag_Expanded_Logistic,0.23854763113156785,
+Turkiye,2020,0.0,Stag_Expanded_Logistic,0.1950989042069622,
+Turkiye,2021,0.0,Stag_Expanded_Logistic,0.034727746676048506,
+Ukraine,2018,0.0,Stag_Expanded_Logistic,0.4700404156260832,
+Ukraine,2019,0.0,Stag_Expanded_Logistic,0.4025860583372756,
+Ukraine,2020,0.0,Stag_Expanded_Logistic,0.4662845044535767,
+Ukraine,2021,0.0,Stag_Expanded_Logistic,0.45883403745511575,
+Viet Nam,2018,0.0,Stag_Expanded_Logistic,0.23987169474409806,
+Viet Nam,2019,0.0,Stag_Expanded_Logistic,0.27003708732203485,
+Viet Nam,2020,0.0,Stag_Expanded_Logistic,0.35728274659816817,
+Viet Nam,2021,0.0,Stag_Expanded_Logistic,0.32341632756718847,
+West Bank and Gaza,2018,0.0,Stag_Expanded_Logistic,0.1782443378623018,
+West Bank and Gaza,2019,0.0,Stag_Expanded_Logistic,0.15182669162235474,
+West Bank and Gaza,2020,0.0,Stag_Expanded_Logistic,0.20654102715686332,
+West Bank and Gaza,2021,0.0,Stag_Expanded_Logistic,0.027325086088041177,
+"Yemen, Rep.",2018,0.0,Stag_Expanded_Logistic,0.314799611320302,
+"Yemen, Rep.",2019,1.0,Stag_Expanded_Logistic,0.6383951459251501,
+"Yemen, Rep.",2020,1.0,Stag_Expanded_Logistic,0.7795207336296145,
+"Yemen, Rep.",2021,0.0,Stag_Expanded_Logistic,0.8365170841908548,
+Albania,2018,0.0,Stag_Tuned_Expanded_Logistic,0.4574374418866729,
+Albania,2019,0.0,Stag_Tuned_Expanded_Logistic,0.48140159830095414,
+Albania,2020,0.0,Stag_Tuned_Expanded_Logistic,0.5909337656697343,
+Albania,2021,0.0,Stag_Tuned_Expanded_Logistic,0.21406975569702885,
+Argentina,2018,1.0,Stag_Tuned_Expanded_Logistic,0.8538600443696613,
+Argentina,2019,1.0,Stag_Tuned_Expanded_Logistic,0.9486823892037964,
+Argentina,2020,0.0,Stag_Tuned_Expanded_Logistic,0.9044537601095266,
+Argentina,2021,0.0,Stag_Tuned_Expanded_Logistic,0.5873388209455147,
+Azerbaijan,2018,0.0,Stag_Tuned_Expanded_Logistic,0.2415383817049466,
+Azerbaijan,2019,0.0,Stag_Tuned_Expanded_Logistic,0.3071242958069326,
+Azerbaijan,2020,0.0,Stag_Tuned_Expanded_Logistic,0.5023667837542444,
+Azerbaijan,2021,0.0,Stag_Tuned_Expanded_Logistic,0.23508345665595393,
+Bahrain,2018,0.0,Stag_Tuned_Expanded_Logistic,0.629989205703289,
+Bahrain,2019,0.0,Stag_Tuned_Expanded_Logistic,0.6154079254953121,
+Bahrain,2020,0.0,Stag_Tuned_Expanded_Logistic,0.6169315303046601,
+Bahrain,2021,0.0,Stag_Tuned_Expanded_Logistic,0.3679144010572065,
+Bangladesh,2018,0.0,Stag_Tuned_Expanded_Logistic,0.44640896174912303,
+Bangladesh,2019,0.0,Stag_Tuned_Expanded_Logistic,0.4212834629682636,
+Bangladesh,2020,0.0,Stag_Tuned_Expanded_Logistic,0.5350592445683926,
+Bangladesh,2021,0.0,Stag_Tuned_Expanded_Logistic,0.4388879040065333,
+Bhutan,2018,0.0,Stag_Tuned_Expanded_Logistic,0.5312909374477746,
+Bhutan,2019,1.0,Stag_Tuned_Expanded_Logistic,0.3990081873098203,
+Bhutan,2020,0.0,Stag_Tuned_Expanded_Logistic,0.7418874700306747,
+Bhutan,2021,0.0,Stag_Tuned_Expanded_Logistic,0.3939349633747336,
+Brazil,2018,0.0,Stag_Tuned_Expanded_Logistic,0.28843656196174666,
+Brazil,2019,0.0,Stag_Tuned_Expanded_Logistic,0.4357920900079403,
+Brazil,2020,0.0,Stag_Tuned_Expanded_Logistic,0.5513181775124423,
+Brazil,2021,0.0,Stag_Tuned_Expanded_Logistic,0.338711900888994,
+Brunei Darussalam,2018,0.0,Stag_Tuned_Expanded_Logistic,0.47735146772357323,
+Brunei Darussalam,2019,0.0,Stag_Tuned_Expanded_Logistic,0.4023565308025001,
+Brunei Darussalam,2020,0.0,Stag_Tuned_Expanded_Logistic,0.5576601050461101,
+Brunei Darussalam,2021,1.0,Stag_Tuned_Expanded_Logistic,0.5907537497425274,
+Cambodia,2018,0.0,Stag_Tuned_Expanded_Logistic,0.36317053305046487,
+Cambodia,2019,0.0,Stag_Tuned_Expanded_Logistic,0.3778862998276021,
+Cambodia,2020,0.0,Stag_Tuned_Expanded_Logistic,0.5391306282715308,
+Cambodia,2021,0.0,Stag_Tuned_Expanded_Logistic,0.39682276588919285,
+China,2018,1.0,Stag_Tuned_Expanded_Logistic,0.6016195441494374,
+China,2019,1.0,Stag_Tuned_Expanded_Logistic,0.6244678379669871,
+China,2020,0.0,Stag_Tuned_Expanded_Logistic,0.6654431648670874,
+China,2021,0.0,Stag_Tuned_Expanded_Logistic,0.4226564058076674,
+Colombia,2018,0.0,Stag_Tuned_Expanded_Logistic,0.5019440916085548,
+Colombia,2019,0.0,Stag_Tuned_Expanded_Logistic,0.4837896817633775,
+Colombia,2020,0.0,Stag_Tuned_Expanded_Logistic,0.735814975293471,
+Colombia,2021,0.0,Stag_Tuned_Expanded_Logistic,0.14859494676010118,
+"Egypt, Arab Rep.",2018,0.0,Stag_Tuned_Expanded_Logistic,0.3972209455107484,
+"Egypt, Arab Rep.",2019,0.0,Stag_Tuned_Expanded_Logistic,0.38649870347598514,
+"Egypt, Arab Rep.",2020,0.0,Stag_Tuned_Expanded_Logistic,0.408185297288901,
+"Egypt, Arab Rep.",2021,0.0,Stag_Tuned_Expanded_Logistic,0.42183344141722623,
+Ethiopia,2018,1.0,Stag_Tuned_Expanded_Logistic,0.4725290948583525,
+Ethiopia,2019,1.0,Stag_Tuned_Expanded_Logistic,0.5173945552572131,
+Ethiopia,2020,0.0,Stag_Tuned_Expanded_Logistic,0.6422271311449927,
+Ethiopia,2021,0.0,Stag_Tuned_Expanded_Logistic,0.7224764360322399,
+Fiji,2018,0.0,Stag_Tuned_Expanded_Logistic,0.5379469457845567,
+Fiji,2019,0.0,Stag_Tuned_Expanded_Logistic,0.5982281674549872,
+Fiji,2020,0.0,Stag_Tuned_Expanded_Logistic,0.7012017135259632,
+Fiji,2021,0.0,Stag_Tuned_Expanded_Logistic,0.4403577826829459,
+Ghana,2018,0.0,Stag_Tuned_Expanded_Logistic,0.12924668918410945,
+Ghana,2019,0.0,Stag_Tuned_Expanded_Logistic,0.1937782759478704,
+Ghana,2020,0.0,Stag_Tuned_Expanded_Logistic,0.29105671277691264,
+Ghana,2021,0.0,Stag_Tuned_Expanded_Logistic,0.2213075358893858,
+India,2018,0.0,Stag_Tuned_Expanded_Logistic,0.5431612853866883,
+India,2019,1.0,Stag_Tuned_Expanded_Logistic,0.530481981527983,
+India,2020,0.0,Stag_Tuned_Expanded_Logistic,0.7345522713374215,
+India,2021,0.0,Stag_Tuned_Expanded_Logistic,0.20413590128173023,
+Indonesia,2018,0.0,Stag_Tuned_Expanded_Logistic,0.3459798403944708,
+Indonesia,2019,0.0,Stag_Tuned_Expanded_Logistic,0.3227480102491637,
+Indonesia,2020,0.0,Stag_Tuned_Expanded_Logistic,0.4028554385630982,
+Indonesia,2021,0.0,Stag_Tuned_Expanded_Logistic,0.2620994704741919,
+"Iran, Islamic Rep.",2018,0.0,Stag_Tuned_Expanded_Logistic,0.421581191860218,
+"Iran, Islamic Rep.",2019,0.0,Stag_Tuned_Expanded_Logistic,0.5997280774173271,
+"Iran, Islamic Rep.",2020,0.0,Stag_Tuned_Expanded_Logistic,0.20137424684866906,
+"Iran, Islamic Rep.",2021,0.0,Stag_Tuned_Expanded_Logistic,0.695056474159187,
+Iraq,2018,0.0,Stag_Tuned_Expanded_Logistic,0.2652823445882932,
+Iraq,2019,0.0,Stag_Tuned_Expanded_Logistic,0.11532751490718818,
+Iraq,2020,0.0,Stag_Tuned_Expanded_Logistic,0.4386646694361149,
+Iraq,2021,0.0,Stag_Tuned_Expanded_Logistic,0.2408061257845507,
+Jamaica,2018,0.0,Stag_Tuned_Expanded_Logistic,0.33861161255239264,
+Jamaica,2019,0.0,Stag_Tuned_Expanded_Logistic,0.41437109893704793,
+Jamaica,2020,0.0,Stag_Tuned_Expanded_Logistic,0.6112766376960223,
+Jamaica,2021,0.0,Stag_Tuned_Expanded_Logistic,0.203623381266523,
+Jordan,2018,0.0,Stag_Tuned_Expanded_Logistic,0.6179292851652314,
+Jordan,2019,0.0,Stag_Tuned_Expanded_Logistic,0.5416118229669361,
+Jordan,2020,0.0,Stag_Tuned_Expanded_Logistic,0.6652389484364544,
+Jordan,2021,0.0,Stag_Tuned_Expanded_Logistic,0.5196743534220197,
+Kazakhstan,2018,0.0,Stag_Tuned_Expanded_Logistic,0.3076732270529404,
+Kazakhstan,2019,0.0,Stag_Tuned_Expanded_Logistic,0.3652545271999865,
+Kazakhstan,2020,0.0,Stag_Tuned_Expanded_Logistic,0.47860620654576597,
+Kazakhstan,2021,0.0,Stag_Tuned_Expanded_Logistic,0.352266349513079,
+Kenya,2018,0.0,Stag_Tuned_Expanded_Logistic,0.3196842764424785,
+Kenya,2019,0.0,Stag_Tuned_Expanded_Logistic,0.3606556940685612,
+Kenya,2020,0.0,Stag_Tuned_Expanded_Logistic,0.472842710032544,
+Kenya,2021,0.0,Stag_Tuned_Expanded_Logistic,0.27052817026745907,
+Kuwait,2018,0.0,Stag_Tuned_Expanded_Logistic,0.34805028311791936,
+Kuwait,2019,0.0,Stag_Tuned_Expanded_Logistic,0.2469141441882022,
+Kuwait,2020,0.0,Stag_Tuned_Expanded_Logistic,0.5882211657708052,
+Kuwait,2021,0.0,Stag_Tuned_Expanded_Logistic,0.41566911694367553,
+Kyrgyz Republic,2018,0.0,Stag_Tuned_Expanded_Logistic,0.2722432755924794,
+Kyrgyz Republic,2019,0.0,Stag_Tuned_Expanded_Logistic,0.28947012048651893,
+Kyrgyz Republic,2020,0.0,Stag_Tuned_Expanded_Logistic,0.47145365822440716,
+Kyrgyz Republic,2021,0.0,Stag_Tuned_Expanded_Logistic,0.21842063873514725,
+Lao PDR,2018,0.0,Stag_Tuned_Expanded_Logistic,0.2105492433473907,
+Lao PDR,2019,0.0,Stag_Tuned_Expanded_Logistic,0.22902421523258912,
+Lao PDR,2020,0.0,Stag_Tuned_Expanded_Logistic,0.3118091257077788,
+Lao PDR,2021,0.0,Stag_Tuned_Expanded_Logistic,0.26766190246966765,
+Lebanon,2018,1.0,Stag_Tuned_Expanded_Logistic,0.7300037538425999,
+Lebanon,2019,1.0,Stag_Tuned_Expanded_Logistic,0.7763090256998034,
+Lebanon,2020,0.0,Stag_Tuned_Expanded_Logistic,0.9970811175984725,
+Lebanon,2021,0.0,Stag_Tuned_Expanded_Logistic,0.9985016755183775,
+Malaysia,2018,0.0,Stag_Tuned_Expanded_Logistic,0.4198121517943836,
+Malaysia,2019,0.0,Stag_Tuned_Expanded_Logistic,0.47405840776898767,
+Malaysia,2020,1.0,Stag_Tuned_Expanded_Logistic,0.5623092628113499,
+Malaysia,2021,0.0,Stag_Tuned_Expanded_Logistic,0.3922968260906405,
+Maldives,2018,0.0,Stag_Tuned_Expanded_Logistic,0.3362215738601678,
+Maldives,2019,0.0,Stag_Tuned_Expanded_Logistic,0.4239249132371107,
+Maldives,2020,0.0,Stag_Tuned_Expanded_Logistic,0.820054189928556,
+Maldives,2021,0.0,Stag_Tuned_Expanded_Logistic,0.0008836524668505762,
+Mexico,2018,0.0,Stag_Tuned_Expanded_Logistic,0.39082467067322785,
+Mexico,2019,0.0,Stag_Tuned_Expanded_Logistic,0.44192485353132976,
+Mexico,2020,0.0,Stag_Tuned_Expanded_Logistic,0.5635060220485867,
+Mexico,2021,0.0,Stag_Tuned_Expanded_Logistic,0.163786379543464,
+Moldova,2018,0.0,Stag_Tuned_Expanded_Logistic,0.24561536584934923,
+Moldova,2019,0.0,Stag_Tuned_Expanded_Logistic,0.2966984735917684,
+Moldova,2020,0.0,Stag_Tuned_Expanded_Logistic,0.36930494480203935,
+Moldova,2021,1.0,Stag_Tuned_Expanded_Logistic,0.04436054145327079,
+Mongolia,2018,0.0,Stag_Tuned_Expanded_Logistic,0.20530014743115216,
+Mongolia,2019,0.0,Stag_Tuned_Expanded_Logistic,0.5086129344233479,
+Mongolia,2020,0.0,Stag_Tuned_Expanded_Logistic,0.464539508100327,
+Mongolia,2021,0.0,Stag_Tuned_Expanded_Logistic,0.500983877107062,
+Morocco,2018,0.0,Stag_Tuned_Expanded_Logistic,0.42079980059247796,
+Morocco,2019,0.0,Stag_Tuned_Expanded_Logistic,0.4916380479263424,
+Morocco,2020,0.0,Stag_Tuned_Expanded_Logistic,0.669295872543151,
+Morocco,2021,0.0,Stag_Tuned_Expanded_Logistic,0.21056035274080606,
+Myanmar,2018,0.0,Stag_Tuned_Expanded_Logistic,0.31731821621523026,
+Myanmar,2019,0.0,Stag_Tuned_Expanded_Logistic,0.32142377009590656,
+Myanmar,2020,0.0,Stag_Tuned_Expanded_Logistic,0.38874403372571525,
+Myanmar,2021,0.0,Stag_Tuned_Expanded_Logistic,0.5302805945541134,
+Nepal,2018,0.0,Stag_Tuned_Expanded_Logistic,0.2816806605226935,
+Nepal,2019,0.0,Stag_Tuned_Expanded_Logistic,0.5529962373687565,
+Nepal,2020,0.0,Stag_Tuned_Expanded_Logistic,0.7279872552868484,
+Nepal,2021,0.0,Stag_Tuned_Expanded_Logistic,0.4942724737940852,
+Nigeria,2018,0.0,Stag_Tuned_Expanded_Logistic,0.47219423099309854,
+Nigeria,2019,1.0,Stag_Tuned_Expanded_Logistic,0.5075268351376868,
+Nigeria,2020,0.0,Stag_Tuned_Expanded_Logistic,0.6642307545305522,
+Nigeria,2021,0.0,Stag_Tuned_Expanded_Logistic,0.5062403623186644,
+Oman,2018,0.0,Stag_Tuned_Expanded_Logistic,0.4625767522176309,
+Oman,2019,0.0,Stag_Tuned_Expanded_Logistic,0.4831866500422847,
+Oman,2020,0.0,Stag_Tuned_Expanded_Logistic,0.5319476677639805,
+Oman,2021,0.0,Stag_Tuned_Expanded_Logistic,0.2987962981196466,
+Pakistan,2018,1.0,Stag_Tuned_Expanded_Logistic,0.4980152124989828,
+Pakistan,2019,1.0,Stag_Tuned_Expanded_Logistic,0.6058769947372235,
+Pakistan,2020,0.0,Stag_Tuned_Expanded_Logistic,0.6868143921819563,
+Pakistan,2021,0.0,Stag_Tuned_Expanded_Logistic,0.48142546444594203,
+Papua New Guinea,2018,0.0,Stag_Tuned_Expanded_Logistic,0.49139032495784496,
+Papua New Guinea,2019,0.0,Stag_Tuned_Expanded_Logistic,0.3441046402675874,
+Papua New Guinea,2020,0.0,Stag_Tuned_Expanded_Logistic,0.4174875503060113,
+Papua New Guinea,2021,0.0,Stag_Tuned_Expanded_Logistic,0.4190572932784084,
+Philippines,2018,0.0,Stag_Tuned_Expanded_Logistic,0.4824240483797701,
+Philippines,2019,0.0,Stag_Tuned_Expanded_Logistic,0.44293906487241047,
+Philippines,2020,1.0,Stag_Tuned_Expanded_Logistic,0.6394348605853595,
+Philippines,2021,0.0,Stag_Tuned_Expanded_Logistic,0.31207994033857744,
+Qatar,2018,0.0,Stag_Tuned_Expanded_Logistic,0.3584463953720054,
+Qatar,2019,0.0,Stag_Tuned_Expanded_Logistic,0.2880974089124036,
+Qatar,2020,0.0,Stag_Tuned_Expanded_Logistic,0.35342946205192133,
+Qatar,2021,0.0,Stag_Tuned_Expanded_Logistic,0.2900151997910815,
+Samoa,2018,0.0,Stag_Tuned_Expanded_Logistic,0.6155201480975023,
+Samoa,2019,0.0,Stag_Tuned_Expanded_Logistic,0.35837084689501214,
+Samoa,2020,0.0,Stag_Tuned_Expanded_Logistic,0.43912772995738214,
+Samoa,2021,0.0,Stag_Tuned_Expanded_Logistic,0.6297019649921028,
+Senegal,2018,0.0,Stag_Tuned_Expanded_Logistic,0.5102334176085014,
+Senegal,2019,1.0,Stag_Tuned_Expanded_Logistic,0.5921377953038778,
+Senegal,2020,0.0,Stag_Tuned_Expanded_Logistic,0.6558208468218497,
+Senegal,2021,0.0,Stag_Tuned_Expanded_Logistic,0.49121028431406544,
+Serbia,2018,0.0,Stag_Tuned_Expanded_Logistic,0.09088738134273627,
+Serbia,2019,0.0,Stag_Tuned_Expanded_Logistic,0.08528014885579241,
+Serbia,2020,0.0,Stag_Tuned_Expanded_Logistic,0.16242654453274472,
+Serbia,2021,0.0,Stag_Tuned_Expanded_Logistic,0.09979561172698523,
+South Africa,2018,0.0,Stag_Tuned_Expanded_Logistic,0.6568742793989231,
+South Africa,2019,0.0,Stag_Tuned_Expanded_Logistic,0.7170186113517941,
+South Africa,2020,0.0,Stag_Tuned_Expanded_Logistic,0.7564551568246234,
+South Africa,2021,0.0,Stag_Tuned_Expanded_Logistic,0.5818591113797673,
+Syrian Arab Republic,2018,0.0,Stag_Tuned_Expanded_Logistic,0.07146147415159407,
+Syrian Arab Republic,2019,0.0,Stag_Tuned_Expanded_Logistic,0.4208468249383013,
+Syrian Arab Republic,2020,0.0,Stag_Tuned_Expanded_Logistic,0.6385356748530253,
+Syrian Arab Republic,2021,0.0,Stag_Tuned_Expanded_Logistic,0.7205567006973996,
+Tajikistan,2018,0.0,Stag_Tuned_Expanded_Logistic,0.25740952204538603,
+Tajikistan,2019,0.0,Stag_Tuned_Expanded_Logistic,0.35326233207060614,
+Tajikistan,2020,0.0,Stag_Tuned_Expanded_Logistic,0.3975548079829492,
+Tajikistan,2021,0.0,Stag_Tuned_Expanded_Logistic,0.3223052603215061,
+Tanzania,2018,0.0,Stag_Tuned_Expanded_Logistic,0.33870777525690593,
+Tanzania,2019,0.0,Stag_Tuned_Expanded_Logistic,0.3413486450511924,
+Tanzania,2020,0.0,Stag_Tuned_Expanded_Logistic,0.37850745589034485,
+Tanzania,2021,0.0,Stag_Tuned_Expanded_Logistic,0.3467952970784354,
+Thailand,2018,0.0,Stag_Tuned_Expanded_Logistic,0.421559644195497,
+Thailand,2019,0.0,Stag_Tuned_Expanded_Logistic,0.4733621487164559,
+Thailand,2020,0.0,Stag_Tuned_Expanded_Logistic,0.5603587250783096,
+Thailand,2021,0.0,Stag_Tuned_Expanded_Logistic,0.3945854657832448,
+Tonga,2018,0.0,Stag_Tuned_Expanded_Logistic,0.4201384974796655,
+Tonga,2019,0.0,Stag_Tuned_Expanded_Logistic,0.38104964229134775,
+Tonga,2020,0.0,Stag_Tuned_Expanded_Logistic,0.2949537243027343,
+Tonga,2021,0.0,Stag_Tuned_Expanded_Logistic,0.3925649997840233,
+Tunisia,2018,1.0,Stag_Tuned_Expanded_Logistic,0.626992670732025,
+Tunisia,2019,1.0,Stag_Tuned_Expanded_Logistic,0.7189294413671011,
+Tunisia,2020,0.0,Stag_Tuned_Expanded_Logistic,0.7892132887394756,
+Tunisia,2021,0.0,Stag_Tuned_Expanded_Logistic,0.40070215498597667,
+Turkiye,2018,0.0,Stag_Tuned_Expanded_Logistic,0.25601154386761765,
+Turkiye,2019,0.0,Stag_Tuned_Expanded_Logistic,0.4522329660305812,
+Turkiye,2020,0.0,Stag_Tuned_Expanded_Logistic,0.3537316782754176,
+Turkiye,2021,0.0,Stag_Tuned_Expanded_Logistic,0.11889844582474997,
+Ukraine,2018,0.0,Stag_Tuned_Expanded_Logistic,0.36453593222879144,
+Ukraine,2019,0.0,Stag_Tuned_Expanded_Logistic,0.31167611481968555,
+Ukraine,2020,0.0,Stag_Tuned_Expanded_Logistic,0.3737303597057536,
+Ukraine,2021,0.0,Stag_Tuned_Expanded_Logistic,0.35932541859393435,
+Viet Nam,2018,0.0,Stag_Tuned_Expanded_Logistic,0.3298044960006176,
+Viet Nam,2019,0.0,Stag_Tuned_Expanded_Logistic,0.36709736689103617,
+Viet Nam,2020,0.0,Stag_Tuned_Expanded_Logistic,0.44987633962673035,
+Viet Nam,2021,0.0,Stag_Tuned_Expanded_Logistic,0.42367668923757185,
+West Bank and Gaza,2018,0.0,Stag_Tuned_Expanded_Logistic,0.5558402757374595,
+West Bank and Gaza,2019,0.0,Stag_Tuned_Expanded_Logistic,0.5224629842461043,
+West Bank and Gaza,2020,0.0,Stag_Tuned_Expanded_Logistic,0.6348567675341028,
+West Bank and Gaza,2021,0.0,Stag_Tuned_Expanded_Logistic,0.2134360332033431,
+"Yemen, Rep.",2018,0.0,Stag_Tuned_Expanded_Logistic,0.3042393972789396,
+"Yemen, Rep.",2019,1.0,Stag_Tuned_Expanded_Logistic,0.5809933643279093,
+"Yemen, Rep.",2020,1.0,Stag_Tuned_Expanded_Logistic,0.7127522462489225,
+"Yemen, Rep.",2021,0.0,Stag_Tuned_Expanded_Logistic,0.7571335094662387,
+Albania,2018,,Slowdown_Original_Logistic,0.21513237080318265,0.0
+Albania,2019,,Slowdown_Original_Logistic,0.13465171182371433,1.0
+Albania,2020,,Slowdown_Original_Logistic,0.030807188340115033,0.0
+Albania,2021,,Slowdown_Original_Logistic,0.5663898259087231,1.0
+Argentina,2018,,Slowdown_Original_Logistic,0.3793556840850289,0.0
+Argentina,2019,,Slowdown_Original_Logistic,0.762775358840571,1.0
+Argentina,2020,,Slowdown_Original_Logistic,0.04479208639436602,0.0
+Argentina,2021,,Slowdown_Original_Logistic,0.9927835336888848,1.0
+Azerbaijan,2018,,Slowdown_Original_Logistic,0.28465831616981235,0.0
+Azerbaijan,2019,,Slowdown_Original_Logistic,0.4754173395206545,1.0
+Azerbaijan,2020,,Slowdown_Original_Logistic,0.07708256801056163,0.0
+Azerbaijan,2021,,Slowdown_Original_Logistic,0.7626766216955254,0.0
+Bahrain,2018,,Slowdown_Original_Logistic,0.3076659536955703,0.0
+Bahrain,2019,,Slowdown_Original_Logistic,0.2844590322454784,1.0
+Bahrain,2020,,Slowdown_Original_Logistic,0.03234080838575518,0.0
+Bahrain,2021,,Slowdown_Original_Logistic,0.5245738310826523,0.0
+Bangladesh,2018,,Slowdown_Original_Logistic,0.19908008843644975,0.0
+Bangladesh,2019,,Slowdown_Original_Logistic,0.22805714140934108,1.0
+Bangladesh,2020,,Slowdown_Original_Logistic,0.06792431655165171,0.0
+Bangladesh,2021,,Slowdown_Original_Logistic,0.19575060934610963,0.0
+Bhutan,2018,,Slowdown_Original_Logistic,0.2815223814850014,0.0
+Bhutan,2019,,Slowdown_Original_Logistic,0.5124538029429699,1.0
+Bhutan,2020,,Slowdown_Original_Logistic,0.008538683213513209,0.0
+Bhutan,2021,,Slowdown_Original_Logistic,0.5064825992039543,0.0
+Brazil,2018,,Slowdown_Original_Logistic,0.5939697107277319,0.0
+Brazil,2019,,Slowdown_Original_Logistic,0.5019139371599345,1.0
+Brazil,2020,,Slowdown_Original_Logistic,0.1735531904537994,0.0
+Brazil,2021,,Slowdown_Original_Logistic,0.8252968178309066,0.0
+Brunei Darussalam,2018,,Slowdown_Original_Logistic,0.447419914720739,0.0
+Brunei Darussalam,2019,,Slowdown_Original_Logistic,0.7182206461048525,1.0
+Brunei Darussalam,2020,,Slowdown_Original_Logistic,0.4871443751187575,1.0
+Brunei Darussalam,2021,,Slowdown_Original_Logistic,0.3518142420017183,0.0
+Cambodia,2018,,Slowdown_Original_Logistic,0.41894222099379363,0.0
+Cambodia,2019,,Slowdown_Original_Logistic,0.3550248473109478,1.0
+Cambodia,2020,,Slowdown_Original_Logistic,0.021778020457620156,0.0
+Cambodia,2021,,Slowdown_Original_Logistic,0.14868499796609394,0.0
+China,2018,,Slowdown_Original_Logistic,0.16827301271491898,0.0
+China,2019,,Slowdown_Original_Logistic,0.1403033963041524,1.0
+China,2020,,Slowdown_Original_Logistic,0.049475808601931875,0.0
+China,2021,,Slowdown_Original_Logistic,0.2601033722449256,1.0
+Colombia,2018,,Slowdown_Original_Logistic,0.28976679958894735,0.0
+Colombia,2019,,Slowdown_Original_Logistic,0.3177272211412859,1.0
+Colombia,2020,,Slowdown_Original_Logistic,0.012353397028529195,0.0
+Colombia,2021,,Slowdown_Original_Logistic,0.8886580437649454,1.0
+"Egypt, Arab Rep.",2018,,Slowdown_Original_Logistic,0.263608921946185,0.0
+"Egypt, Arab Rep.",2019,,Slowdown_Original_Logistic,0.42917246352639654,1.0
+"Egypt, Arab Rep.",2020,,Slowdown_Original_Logistic,0.19208857096508059,0.0
+"Egypt, Arab Rep.",2021,,Slowdown_Original_Logistic,0.2248391392555634,0.0
+Ethiopia,2018,,Slowdown_Original_Logistic,0.19899885783498011,0.0
+Ethiopia,2019,,Slowdown_Original_Logistic,0.3010034852620637,1.0
+Ethiopia,2020,,Slowdown_Original_Logistic,0.21544621165204997,0.0
+Ethiopia,2021,,Slowdown_Original_Logistic,0.27567410857116065,0.0
+Fiji,2018,,Slowdown_Original_Logistic,0.5468545212031175,1.0
+Fiji,2019,,Slowdown_Original_Logistic,0.21071359015373817,1.0
+Fiji,2020,,Slowdown_Original_Logistic,0.0021707422114510357,0.0
+Fiji,2021,,Slowdown_Original_Logistic,0.1668641440768805,0.0
+Ghana,2018,,Slowdown_Original_Logistic,0.41501977240336263,0.0
+Ghana,2019,,Slowdown_Original_Logistic,0.45685221381452523,1.0
+Ghana,2020,,Slowdown_Original_Logistic,0.14962668625178735,0.0
+Ghana,2021,,Slowdown_Original_Logistic,0.38484490863167864,0.0
+India,2018,,Slowdown_Original_Logistic,0.3129852136700161,1.0
+India,2019,,Slowdown_Original_Logistic,0.189661749739869,1.0
+India,2020,,Slowdown_Original_Logistic,0.014505110979737069,0.0
+India,2021,,Slowdown_Original_Logistic,0.6277015021502766,1.0
+Indonesia,2018,,Slowdown_Original_Logistic,0.11544589503239107,0.0
+Indonesia,2019,,Slowdown_Original_Logistic,0.13149086453875078,1.0
+Indonesia,2020,,Slowdown_Original_Logistic,0.014908138958220005,0.0
+Indonesia,2021,,Slowdown_Original_Logistic,0.09767299410011195,0.0
+"Iran, Islamic Rep.",2018,,Slowdown_Original_Logistic,0.23636760541054722,0.0
+"Iran, Islamic Rep.",2019,,Slowdown_Original_Logistic,0.6756040174727681,0.0
+"Iran, Islamic Rep.",2020,,Slowdown_Original_Logistic,0.718183600636714,0.0
+"Iran, Islamic Rep.",2021,,Slowdown_Original_Logistic,0.924997728928329,0.0
+Iraq,2018,,Slowdown_Original_Logistic,0.2633740958965688,0.0
+Iraq,2019,,Slowdown_Original_Logistic,0.4711889540183424,1.0
+Iraq,2020,,Slowdown_Original_Logistic,0.005001704952568634,0.0
+Iraq,2021,,Slowdown_Original_Logistic,0.35920101468259025,0.0
+Jamaica,2018,,Slowdown_Original_Logistic,0.46176739587789906,0.0
+Jamaica,2019,,Slowdown_Original_Logistic,0.38657544636253033,1.0
+Jamaica,2020,,Slowdown_Original_Logistic,0.02956458534329208,0.0
+Jamaica,2021,,Slowdown_Original_Logistic,0.7427518500643538,0.0
+Jordan,2018,,Slowdown_Original_Logistic,0.20261454614690538,0.0
+Jordan,2019,,Slowdown_Original_Logistic,0.1845553511300614,1.0
+Jordan,2020,,Slowdown_Original_Logistic,0.06953040201493675,0.0
+Jordan,2021,,Slowdown_Original_Logistic,0.30369976777253443,0.0
+Kazakhstan,2018,,Slowdown_Original_Logistic,0.4260755205729657,0.0
+Kazakhstan,2019,,Slowdown_Original_Logistic,0.4145380109890826,1.0
+Kazakhstan,2020,,Slowdown_Original_Logistic,0.0959058693064587,0.0
+Kazakhstan,2021,,Slowdown_Original_Logistic,0.4415341146311278,0.0
+Kenya,2018,,Slowdown_Original_Logistic,0.29589434139449977,0.0
+Kenya,2019,,Slowdown_Original_Logistic,0.31480284614873183,1.0
+Kenya,2020,,Slowdown_Original_Logistic,0.08332148836037845,0.0
+Kenya,2021,,Slowdown_Original_Logistic,0.5229556338373277,1.0
+Kuwait,2018,,Slowdown_Original_Logistic,0.5226166140634358,0.0
+Kuwait,2019,,Slowdown_Original_Logistic,0.5121872326286538,1.0
+Kuwait,2020,,Slowdown_Original_Logistic,0.09814907310186487,0.0
+Kuwait,2021,,Slowdown_Original_Logistic,0.5166095780018062,0.0
+Kyrgyz Republic,2018,,Slowdown_Original_Logistic,0.39106472273941184,0.0
+Kyrgyz Republic,2019,,Slowdown_Original_Logistic,0.4623647930013184,1.0
+Kyrgyz Republic,2020,,Slowdown_Original_Logistic,0.0442372025985063,0.0
+Kyrgyz Republic,2021,,Slowdown_Original_Logistic,0.7403506292492273,0.0
+Lao PDR,2018,,Slowdown_Original_Logistic,0.1369669869778371,0.0
+Lao PDR,2019,,Slowdown_Original_Logistic,0.11387740566970271,1.0
+Lao PDR,2020,,Slowdown_Original_Logistic,0.032650243189306954,0.0
+Lao PDR,2021,,Slowdown_Original_Logistic,0.053638714370122034,0.0
+Lebanon,2018,,Slowdown_Original_Logistic,0.20823796765695415,1.0
+Lebanon,2019,,Slowdown_Original_Logistic,0.0495740436736091,1.0
+Lebanon,2020,,Slowdown_Original_Logistic,0.3508296611599841,0.0
+Lebanon,2021,,Slowdown_Original_Logistic,0.9926864327995633,0.0
+Malaysia,2018,,Slowdown_Original_Logistic,0.2562877373462968,0.0
+Malaysia,2019,,Slowdown_Original_Logistic,0.26349753894460576,1.0
+Malaysia,2020,,Slowdown_Original_Logistic,0.015618905147748288,0.0
+Malaysia,2021,,Slowdown_Original_Logistic,0.28865611187587337,0.0
+Maldives,2018,,Slowdown_Original_Logistic,0.6156584152899729,0.0
+Maldives,2019,,Slowdown_Original_Logistic,0.5459094606188499,1.0
+Maldives,2020,,Slowdown_Original_Logistic,9.25000578923085e-06,0.0
+Maldives,2021,,Slowdown_Original_Logistic,0.9999465079292137,1.0
+Mexico,2018,,Slowdown_Original_Logistic,0.3433042220571858,1.0
+Mexico,2019,,Slowdown_Original_Logistic,0.2066482335623349,1.0
+Mexico,2020,,Slowdown_Original_Logistic,0.02578322229351364,0.0
+Mexico,2021,,Slowdown_Original_Logistic,0.7386360318887759,1.0
+Moldova,2018,,Slowdown_Original_Logistic,0.4006300827357484,0.0
+Moldova,2019,,Slowdown_Original_Logistic,0.43109870322790683,1.0
+Moldova,2020,,Slowdown_Original_Logistic,0.02101693867114742,0.0
+Moldova,2021,,Slowdown_Original_Logistic,0.9511735131796767,1.0
+Mongolia,2018,,Slowdown_Original_Logistic,0.5897496093472815,1.0
+Mongolia,2019,,Slowdown_Original_Logistic,0.2870893350534784,1.0
+Mongolia,2020,,Slowdown_Original_Logistic,0.03519224742897928,0.0
+Mongolia,2021,,Slowdown_Original_Logistic,0.20688599536573643,0.0
+Morocco,2018,,Slowdown_Original_Logistic,0.3342755989179523,0.0
+Morocco,2019,,Slowdown_Original_Logistic,0.2791207235243705,1.0
+Morocco,2020,,Slowdown_Original_Logistic,0.01985847812519808,0.0
+Morocco,2021,,Slowdown_Original_Logistic,0.739017219581683,1.0
+Myanmar,2018,,Slowdown_Original_Logistic,0.18092043758214954,0.0
+Myanmar,2019,,Slowdown_Original_Logistic,0.18407518366327547,1.0
+Myanmar,2020,,Slowdown_Original_Logistic,0.001192424917548756,1.0
+Myanmar,2021,,Slowdown_Original_Logistic,0.0008077738133674164,0.0
+Nepal,2018,,Slowdown_Original_Logistic,0.5771976089853291,0.0
+Nepal,2019,,Slowdown_Original_Logistic,0.4524685979372233,1.0
+Nepal,2020,,Slowdown_Original_Logistic,0.04262012140765732,0.0
+Nepal,2021,,Slowdown_Original_Logistic,0.3883798116023217,0.0
+Nigeria,2018,,Slowdown_Original_Logistic,0.2931746929551621,0.0
+Nigeria,2019,,Slowdown_Original_Logistic,0.3479782928985389,1.0
+Nigeria,2020,,Slowdown_Original_Logistic,0.0453698718472293,0.0
+Nigeria,2021,,Slowdown_Original_Logistic,0.38485458211872464,0.0
+Oman,2018,,Slowdown_Original_Logistic,0.3105650468451879,1.0
+Oman,2019,,Slowdown_Original_Logistic,0.17854928734337727,1.0
+Oman,2020,,Slowdown_Original_Logistic,0.09449837994158147,0.0
+Oman,2021,,Slowdown_Original_Logistic,0.4935266557991301,0.0
+Pakistan,2018,,Slowdown_Original_Logistic,0.3986119217848233,1.0
+Pakistan,2019,,Slowdown_Original_Logistic,0.25720594500276067,1.0
+Pakistan,2020,,Slowdown_Original_Logistic,0.07622870338442556,0.0
+Pakistan,2021,,Slowdown_Original_Logistic,0.528369509739849,0.0
+Papua New Guinea,2018,,Slowdown_Original_Logistic,0.1409557092951366,0.0
+Papua New Guinea,2019,,Slowdown_Original_Logistic,0.41971848163082814,1.0
+Papua New Guinea,2020,,Slowdown_Original_Logistic,0.07698397896276696,0.0
+Papua New Guinea,2021,,Slowdown_Original_Logistic,0.15201876169695705,0.0
+Philippines,2018,,Slowdown_Original_Logistic,0.4828276216286173,0.0
+Philippines,2019,,Slowdown_Original_Logistic,0.38506706381533606,1.0
+Philippines,2020,,Slowdown_Original_Logistic,0.00831616682872588,0.0
+Philippines,2021,,Slowdown_Original_Logistic,0.47776993800241474,0.0
+Qatar,2018,,Slowdown_Original_Logistic,0.17598248500231595,0.0
+Qatar,2019,,Slowdown_Original_Logistic,0.14429546777213456,1.0
+Qatar,2020,,Slowdown_Original_Logistic,0.04187163167806405,0.0
+Qatar,2021,,Slowdown_Original_Logistic,0.25370443322559655,0.0
+Samoa,2018,,Slowdown_Original_Logistic,0.3811193550890569,0.0
+Samoa,2019,,Slowdown_Original_Logistic,0.6725399166115905,1.0
+Samoa,2020,,Slowdown_Original_Logistic,0.176035967490335,0.0
+Samoa,2021,,Slowdown_Original_Logistic,0.1755120747170541,0.0
+Senegal,2018,,Slowdown_Original_Logistic,0.31146204888764095,0.0
+Senegal,2019,,Slowdown_Original_Logistic,0.24777423068314958,1.0
+Senegal,2020,,Slowdown_Original_Logistic,0.10317283137116814,0.0
+Senegal,2021,,Slowdown_Original_Logistic,0.3666671619548048,1.0
+Serbia,2018,,Slowdown_Original_Logistic,0.4955389842154271,0.0
+Serbia,2019,,Slowdown_Original_Logistic,0.5581462316834819,1.0
+Serbia,2020,,Slowdown_Original_Logistic,0.16237494584482084,0.0
+Serbia,2021,,Slowdown_Original_Logistic,0.7255478214397996,1.0
+South Africa,2018,,Slowdown_Original_Logistic,0.2666834015961261,0.0
+South Africa,2019,,Slowdown_Original_Logistic,0.16717011196563158,1.0
+South Africa,2020,,Slowdown_Original_Logistic,0.03338650702259891,0.0
+South Africa,2021,,Slowdown_Original_Logistic,0.4175940163567457,1.0
+Syrian Arab Republic,2018,,Slowdown_Original_Logistic,0.28925410278054475,0.0
+Syrian Arab Republic,2019,,Slowdown_Original_Logistic,0.5707404574962779,0.0
+Syrian Arab Republic,2020,,Slowdown_Original_Logistic,0.5179875164560533,0.0
+Syrian Arab Republic,2021,,Slowdown_Original_Logistic,0.5219645985799268,0.0
+Tajikistan,2018,,Slowdown_Original_Logistic,0.3347048222480557,0.0
+Tajikistan,2019,,Slowdown_Original_Logistic,0.44064264137301445,1.0
+Tajikistan,2020,,Slowdown_Original_Logistic,0.19986166459041205,0.0
+Tajikistan,2021,,Slowdown_Original_Logistic,0.5554652241505385,0.0
+Tanzania,2018,,Slowdown_Original_Logistic,0.17025879464431412,0.0
+Tanzania,2019,,Slowdown_Original_Logistic,0.20241954366620735,1.0
+Tanzania,2020,,Slowdown_Original_Logistic,0.07530644253015227,0.0
+Tanzania,2021,,Slowdown_Original_Logistic,0.15046301412893223,0.0
+Thailand,2018,,Slowdown_Original_Logistic,0.5356404084172639,1.0
+Thailand,2019,,Slowdown_Original_Logistic,0.3718902244810781,1.0
+Thailand,2020,,Slowdown_Original_Logistic,0.04808771031606151,0.0
+Thailand,2021,,Slowdown_Original_Logistic,0.4219606996734849,0.0
+Tonga,2018,,Slowdown_Original_Logistic,0.24782498300988695,0.0
+Tonga,2019,,Slowdown_Original_Logistic,0.2165415681630767,0.0
+Tonga,2020,,Slowdown_Original_Logistic,0.3451629681232526,1.0
+Tonga,2021,,Slowdown_Original_Logistic,0.30160806917776867,0.0
+Tunisia,2018,,Slowdown_Original_Logistic,0.4758334646326088,0.0
+Tunisia,2019,,Slowdown_Original_Logistic,0.32820518802231563,1.0
+Tunisia,2020,,Slowdown_Original_Logistic,0.027333193357828467,0.0
+Tunisia,2021,,Slowdown_Original_Logistic,0.6911529133044013,0.0
+Turkiye,2018,,Slowdown_Original_Logistic,0.6482664931149997,1.0
+Turkiye,2019,,Slowdown_Original_Logistic,0.35107175602447976,0.0
+Turkiye,2020,,Slowdown_Original_Logistic,0.5009631992994895,0.0
+Turkiye,2021,,Slowdown_Original_Logistic,0.9744934842553548,1.0
+Ukraine,2018,,Slowdown_Original_Logistic,0.5721417060104114,0.0
+Ukraine,2019,,Slowdown_Original_Logistic,0.5315489854040069,1.0
+Ukraine,2020,,Slowdown_Original_Logistic,0.08327572482490522,0.0
+Ukraine,2021,,Slowdown_Original_Logistic,0.6616370537613876,1.0
+Viet Nam,2018,,Slowdown_Original_Logistic,0.1877896936334504,0.0
+Viet Nam,2019,,Slowdown_Original_Logistic,0.15395490858113955,1.0
+Viet Nam,2020,,Slowdown_Original_Logistic,0.05215129371024786,0.0
+Viet Nam,2021,,Slowdown_Original_Logistic,0.046320490673319566,0.0
+West Bank and Gaza,2018,,Slowdown_Original_Logistic,0.26515599962892455,0.0
+West Bank and Gaza,2019,,Slowdown_Original_Logistic,0.37158686271553215,1.0
+West Bank and Gaza,2020,,Slowdown_Original_Logistic,0.009561450700774845,0.0
+West Bank and Gaza,2021,,Slowdown_Original_Logistic,0.7707231796411134,1.0
+"Yemen, Rep.",2018,,Slowdown_Original_Logistic,0.5334637695987184,1.0
+"Yemen, Rep.",2019,,Slowdown_Original_Logistic,0.07595170304882144,0.0
+"Yemen, Rep.",2020,,Slowdown_Original_Logistic,0.05934309947749453,0.0
+"Yemen, Rep.",2021,,Slowdown_Original_Logistic,0.05818034887848227,0.0
+Albania,2018,,Slowdown_Original_XGBoost,0.13957563042640686,0.0
+Albania,2019,,Slowdown_Original_XGBoost,0.07849438488483429,1.0
+Albania,2020,,Slowdown_Original_XGBoost,0.03379841893911362,0.0
+Albania,2021,,Slowdown_Original_XGBoost,0.525989830493927,1.0
+Argentina,2018,,Slowdown_Original_XGBoost,0.12042932957410812,0.0
+Argentina,2019,,Slowdown_Original_XGBoost,0.13559088110923767,1.0
+Argentina,2020,,Slowdown_Original_XGBoost,0.13501514494419098,0.0
+Argentina,2021,,Slowdown_Original_XGBoost,0.8271786570549011,1.0
+Azerbaijan,2018,,Slowdown_Original_XGBoost,0.18114596605300903,0.0
+Azerbaijan,2019,,Slowdown_Original_XGBoost,0.20597538352012634,1.0
+Azerbaijan,2020,,Slowdown_Original_XGBoost,0.04587161913514137,0.0
+Azerbaijan,2021,,Slowdown_Original_XGBoost,0.47435715794563293,0.0
+Bahrain,2018,,Slowdown_Original_XGBoost,0.12623323500156403,0.0
+Bahrain,2019,,Slowdown_Original_XGBoost,0.11763611435890198,1.0
+Bahrain,2020,,Slowdown_Original_XGBoost,0.06259549409151077,0.0
+Bahrain,2021,,Slowdown_Original_XGBoost,0.3810116946697235,0.0
+Bangladesh,2018,,Slowdown_Original_XGBoost,0.12096093595027924,0.0
+Bangladesh,2019,,Slowdown_Original_XGBoost,0.2208334505558014,1.0
+Bangladesh,2020,,Slowdown_Original_XGBoost,0.13154998421669006,0.0
+Bangladesh,2021,,Slowdown_Original_XGBoost,0.11737125366926193,0.0
+Bhutan,2018,,Slowdown_Original_XGBoost,0.12173907458782196,0.0
+Bhutan,2019,,Slowdown_Original_XGBoost,0.28202468156814575,1.0
+Bhutan,2020,,Slowdown_Original_XGBoost,0.047238681465387344,0.0
+Bhutan,2021,,Slowdown_Original_XGBoost,0.2682919502258301,0.0
+Brazil,2018,,Slowdown_Original_XGBoost,0.16395215690135956,0.0
+Brazil,2019,,Slowdown_Original_XGBoost,0.13458235561847687,1.0
+Brazil,2020,,Slowdown_Original_XGBoost,0.05700767785310745,0.0
+Brazil,2021,,Slowdown_Original_XGBoost,0.38225796818733215,0.0
+Brunei Darussalam,2018,,Slowdown_Original_XGBoost,0.2118648886680603,0.0
+Brunei Darussalam,2019,,Slowdown_Original_XGBoost,0.34133365750312805,1.0
+Brunei Darussalam,2020,,Slowdown_Original_XGBoost,0.2774430215358734,1.0
+Brunei Darussalam,2021,,Slowdown_Original_XGBoost,0.07536584138870239,0.0
+Cambodia,2018,,Slowdown_Original_XGBoost,0.18266139924526215,0.0
+Cambodia,2019,,Slowdown_Original_XGBoost,0.17459845542907715,1.0
+Cambodia,2020,,Slowdown_Original_XGBoost,0.03935030847787857,0.0
+Cambodia,2021,,Slowdown_Original_XGBoost,0.173653244972229,0.0
+China,2018,,Slowdown_Original_XGBoost,0.08367802947759628,0.0
+China,2019,,Slowdown_Original_XGBoost,0.07566125690937042,1.0
+China,2020,,Slowdown_Original_XGBoost,0.059970129281282425,0.0
+China,2021,,Slowdown_Original_XGBoost,0.44177159667015076,1.0
+Colombia,2018,,Slowdown_Original_XGBoost,0.11588031053543091,0.0
+Colombia,2019,,Slowdown_Original_XGBoost,0.1889086216688156,1.0
+Colombia,2020,,Slowdown_Original_XGBoost,0.036121923476457596,0.0
+Colombia,2021,,Slowdown_Original_XGBoost,0.6243046522140503,1.0
+"Egypt, Arab Rep.",2018,,Slowdown_Original_XGBoost,0.22673963010311127,0.0
+"Egypt, Arab Rep.",2019,,Slowdown_Original_XGBoost,0.4037226438522339,1.0
+"Egypt, Arab Rep.",2020,,Slowdown_Original_XGBoost,0.18913894891738892,0.0
+"Egypt, Arab Rep.",2021,,Slowdown_Original_XGBoost,0.18695032596588135,0.0
+Ethiopia,2018,,Slowdown_Original_XGBoost,0.2289983183145523,0.0
+Ethiopia,2019,,Slowdown_Original_XGBoost,0.32824259996414185,1.0
+Ethiopia,2020,,Slowdown_Original_XGBoost,0.18391020596027374,0.0
+Ethiopia,2021,,Slowdown_Original_XGBoost,0.20756466686725616,0.0
+Fiji,2018,,Slowdown_Original_XGBoost,0.16345840692520142,1.0
+Fiji,2019,,Slowdown_Original_XGBoost,0.055251594632864,1.0
+Fiji,2020,,Slowdown_Original_XGBoost,0.05670018866658211,0.0
+Fiji,2021,,Slowdown_Original_XGBoost,0.10488004237413406,0.0
+Ghana,2018,,Slowdown_Original_XGBoost,0.4048602879047394,0.0
+Ghana,2019,,Slowdown_Original_XGBoost,0.13581037521362305,1.0
+Ghana,2020,,Slowdown_Original_XGBoost,0.0986350029706955,0.0
+Ghana,2021,,Slowdown_Original_XGBoost,0.16595086455345154,0.0
+India,2018,,Slowdown_Original_XGBoost,0.13849671185016632,1.0
+India,2019,,Slowdown_Original_XGBoost,0.16101621091365814,1.0
+India,2020,,Slowdown_Original_XGBoost,0.04074542224407196,0.0
+India,2021,,Slowdown_Original_XGBoost,0.5543590188026428,1.0
+Indonesia,2018,,Slowdown_Original_XGBoost,0.14871273934841156,0.0
+Indonesia,2019,,Slowdown_Original_XGBoost,0.14570695161819458,1.0
+Indonesia,2020,,Slowdown_Original_XGBoost,0.03700924292206764,0.0
+Indonesia,2021,,Slowdown_Original_XGBoost,0.15520800650119781,0.0
+"Iran, Islamic Rep.",2018,,Slowdown_Original_XGBoost,0.05958591401576996,0.0
+"Iran, Islamic Rep.",2019,,Slowdown_Original_XGBoost,0.06477539986371994,0.0
+"Iran, Islamic Rep.",2020,,Slowdown_Original_XGBoost,0.5949559807777405,0.0
+"Iran, Islamic Rep.",2021,,Slowdown_Original_XGBoost,0.49784302711486816,0.0
+Iraq,2018,,Slowdown_Original_XGBoost,0.14480750262737274,0.0
+Iraq,2019,,Slowdown_Original_XGBoost,0.4409956932067871,1.0
+Iraq,2020,,Slowdown_Original_XGBoost,0.07897349447011948,0.0
+Iraq,2021,,Slowdown_Original_XGBoost,0.15645630657672882,0.0
+Jamaica,2018,,Slowdown_Original_XGBoost,0.1794201135635376,0.0
+Jamaica,2019,,Slowdown_Original_XGBoost,0.18015924096107483,1.0
+Jamaica,2020,,Slowdown_Original_XGBoost,0.05022789537906647,0.0
+Jamaica,2021,,Slowdown_Original_XGBoost,0.4248725175857544,0.0
+Jordan,2018,,Slowdown_Original_XGBoost,0.0977361723780632,0.0
+Jordan,2019,,Slowdown_Original_XGBoost,0.0906268060207367,1.0
+Jordan,2020,,Slowdown_Original_XGBoost,0.059130605310201645,0.0
+Jordan,2021,,Slowdown_Original_XGBoost,0.1824123114347458,0.0
+Kazakhstan,2018,,Slowdown_Original_XGBoost,0.17799845337867737,0.0
+Kazakhstan,2019,,Slowdown_Original_XGBoost,0.20346492528915405,1.0
+Kazakhstan,2020,,Slowdown_Original_XGBoost,0.04363933950662613,0.0
+Kazakhstan,2021,,Slowdown_Original_XGBoost,0.24330608546733856,0.0
+Kenya,2018,,Slowdown_Original_XGBoost,0.1901431530714035,0.0
+Kenya,2019,,Slowdown_Original_XGBoost,0.23516027629375458,1.0
+Kenya,2020,,Slowdown_Original_XGBoost,0.0634719729423523,0.0
+Kenya,2021,,Slowdown_Original_XGBoost,0.3973977863788605,1.0
+Kuwait,2018,,Slowdown_Original_XGBoost,0.2491932362318039,0.0
+Kuwait,2019,,Slowdown_Original_XGBoost,0.26947587728500366,1.0
+Kuwait,2020,,Slowdown_Original_XGBoost,0.06411012262105942,0.0
+Kuwait,2021,,Slowdown_Original_XGBoost,0.17856067419052124,0.0
+Kyrgyz Republic,2018,,Slowdown_Original_XGBoost,0.13120312988758087,0.0
+Kyrgyz Republic,2019,,Slowdown_Original_XGBoost,0.16954518854618073,1.0
+Kyrgyz Republic,2020,,Slowdown_Original_XGBoost,0.05023834854364395,0.0
+Kyrgyz Republic,2021,,Slowdown_Original_XGBoost,0.4120570421218872,0.0
+Lao PDR,2018,,Slowdown_Original_XGBoost,0.09458761662244797,0.0
+Lao PDR,2019,,Slowdown_Original_XGBoost,0.09065117686986923,1.0
+Lao PDR,2020,,Slowdown_Original_XGBoost,0.061258330941200256,0.0
+Lao PDR,2021,,Slowdown_Original_XGBoost,0.12843067944049835,0.0
+Lebanon,2018,,Slowdown_Original_XGBoost,0.04973822087049484,1.0
+Lebanon,2019,,Slowdown_Original_XGBoost,0.0424778051674366,1.0
+Lebanon,2020,,Slowdown_Original_XGBoost,0.086109459400177,0.0
+Lebanon,2021,,Slowdown_Original_XGBoost,0.08689906448125839,0.0
+Malaysia,2018,,Slowdown_Original_XGBoost,0.2441546618938446,0.0
+Malaysia,2019,,Slowdown_Original_XGBoost,0.17427848279476166,1.0
+Malaysia,2020,,Slowdown_Original_XGBoost,0.05242525041103363,0.0
+Malaysia,2021,,Slowdown_Original_XGBoost,0.3161373436450958,0.0
+Maldives,2018,,Slowdown_Original_XGBoost,0.3823169767856598,0.0
+Maldives,2019,,Slowdown_Original_XGBoost,0.13197346031665802,1.0
+Maldives,2020,,Slowdown_Original_XGBoost,0.0420820377767086,0.0
+Maldives,2021,,Slowdown_Original_XGBoost,0.8475705981254578,1.0
+Mexico,2018,,Slowdown_Original_XGBoost,0.13815531134605408,1.0
+Mexico,2019,,Slowdown_Original_XGBoost,0.10783064365386963,1.0
+Mexico,2020,,Slowdown_Original_XGBoost,0.050569187849760056,0.0
+Mexico,2021,,Slowdown_Original_XGBoost,0.5876654982566833,1.0
+Moldova,2018,,Slowdown_Original_XGBoost,0.10010069608688354,0.0
+Moldova,2019,,Slowdown_Original_XGBoost,0.13494819402694702,1.0
+Moldova,2020,,Slowdown_Original_XGBoost,0.045780740678310394,0.0
+Moldova,2021,,Slowdown_Original_XGBoost,0.7556308507919312,1.0
+Mongolia,2018,,Slowdown_Original_XGBoost,0.5518063902854919,1.0
+Mongolia,2019,,Slowdown_Original_XGBoost,0.1705096811056137,1.0
+Mongolia,2020,,Slowdown_Original_XGBoost,0.027563538402318954,0.0
+Mongolia,2021,,Slowdown_Original_XGBoost,0.19042542576789856,0.0
+Morocco,2018,,Slowdown_Original_XGBoost,0.1604483723640442,0.0
+Morocco,2019,,Slowdown_Original_XGBoost,0.15003801882266998,1.0
+Morocco,2020,,Slowdown_Original_XGBoost,0.04740031808614731,0.0
+Morocco,2021,,Slowdown_Original_XGBoost,0.4550721049308777,1.0
+Myanmar,2018,,Slowdown_Original_XGBoost,0.11878124624490738,0.0
+Myanmar,2019,,Slowdown_Original_XGBoost,0.08754536509513855,1.0
+Myanmar,2020,,Slowdown_Original_XGBoost,0.017335638403892517,1.0
+Myanmar,2021,,Slowdown_Original_XGBoost,0.03590438887476921,0.0
+Nepal,2018,,Slowdown_Original_XGBoost,0.5958346128463745,0.0
+Nepal,2019,,Slowdown_Original_XGBoost,0.23616348206996918,1.0
+Nepal,2020,,Slowdown_Original_XGBoost,0.04440607130527496,0.0
+Nepal,2021,,Slowdown_Original_XGBoost,0.19420050084590912,0.0
+Nigeria,2018,,Slowdown_Original_XGBoost,0.1917990893125534,0.0
+Nigeria,2019,,Slowdown_Original_XGBoost,0.23321625590324402,1.0
+Nigeria,2020,,Slowdown_Original_XGBoost,0.08489362895488739,0.0
+Nigeria,2021,,Slowdown_Original_XGBoost,0.3520929217338562,0.0
+Oman,2018,,Slowdown_Original_XGBoost,0.14062753319740295,1.0
+Oman,2019,,Slowdown_Original_XGBoost,0.06826239079236984,1.0
+Oman,2020,,Slowdown_Original_XGBoost,0.08177527040243149,0.0
+Oman,2021,,Slowdown_Original_XGBoost,0.299054354429245,0.0
+Pakistan,2018,,Slowdown_Original_XGBoost,0.1333656907081604,1.0
+Pakistan,2019,,Slowdown_Original_XGBoost,0.18030712008476257,1.0
+Pakistan,2020,,Slowdown_Original_XGBoost,0.028325209394097328,0.0
+Pakistan,2021,,Slowdown_Original_XGBoost,0.356492817401886,0.0
+Papua New Guinea,2018,,Slowdown_Original_XGBoost,0.050958894193172455,0.0
+Papua New Guinea,2019,,Slowdown_Original_XGBoost,0.19847476482391357,1.0
+Papua New Guinea,2020,,Slowdown_Original_XGBoost,0.038516364991664886,0.0
+Papua New Guinea,2021,,Slowdown_Original_XGBoost,0.09142150729894638,0.0
+Philippines,2018,,Slowdown_Original_XGBoost,0.098611980676651,0.0
+Philippines,2019,,Slowdown_Original_XGBoost,0.11583226919174194,1.0
+Philippines,2020,,Slowdown_Original_XGBoost,0.03263041004538536,0.0
+Philippines,2021,,Slowdown_Original_XGBoost,0.2049219161272049,0.0
+Qatar,2018,,Slowdown_Original_XGBoost,0.21249070763587952,0.0
+Qatar,2019,,Slowdown_Original_XGBoost,0.21300138533115387,1.0
+Qatar,2020,,Slowdown_Original_XGBoost,0.09167612344026566,0.0
+Qatar,2021,,Slowdown_Original_XGBoost,0.2900293171405792,0.0
+Samoa,2018,,Slowdown_Original_XGBoost,0.06973879039287567,0.0
+Samoa,2019,,Slowdown_Original_XGBoost,0.3096116781234741,1.0
+Samoa,2020,,Slowdown_Original_XGBoost,0.07295974344015121,0.0
+Samoa,2021,,Slowdown_Original_XGBoost,0.14617440104484558,0.0
+Senegal,2018,,Slowdown_Original_XGBoost,0.15405118465423584,0.0
+Senegal,2019,,Slowdown_Original_XGBoost,0.11192774027585983,1.0
+Senegal,2020,,Slowdown_Original_XGBoost,0.06946127116680145,0.0
+Senegal,2021,,Slowdown_Original_XGBoost,0.2850000858306885,1.0
+Serbia,2018,,Slowdown_Original_XGBoost,0.1789596974849701,0.0
+Serbia,2019,,Slowdown_Original_XGBoost,0.29561668634414673,1.0
+Serbia,2020,,Slowdown_Original_XGBoost,0.04644805192947388,0.0
+Serbia,2021,,Slowdown_Original_XGBoost,0.6793072819709778,1.0
+South Africa,2018,,Slowdown_Original_XGBoost,0.10530765354633331,0.0
+South Africa,2019,,Slowdown_Original_XGBoost,0.08213683217763901,1.0
+South Africa,2020,,Slowdown_Original_XGBoost,0.04824011027812958,0.0
+South Africa,2021,,Slowdown_Original_XGBoost,0.4141930937767029,1.0
+Syrian Arab Republic,2018,,Slowdown_Original_XGBoost,0.18795980513095856,0.0
+Syrian Arab Republic,2019,,Slowdown_Original_XGBoost,0.27685847878456116,0.0
+Syrian Arab Republic,2020,,Slowdown_Original_XGBoost,0.28453177213668823,0.0
+Syrian Arab Republic,2021,,Slowdown_Original_XGBoost,0.2376134991645813,0.0
+Tajikistan,2018,,Slowdown_Original_XGBoost,0.13348142802715302,0.0
+Tajikistan,2019,,Slowdown_Original_XGBoost,0.20510424673557281,1.0
+Tajikistan,2020,,Slowdown_Original_XGBoost,0.16216404736042023,0.0
+Tajikistan,2021,,Slowdown_Original_XGBoost,0.40551239252090454,0.0
+Tanzania,2018,,Slowdown_Original_XGBoost,0.09637834876775742,0.0
+Tanzania,2019,,Slowdown_Original_XGBoost,0.10173314809799194,1.0
+Tanzania,2020,,Slowdown_Original_XGBoost,0.0892532467842102,0.0
+Tanzania,2021,,Slowdown_Original_XGBoost,0.17488901317119598,0.0
+Thailand,2018,,Slowdown_Original_XGBoost,0.18185465037822723,1.0
+Thailand,2019,,Slowdown_Original_XGBoost,0.14460179209709167,1.0
+Thailand,2020,,Slowdown_Original_XGBoost,0.05732781067490578,0.0
+Thailand,2021,,Slowdown_Original_XGBoost,0.2941523492336273,0.0
+Tonga,2018,,Slowdown_Original_XGBoost,0.09538628906011581,0.0
+Tonga,2019,,Slowdown_Original_XGBoost,0.11702251434326172,0.0
+Tonga,2020,,Slowdown_Original_XGBoost,0.19832932949066162,1.0
+Tonga,2021,,Slowdown_Original_XGBoost,0.08837629109621048,0.0
+Tunisia,2018,,Slowdown_Original_XGBoost,0.12778891623020172,0.0
+Tunisia,2019,,Slowdown_Original_XGBoost,0.08674940466880798,1.0
+Tunisia,2020,,Slowdown_Original_XGBoost,0.0394432358443737,0.0
+Tunisia,2021,,Slowdown_Original_XGBoost,0.2343558967113495,0.0
+Turkiye,2018,,Slowdown_Original_XGBoost,0.38447311520576477,1.0
+Turkiye,2019,,Slowdown_Original_XGBoost,0.0897180438041687,0.0
+Turkiye,2020,,Slowdown_Original_XGBoost,0.1714911311864853,0.0
+Turkiye,2021,,Slowdown_Original_XGBoost,0.8029913306236267,1.0
+Ukraine,2018,,Slowdown_Original_XGBoost,0.2705346941947937,0.0
+Ukraine,2019,,Slowdown_Original_XGBoost,0.3201475143432617,1.0
+Ukraine,2020,,Slowdown_Original_XGBoost,0.053643327206373215,0.0
+Ukraine,2021,,Slowdown_Original_XGBoost,0.2570277750492096,1.0
+Viet Nam,2018,,Slowdown_Original_XGBoost,0.12180139124393463,0.0
+Viet Nam,2019,,Slowdown_Original_XGBoost,0.11588490754365921,1.0
+Viet Nam,2020,,Slowdown_Original_XGBoost,0.1186315268278122,0.0
+Viet Nam,2021,,Slowdown_Original_XGBoost,0.06912490725517273,0.0
+West Bank and Gaza,2018,,Slowdown_Original_XGBoost,0.09812292456626892,0.0
+West Bank and Gaza,2019,,Slowdown_Original_XGBoost,0.1252811849117279,1.0
+West Bank and Gaza,2020,,Slowdown_Original_XGBoost,0.04898352921009064,0.0
+West Bank and Gaza,2021,,Slowdown_Original_XGBoost,0.4150289297103882,1.0
+"Yemen, Rep.",2018,,Slowdown_Original_XGBoost,0.21483655273914337,1.0
+"Yemen, Rep.",2019,,Slowdown_Original_XGBoost,0.09844963997602463,0.0
+"Yemen, Rep.",2020,,Slowdown_Original_XGBoost,0.08679713308811188,0.0
+"Yemen, Rep.",2021,,Slowdown_Original_XGBoost,0.09629711508750916,0.0
+Albania,2018,,Slowdown_Tuned_XGBoost,0.3629172742366791,0.0
+Albania,2019,,Slowdown_Tuned_XGBoost,0.1824115812778473,1.0
+Albania,2020,,Slowdown_Tuned_XGBoost,0.059527501463890076,0.0
+Albania,2021,,Slowdown_Tuned_XGBoost,0.7477242946624756,1.0
+Argentina,2018,,Slowdown_Tuned_XGBoost,0.1893063485622406,0.0
+Argentina,2019,,Slowdown_Tuned_XGBoost,0.2571549415588379,1.0
+Argentina,2020,,Slowdown_Tuned_XGBoost,0.23561519384384155,0.0
+Argentina,2021,,Slowdown_Tuned_XGBoost,0.907599687576294,1.0
+Azerbaijan,2018,,Slowdown_Tuned_XGBoost,0.30299046635627747,0.0
+Azerbaijan,2019,,Slowdown_Tuned_XGBoost,0.4183846116065979,1.0
+Azerbaijan,2020,,Slowdown_Tuned_XGBoost,0.08084683865308762,0.0
+Azerbaijan,2021,,Slowdown_Tuned_XGBoost,0.6925292611122131,0.0
+Bahrain,2018,,Slowdown_Tuned_XGBoost,0.27869629859924316,0.0
+Bahrain,2019,,Slowdown_Tuned_XGBoost,0.25783440470695496,1.0
+Bahrain,2020,,Slowdown_Tuned_XGBoost,0.08984672278165817,0.0
+Bahrain,2021,,Slowdown_Tuned_XGBoost,0.6059305667877197,0.0
+Bangladesh,2018,,Slowdown_Tuned_XGBoost,0.23466485738754272,0.0
+Bangladesh,2019,,Slowdown_Tuned_XGBoost,0.3651050329208374,1.0
+Bangladesh,2020,,Slowdown_Tuned_XGBoost,0.25568222999572754,0.0
+Bangladesh,2021,,Slowdown_Tuned_XGBoost,0.23996779322624207,0.0
+Bhutan,2018,,Slowdown_Tuned_XGBoost,0.26193171739578247,0.0
+Bhutan,2019,,Slowdown_Tuned_XGBoost,0.5272916555404663,1.0
+Bhutan,2020,,Slowdown_Tuned_XGBoost,0.08992844074964523,0.0
+Bhutan,2021,,Slowdown_Tuned_XGBoost,0.46412283182144165,0.0
+Brazil,2018,,Slowdown_Tuned_XGBoost,0.32342612743377686,0.0
+Brazil,2019,,Slowdown_Tuned_XGBoost,0.2553984820842743,1.0
+Brazil,2020,,Slowdown_Tuned_XGBoost,0.08066632598638535,0.0
+Brazil,2021,,Slowdown_Tuned_XGBoost,0.5632690191268921,0.0
+Brunei Darussalam,2018,,Slowdown_Tuned_XGBoost,0.3621423542499542,0.0
+Brunei Darussalam,2019,,Slowdown_Tuned_XGBoost,0.551783561706543,1.0
+Brunei Darussalam,2020,,Slowdown_Tuned_XGBoost,0.511556088924408,1.0
+Brunei Darussalam,2021,,Slowdown_Tuned_XGBoost,0.13357621431350708,0.0
+Cambodia,2018,,Slowdown_Tuned_XGBoost,0.3525966703891754,0.0
+Cambodia,2019,,Slowdown_Tuned_XGBoost,0.35065263509750366,1.0
+Cambodia,2020,,Slowdown_Tuned_XGBoost,0.06227680668234825,0.0
+Cambodia,2021,,Slowdown_Tuned_XGBoost,0.34083208441734314,0.0
+China,2018,,Slowdown_Tuned_XGBoost,0.1846112310886383,0.0
+China,2019,,Slowdown_Tuned_XGBoost,0.1892411708831787,1.0
+China,2020,,Slowdown_Tuned_XGBoost,0.12258658558130264,0.0
+China,2021,,Slowdown_Tuned_XGBoost,0.5424060821533203,1.0
+Colombia,2018,,Slowdown_Tuned_XGBoost,0.2753593623638153,0.0
+Colombia,2019,,Slowdown_Tuned_XGBoost,0.41126319766044617,1.0
+Colombia,2020,,Slowdown_Tuned_XGBoost,0.05231611058115959,0.0
+Colombia,2021,,Slowdown_Tuned_XGBoost,0.7849205732345581,1.0
+"Egypt, Arab Rep.",2018,,Slowdown_Tuned_XGBoost,0.44449037313461304,0.0
+"Egypt, Arab Rep.",2019,,Slowdown_Tuned_XGBoost,0.6344215273857117,1.0
+"Egypt, Arab Rep.",2020,,Slowdown_Tuned_XGBoost,0.3503148853778839,0.0
+"Egypt, Arab Rep.",2021,,Slowdown_Tuned_XGBoost,0.3920677900314331,0.0
+Ethiopia,2018,,Slowdown_Tuned_XGBoost,0.4046286642551422,0.0
+Ethiopia,2019,,Slowdown_Tuned_XGBoost,0.5574713945388794,1.0
+Ethiopia,2020,,Slowdown_Tuned_XGBoost,0.3276427090167999,0.0
+Ethiopia,2021,,Slowdown_Tuned_XGBoost,0.32671499252319336,0.0
+Fiji,2018,,Slowdown_Tuned_XGBoost,0.3621283769607544,1.0
+Fiji,2019,,Slowdown_Tuned_XGBoost,0.11831240355968475,1.0
+Fiji,2020,,Slowdown_Tuned_XGBoost,0.09772223234176636,0.0
+Fiji,2021,,Slowdown_Tuned_XGBoost,0.17232146859169006,0.0
+Ghana,2018,,Slowdown_Tuned_XGBoost,0.6584427356719971,0.0
+Ghana,2019,,Slowdown_Tuned_XGBoost,0.2907133102416992,1.0
+Ghana,2020,,Slowdown_Tuned_XGBoost,0.23817668855190277,0.0
+Ghana,2021,,Slowdown_Tuned_XGBoost,0.3390432894229889,0.0
+India,2018,,Slowdown_Tuned_XGBoost,0.29200470447540283,1.0
+India,2019,,Slowdown_Tuned_XGBoost,0.35007962584495544,1.0
+India,2020,,Slowdown_Tuned_XGBoost,0.06853831559419632,0.0
+India,2021,,Slowdown_Tuned_XGBoost,0.7260820865631104,1.0
+Indonesia,2018,,Slowdown_Tuned_XGBoost,0.24920916557312012,0.0
+Indonesia,2019,,Slowdown_Tuned_XGBoost,0.26187863945961,1.0
+Indonesia,2020,,Slowdown_Tuned_XGBoost,0.05084935203194618,0.0
+Indonesia,2021,,Slowdown_Tuned_XGBoost,0.2738448679447174,0.0
+"Iran, Islamic Rep.",2018,,Slowdown_Tuned_XGBoost,0.1003972515463829,0.0
+"Iran, Islamic Rep.",2019,,Slowdown_Tuned_XGBoost,0.10570914298295975,0.0
+"Iran, Islamic Rep.",2020,,Slowdown_Tuned_XGBoost,0.7442947030067444,0.0
+"Iran, Islamic Rep.",2021,,Slowdown_Tuned_XGBoost,0.6279256343841553,0.0
+Iraq,2018,,Slowdown_Tuned_XGBoost,0.26699158549308777,0.0
+Iraq,2019,,Slowdown_Tuned_XGBoost,0.62320876121521,1.0
+Iraq,2020,,Slowdown_Tuned_XGBoost,0.09569861739873886,0.0
+Iraq,2021,,Slowdown_Tuned_XGBoost,0.3299069106578827,0.0
+Jamaica,2018,,Slowdown_Tuned_XGBoost,0.3988451361656189,0.0
+Jamaica,2019,,Slowdown_Tuned_XGBoost,0.38881972432136536,1.0
+Jamaica,2020,,Slowdown_Tuned_XGBoost,0.10059381276369095,0.0
+Jamaica,2021,,Slowdown_Tuned_XGBoost,0.6439470648765564,0.0
+Jordan,2018,,Slowdown_Tuned_XGBoost,0.20425879955291748,0.0
+Jordan,2019,,Slowdown_Tuned_XGBoost,0.18010468780994415,1.0
+Jordan,2020,,Slowdown_Tuned_XGBoost,0.06103460490703583,0.0
+Jordan,2021,,Slowdown_Tuned_XGBoost,0.34969231486320496,0.0
+Kazakhstan,2018,,Slowdown_Tuned_XGBoost,0.31666338443756104,0.0
+Kazakhstan,2019,,Slowdown_Tuned_XGBoost,0.4076642394065857,1.0
+Kazakhstan,2020,,Slowdown_Tuned_XGBoost,0.07391089200973511,0.0
+Kazakhstan,2021,,Slowdown_Tuned_XGBoost,0.4726816713809967,0.0
+Kenya,2018,,Slowdown_Tuned_XGBoost,0.36478808522224426,0.0
+Kenya,2019,,Slowdown_Tuned_XGBoost,0.4807910621166229,1.0
+Kenya,2020,,Slowdown_Tuned_XGBoost,0.13233524560928345,0.0
+Kenya,2021,,Slowdown_Tuned_XGBoost,0.6148125529289246,1.0
+Kuwait,2018,,Slowdown_Tuned_XGBoost,0.466781347990036,0.0
+Kuwait,2019,,Slowdown_Tuned_XGBoost,0.4774501919746399,1.0
+Kuwait,2020,,Slowdown_Tuned_XGBoost,0.10267949104309082,0.0
+Kuwait,2021,,Slowdown_Tuned_XGBoost,0.3694709241390228,0.0
+Kyrgyz Republic,2018,,Slowdown_Tuned_XGBoost,0.2492191195487976,0.0
+Kyrgyz Republic,2019,,Slowdown_Tuned_XGBoost,0.3398388922214508,1.0
+Kyrgyz Republic,2020,,Slowdown_Tuned_XGBoost,0.08891230076551437,0.0
+Kyrgyz Republic,2021,,Slowdown_Tuned_XGBoost,0.6584587693214417,0.0
+Lao PDR,2018,,Slowdown_Tuned_XGBoost,0.2170071005821228,0.0
+Lao PDR,2019,,Slowdown_Tuned_XGBoost,0.22285661101341248,1.0
+Lao PDR,2020,,Slowdown_Tuned_XGBoost,0.1569487601518631,0.0
+Lao PDR,2021,,Slowdown_Tuned_XGBoost,0.2503558099269867,0.0
+Lebanon,2018,,Slowdown_Tuned_XGBoost,0.07693582773208618,1.0
+Lebanon,2019,,Slowdown_Tuned_XGBoost,0.06348777562379837,1.0
+Lebanon,2020,,Slowdown_Tuned_XGBoost,0.14529696106910706,0.0
+Lebanon,2021,,Slowdown_Tuned_XGBoost,0.1255849450826645,0.0
+Malaysia,2018,,Slowdown_Tuned_XGBoost,0.4522162675857544,0.0
+Malaysia,2019,,Slowdown_Tuned_XGBoost,0.3570003807544708,1.0
+Malaysia,2020,,Slowdown_Tuned_XGBoost,0.062428973615169525,0.0
+Malaysia,2021,,Slowdown_Tuned_XGBoost,0.5055326819419861,0.0
+Maldives,2018,,Slowdown_Tuned_XGBoost,0.5806781649589539,0.0
+Maldives,2019,,Slowdown_Tuned_XGBoost,0.2484523504972458,1.0
+Maldives,2020,,Slowdown_Tuned_XGBoost,0.05819125100970268,0.0
+Maldives,2021,,Slowdown_Tuned_XGBoost,0.90031898021698,1.0
+Mexico,2018,,Slowdown_Tuned_XGBoost,0.34277230501174927,1.0
+Mexico,2019,,Slowdown_Tuned_XGBoost,0.24215412139892578,1.0
+Mexico,2020,,Slowdown_Tuned_XGBoost,0.07921105623245239,0.0
+Mexico,2021,,Slowdown_Tuned_XGBoost,0.7165688872337341,1.0
+Moldova,2018,,Slowdown_Tuned_XGBoost,0.22774161398410797,0.0
+Moldova,2019,,Slowdown_Tuned_XGBoost,0.364711195230484,1.0
+Moldova,2020,,Slowdown_Tuned_XGBoost,0.06465141475200653,0.0
+Moldova,2021,,Slowdown_Tuned_XGBoost,0.8703428506851196,1.0
+Mongolia,2018,,Slowdown_Tuned_XGBoost,0.7459314465522766,1.0
+Mongolia,2019,,Slowdown_Tuned_XGBoost,0.368122935295105,1.0
+Mongolia,2020,,Slowdown_Tuned_XGBoost,0.039048731327056885,0.0
+Mongolia,2021,,Slowdown_Tuned_XGBoost,0.40177029371261597,0.0
+Morocco,2018,,Slowdown_Tuned_XGBoost,0.3496808707714081,0.0
+Morocco,2019,,Slowdown_Tuned_XGBoost,0.3517279624938965,1.0
+Morocco,2020,,Slowdown_Tuned_XGBoost,0.07812996208667755,0.0
+Morocco,2021,,Slowdown_Tuned_XGBoost,0.7017492055892944,1.0
+Myanmar,2018,,Slowdown_Tuned_XGBoost,0.2767307460308075,0.0
+Myanmar,2019,,Slowdown_Tuned_XGBoost,0.20329706370830536,1.0
+Myanmar,2020,,Slowdown_Tuned_XGBoost,0.023648299276828766,1.0
+Myanmar,2021,,Slowdown_Tuned_XGBoost,0.05782158300280571,0.0
+Nepal,2018,,Slowdown_Tuned_XGBoost,0.8266069889068604,0.0
+Nepal,2019,,Slowdown_Tuned_XGBoost,0.46227139234542847,1.0
+Nepal,2020,,Slowdown_Tuned_XGBoost,0.07782801985740662,0.0
+Nepal,2021,,Slowdown_Tuned_XGBoost,0.366730660200119,0.0
+Nigeria,2018,,Slowdown_Tuned_XGBoost,0.29933151602745056,0.0
+Nigeria,2019,,Slowdown_Tuned_XGBoost,0.4471729099750519,1.0
+Nigeria,2020,,Slowdown_Tuned_XGBoost,0.14599847793579102,0.0
+Nigeria,2021,,Slowdown_Tuned_XGBoost,0.5417476296424866,0.0
+Oman,2018,,Slowdown_Tuned_XGBoost,0.2847307026386261,1.0
+Oman,2019,,Slowdown_Tuned_XGBoost,0.09683810919523239,1.0
+Oman,2020,,Slowdown_Tuned_XGBoost,0.1171889454126358,0.0
+Oman,2021,,Slowdown_Tuned_XGBoost,0.4955388307571411,0.0
+Pakistan,2018,,Slowdown_Tuned_XGBoost,0.2808384895324707,1.0
+Pakistan,2019,,Slowdown_Tuned_XGBoost,0.35454827547073364,1.0
+Pakistan,2020,,Slowdown_Tuned_XGBoost,0.04745655134320259,0.0
+Pakistan,2021,,Slowdown_Tuned_XGBoost,0.6244666576385498,0.0
+Papua New Guinea,2018,,Slowdown_Tuned_XGBoost,0.11135322600603104,0.0
+Papua New Guinea,2019,,Slowdown_Tuned_XGBoost,0.40008431673049927,1.0
+Papua New Guinea,2020,,Slowdown_Tuned_XGBoost,0.058480117470026016,0.0
+Papua New Guinea,2021,,Slowdown_Tuned_XGBoost,0.1973898559808731,0.0
+Philippines,2018,,Slowdown_Tuned_XGBoost,0.25222718715667725,0.0
+Philippines,2019,,Slowdown_Tuned_XGBoost,0.27949315309524536,1.0
+Philippines,2020,,Slowdown_Tuned_XGBoost,0.05783308297395706,0.0
+Philippines,2021,,Slowdown_Tuned_XGBoost,0.39707455039024353,0.0
+Qatar,2018,,Slowdown_Tuned_XGBoost,0.37816572189331055,0.0
+Qatar,2019,,Slowdown_Tuned_XGBoost,0.3453163802623749,1.0
+Qatar,2020,,Slowdown_Tuned_XGBoost,0.13389863073825836,0.0
+Qatar,2021,,Slowdown_Tuned_XGBoost,0.4588565528392792,0.0
+Samoa,2018,,Slowdown_Tuned_XGBoost,0.15548142790794373,0.0
+Samoa,2019,,Slowdown_Tuned_XGBoost,0.544031023979187,1.0
+Samoa,2020,,Slowdown_Tuned_XGBoost,0.11522548645734787,0.0
+Samoa,2021,,Slowdown_Tuned_XGBoost,0.2521285116672516,0.0
+Senegal,2018,,Slowdown_Tuned_XGBoost,0.3340051770210266,0.0
+Senegal,2019,,Slowdown_Tuned_XGBoost,0.24755634367465973,1.0
+Senegal,2020,,Slowdown_Tuned_XGBoost,0.16509230434894562,0.0
+Senegal,2021,,Slowdown_Tuned_XGBoost,0.473400354385376,1.0
+Serbia,2018,,Slowdown_Tuned_XGBoost,0.3778724670410156,0.0
+Serbia,2019,,Slowdown_Tuned_XGBoost,0.5087994337081909,1.0
+Serbia,2020,,Slowdown_Tuned_XGBoost,0.07342134416103363,0.0
+Serbia,2021,,Slowdown_Tuned_XGBoost,0.7925137877464294,1.0
+South Africa,2018,,Slowdown_Tuned_XGBoost,0.22282180190086365,0.0
+South Africa,2019,,Slowdown_Tuned_XGBoost,0.16460533440113068,1.0
+South Africa,2020,,Slowdown_Tuned_XGBoost,0.056461919099092484,0.0
+South Africa,2021,,Slowdown_Tuned_XGBoost,0.5983673930168152,1.0
+Syrian Arab Republic,2018,,Slowdown_Tuned_XGBoost,0.32993242144584656,0.0
+Syrian Arab Republic,2019,,Slowdown_Tuned_XGBoost,0.5122026801109314,0.0
+Syrian Arab Republic,2020,,Slowdown_Tuned_XGBoost,0.485212504863739,0.0
+Syrian Arab Republic,2021,,Slowdown_Tuned_XGBoost,0.4084509015083313,0.0
+Tajikistan,2018,,Slowdown_Tuned_XGBoost,0.29023709893226624,0.0
+Tajikistan,2019,,Slowdown_Tuned_XGBoost,0.4359731376171112,1.0
+Tajikistan,2020,,Slowdown_Tuned_XGBoost,0.361579954624176,0.0
+Tajikistan,2021,,Slowdown_Tuned_XGBoost,0.6253960132598877,0.0
+Tanzania,2018,,Slowdown_Tuned_XGBoost,0.2335727959871292,0.0
+Tanzania,2019,,Slowdown_Tuned_XGBoost,0.257660448551178,1.0
+Tanzania,2020,,Slowdown_Tuned_XGBoost,0.18162114918231964,0.0
+Tanzania,2021,,Slowdown_Tuned_XGBoost,0.34946081042289734,0.0
+Thailand,2018,,Slowdown_Tuned_XGBoost,0.34004926681518555,1.0
+Thailand,2019,,Slowdown_Tuned_XGBoost,0.2384590059518814,1.0
+Thailand,2020,,Slowdown_Tuned_XGBoost,0.06498990952968597,0.0
+Thailand,2021,,Slowdown_Tuned_XGBoost,0.4639066755771637,0.0
+Tonga,2018,,Slowdown_Tuned_XGBoost,0.22234466671943665,0.0
+Tonga,2019,,Slowdown_Tuned_XGBoost,0.255299836397171,0.0
+Tonga,2020,,Slowdown_Tuned_XGBoost,0.346835732460022,1.0
+Tonga,2021,,Slowdown_Tuned_XGBoost,0.14505930244922638,0.0
+Tunisia,2018,,Slowdown_Tuned_XGBoost,0.2693343758583069,0.0
+Tunisia,2019,,Slowdown_Tuned_XGBoost,0.20590101182460785,1.0
+Tunisia,2020,,Slowdown_Tuned_XGBoost,0.05432963743805885,0.0
+Tunisia,2021,,Slowdown_Tuned_XGBoost,0.4150361716747284,0.0
+Turkiye,2018,,Slowdown_Tuned_XGBoost,0.6320432424545288,1.0
+Turkiye,2019,,Slowdown_Tuned_XGBoost,0.19490168988704681,0.0
+Turkiye,2020,,Slowdown_Tuned_XGBoost,0.3480374813079834,0.0
+Turkiye,2021,,Slowdown_Tuned_XGBoost,0.9074108600616455,1.0
+Ukraine,2018,,Slowdown_Tuned_XGBoost,0.5097858905792236,0.0
+Ukraine,2019,,Slowdown_Tuned_XGBoost,0.5817953944206238,1.0
+Ukraine,2020,,Slowdown_Tuned_XGBoost,0.09255487471818924,0.0
+Ukraine,2021,,Slowdown_Tuned_XGBoost,0.5085402727127075,1.0
+Viet Nam,2018,,Slowdown_Tuned_XGBoost,0.29474762082099915,0.0
+Viet Nam,2019,,Slowdown_Tuned_XGBoost,0.2579295337200165,1.0
+Viet Nam,2020,,Slowdown_Tuned_XGBoost,0.2607061266899109,0.0
+Viet Nam,2021,,Slowdown_Tuned_XGBoost,0.14567959308624268,0.0
+West Bank and Gaza,2018,,Slowdown_Tuned_XGBoost,0.17430849373340607,0.0
+West Bank and Gaza,2019,,Slowdown_Tuned_XGBoost,0.22890838980674744,1.0
+West Bank and Gaza,2020,,Slowdown_Tuned_XGBoost,0.05282127112150192,0.0
+West Bank and Gaza,2021,,Slowdown_Tuned_XGBoost,0.6002475023269653,1.0
+"Yemen, Rep.",2018,,Slowdown_Tuned_XGBoost,0.4520789086818695,1.0
+"Yemen, Rep.",2019,,Slowdown_Tuned_XGBoost,0.15725599229335785,0.0
+"Yemen, Rep.",2020,,Slowdown_Tuned_XGBoost,0.1274614930152893,0.0
+"Yemen, Rep.",2021,,Slowdown_Tuned_XGBoost,0.13974177837371826,0.0

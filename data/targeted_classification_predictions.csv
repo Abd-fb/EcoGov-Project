@@ -1,0 +1,1345 @@
+Country,Year,Target,Feature_Set,Model,Actual,Probability,Predicted
+Albania,2018,Stagflation,Original_11,Weighted XGBoost,0,0.13923516869544983,0
+Albania,2019,Stagflation,Original_11,Weighted XGBoost,0,0.21189828217029572,0
+Albania,2020,Stagflation,Original_11,Weighted XGBoost,0,0.25029608607292175,0
+Albania,2021,Stagflation,Original_11,Weighted XGBoost,0,0.03862458094954491,0
+Argentina,2018,Stagflation,Original_11,Weighted XGBoost,1,0.14437830448150635,0
+Argentina,2019,Stagflation,Original_11,Weighted XGBoost,1,0.43476468324661255,1
+Argentina,2020,Stagflation,Original_11,Weighted XGBoost,0,0.16058772802352905,0
+Argentina,2021,Stagflation,Original_11,Weighted XGBoost,0,0.1264345496892929,0
+Azerbaijan,2018,Stagflation,Original_11,Weighted XGBoost,0,0.0514070950448513,0
+Azerbaijan,2019,Stagflation,Original_11,Weighted XGBoost,0,0.08338186144828796,0
+Azerbaijan,2020,Stagflation,Original_11,Weighted XGBoost,0,0.19384106993675232,0
+Azerbaijan,2021,Stagflation,Original_11,Weighted XGBoost,0,0.21999342739582062,0
+Bahrain,2018,Stagflation,Original_11,Weighted XGBoost,0,0.7035724520683289,1
+Bahrain,2019,Stagflation,Original_11,Weighted XGBoost,0,0.5698817372322083,1
+Bahrain,2020,Stagflation,Original_11,Weighted XGBoost,0,0.5198487639427185,1
+Bahrain,2021,Stagflation,Original_11,Weighted XGBoost,0,0.5079379081726074,1
+Bangladesh,2018,Stagflation,Original_11,Weighted XGBoost,0,0.17269667983055115,0
+Bangladesh,2019,Stagflation,Original_11,Weighted XGBoost,0,0.1663637012243271,0
+Bangladesh,2020,Stagflation,Original_11,Weighted XGBoost,0,0.459114670753479,1
+Bangladesh,2021,Stagflation,Original_11,Weighted XGBoost,0,0.17216230928897858,0
+Bhutan,2018,Stagflation,Original_11,Weighted XGBoost,0,0.09142676740884781,0
+Bhutan,2019,Stagflation,Original_11,Weighted XGBoost,1,0.10306646674871445,0
+Bhutan,2020,Stagflation,Original_11,Weighted XGBoost,0,0.5635374188423157,1
+Bhutan,2021,Stagflation,Original_11,Weighted XGBoost,0,0.37985822558403015,1
+Brazil,2018,Stagflation,Original_11,Weighted XGBoost,0,0.05366246774792671,0
+Brazil,2019,Stagflation,Original_11,Weighted XGBoost,0,0.08413045853376389,0
+Brazil,2020,Stagflation,Original_11,Weighted XGBoost,0,0.149549663066864,0
+Brazil,2021,Stagflation,Original_11,Weighted XGBoost,0,0.15607869625091553,0
+Brunei Darussalam,2018,Stagflation,Original_11,Weighted XGBoost,0,0.09316513687372208,0
+Brunei Darussalam,2019,Stagflation,Original_11,Weighted XGBoost,0,0.3325600028038025,1
+Brunei Darussalam,2020,Stagflation,Original_11,Weighted XGBoost,0,0.476178914308548,1
+Brunei Darussalam,2021,Stagflation,Original_11,Weighted XGBoost,1,0.40877318382263184,1
+Cambodia,2018,Stagflation,Original_11,Weighted XGBoost,0,0.1818215698003769,0
+Cambodia,2019,Stagflation,Original_11,Weighted XGBoost,0,0.12197305262088776,0
+Cambodia,2020,Stagflation,Original_11,Weighted XGBoost,0,0.4525260627269745,1
+Cambodia,2021,Stagflation,Original_11,Weighted XGBoost,0,0.410432368516922,1
+China,2018,Stagflation,Original_11,Weighted XGBoost,1,0.43856334686279297,1
+China,2019,Stagflation,Original_11,Weighted XGBoost,1,0.4997085928916931,1
+China,2020,Stagflation,Original_11,Weighted XGBoost,0,0.7967907786369324,1
+China,2021,Stagflation,Original_11,Weighted XGBoost,0,0.13890129327774048,0
+Colombia,2018,Stagflation,Original_11,Weighted XGBoost,0,0.43360161781311035,1
+Colombia,2019,Stagflation,Original_11,Weighted XGBoost,0,0.24331077933311462,0
+Colombia,2020,Stagflation,Original_11,Weighted XGBoost,0,0.3617522418498993,1
+Colombia,2021,Stagflation,Original_11,Weighted XGBoost,0,0.04534052684903145,0
+"Egypt, Arab Rep.",2018,Stagflation,Original_11,Weighted XGBoost,0,0.5724058151245117,1
+"Egypt, Arab Rep.",2019,Stagflation,Original_11,Weighted XGBoost,0,0.6029653549194336,1
+"Egypt, Arab Rep.",2020,Stagflation,Original_11,Weighted XGBoost,0,0.49835634231567383,1
+"Egypt, Arab Rep.",2021,Stagflation,Original_11,Weighted XGBoost,0,0.44026893377304077,1
+Ethiopia,2018,Stagflation,Original_11,Weighted XGBoost,1,0.5272166132926941,1
+Ethiopia,2019,Stagflation,Original_11,Weighted XGBoost,1,0.6116807460784912,1
+Ethiopia,2020,Stagflation,Original_11,Weighted XGBoost,0,0.662421464920044,1
+Ethiopia,2021,Stagflation,Original_11,Weighted XGBoost,0,0.712395966053009,1
+Fiji,2018,Stagflation,Original_11,Weighted XGBoost,0,0.5617407560348511,1
+Fiji,2019,Stagflation,Original_11,Weighted XGBoost,0,0.5527310967445374,1
+Fiji,2020,Stagflation,Original_11,Weighted XGBoost,0,0.3006165623664856,1
+Fiji,2021,Stagflation,Original_11,Weighted XGBoost,0,0.30068227648735046,1
+Ghana,2018,Stagflation,Original_11,Weighted XGBoost,0,0.06303481757640839,0
+Ghana,2019,Stagflation,Original_11,Weighted XGBoost,0,0.022295402362942696,0
+Ghana,2020,Stagflation,Original_11,Weighted XGBoost,0,0.13333919644355774,0
+Ghana,2021,Stagflation,Original_11,Weighted XGBoost,0,0.05624265968799591,0
+India,2018,Stagflation,Original_11,Weighted XGBoost,0,0.30149102210998535,1
+India,2019,Stagflation,Original_11,Weighted XGBoost,1,0.3277101218700409,1
+India,2020,Stagflation,Original_11,Weighted XGBoost,0,0.6466081738471985,1
+India,2021,Stagflation,Original_11,Weighted XGBoost,0,0.08396834880113602,0
+Indonesia,2018,Stagflation,Original_11,Weighted XGBoost,0,0.05717902258038521,0
+Indonesia,2019,Stagflation,Original_11,Weighted XGBoost,0,0.06773962825536728,0
+Indonesia,2020,Stagflation,Original_11,Weighted XGBoost,0,0.10660892724990845,0
+Indonesia,2021,Stagflation,Original_11,Weighted XGBoost,0,0.04163704812526703,0
+"Iran, Islamic Rep.",2018,Stagflation,Original_11,Weighted XGBoost,0,0.09605006128549576,0
+"Iran, Islamic Rep.",2019,Stagflation,Original_11,Weighted XGBoost,0,0.22924664616584778,0
+"Iran, Islamic Rep.",2020,Stagflation,Original_11,Weighted XGBoost,0,0.059120774269104004,0
+"Iran, Islamic Rep.",2021,Stagflation,Original_11,Weighted XGBoost,0,0.0641273483633995,0
+Iraq,2018,Stagflation,Original_11,Weighted XGBoost,0,0.021172109991312027,0
+Iraq,2019,Stagflation,Original_11,Weighted XGBoost,0,0.007823632098734379,0
+Iraq,2020,Stagflation,Original_11,Weighted XGBoost,0,0.04864069074392319,0
+Iraq,2021,Stagflation,Original_11,Weighted XGBoost,0,0.29166272282600403,0
+Jamaica,2018,Stagflation,Original_11,Weighted XGBoost,0,0.1718122363090515,0
+Jamaica,2019,Stagflation,Original_11,Weighted XGBoost,0,0.2297862023115158,0
+Jamaica,2020,Stagflation,Original_11,Weighted XGBoost,0,0.415914922952652,1
+Jamaica,2021,Stagflation,Original_11,Weighted XGBoost,0,0.06083676964044571,0
+Jordan,2018,Stagflation,Original_11,Weighted XGBoost,0,0.7314878106117249,1
+Jordan,2019,Stagflation,Original_11,Weighted XGBoost,0,0.1413474828004837,0
+Jordan,2020,Stagflation,Original_11,Weighted XGBoost,0,0.1879495531320572,0
+Jordan,2021,Stagflation,Original_11,Weighted XGBoost,0,0.14453314244747162,0
+Kazakhstan,2018,Stagflation,Original_11,Weighted XGBoost,0,0.19594378769397736,0
+Kazakhstan,2019,Stagflation,Original_11,Weighted XGBoost,0,0.18987391889095306,0
+Kazakhstan,2020,Stagflation,Original_11,Weighted XGBoost,0,0.42731940746307373,1
+Kazakhstan,2021,Stagflation,Original_11,Weighted XGBoost,0,0.29590627551078796,0
+Kenya,2018,Stagflation,Original_11,Weighted XGBoost,0,0.085254967212677,0
+Kenya,2019,Stagflation,Original_11,Weighted XGBoost,0,0.15556780993938446,0
+Kenya,2020,Stagflation,Original_11,Weighted XGBoost,0,0.4208967089653015,1
+Kenya,2021,Stagflation,Original_11,Weighted XGBoost,0,0.11280817538499832,0
+Kuwait,2018,Stagflation,Original_11,Weighted XGBoost,0,0.08336575329303741,0
+Kuwait,2019,Stagflation,Original_11,Weighted XGBoost,0,0.051333386451005936,0
+Kuwait,2020,Stagflation,Original_11,Weighted XGBoost,0,0.26513099670410156,0
+Kuwait,2021,Stagflation,Original_11,Weighted XGBoost,0,0.2845589220523834,0
+Kyrgyz Republic,2018,Stagflation,Original_11,Weighted XGBoost,0,0.03406082093715668,0
+Kyrgyz Republic,2019,Stagflation,Original_11,Weighted XGBoost,0,0.024088971316814423,0
+Kyrgyz Republic,2020,Stagflation,Original_11,Weighted XGBoost,0,0.3159407675266266,1
+Kyrgyz Republic,2021,Stagflation,Original_11,Weighted XGBoost,0,0.23482835292816162,0
+Lao PDR,2018,Stagflation,Original_11,Weighted XGBoost,0,0.01204246748238802,0
+Lao PDR,2019,Stagflation,Original_11,Weighted XGBoost,0,0.02294292114675045,0
+Lao PDR,2020,Stagflation,Original_11,Weighted XGBoost,0,0.1534506231546402,0
+Lao PDR,2021,Stagflation,Original_11,Weighted XGBoost,0,0.10299433767795563,0
+Lebanon,2018,Stagflation,Original_11,Weighted XGBoost,1,0.48802852630615234,1
+Lebanon,2019,Stagflation,Original_11,Weighted XGBoost,1,0.35444262623786926,1
+Lebanon,2020,Stagflation,Original_11,Weighted XGBoost,0,0.29324549436569214,0
+Lebanon,2021,Stagflation,Original_11,Weighted XGBoost,0,0.3044256567955017,1
+Malaysia,2018,Stagflation,Original_11,Weighted XGBoost,0,0.14101649820804596,0
+Malaysia,2019,Stagflation,Original_11,Weighted XGBoost,0,0.14271405339241028,0
+Malaysia,2020,Stagflation,Original_11,Weighted XGBoost,1,0.17371392250061035,0
+Malaysia,2021,Stagflation,Original_11,Weighted XGBoost,0,0.8243206143379211,1
+Maldives,2018,Stagflation,Original_11,Weighted XGBoost,0,0.04749605059623718,0
+Maldives,2019,Stagflation,Original_11,Weighted XGBoost,0,0.15189231932163239,0
+Maldives,2020,Stagflation,Original_11,Weighted XGBoost,0,0.29296720027923584,0
+Maldives,2021,Stagflation,Original_11,Weighted XGBoost,0,0.09445135295391083,0
+Mexico,2018,Stagflation,Original_11,Weighted XGBoost,0,0.3559533655643463,1
+Mexico,2019,Stagflation,Original_11,Weighted XGBoost,0,0.32975485920906067,1
+Mexico,2020,Stagflation,Original_11,Weighted XGBoost,0,0.39587172865867615,1
+Mexico,2021,Stagflation,Original_11,Weighted XGBoost,0,0.07217514514923096,0
+Moldova,2018,Stagflation,Original_11,Weighted XGBoost,0,0.0570882223546505,0
+Moldova,2019,Stagflation,Original_11,Weighted XGBoost,0,0.11041367053985596,0
+Moldova,2020,Stagflation,Original_11,Weighted XGBoost,0,0.1480991691350937,0
+Moldova,2021,Stagflation,Original_11,Weighted XGBoost,1,0.038393180817365646,0
+Mongolia,2018,Stagflation,Original_11,Weighted XGBoost,0,0.06765885651111603,0
+Mongolia,2019,Stagflation,Original_11,Weighted XGBoost,0,0.15409106016159058,0
+Mongolia,2020,Stagflation,Original_11,Weighted XGBoost,0,0.17881102859973907,0
+Mongolia,2021,Stagflation,Original_11,Weighted XGBoost,0,0.6242715716362,1
+Morocco,2018,Stagflation,Original_11,Weighted XGBoost,0,0.47888481616973877,1
+Morocco,2019,Stagflation,Original_11,Weighted XGBoost,0,0.34588292241096497,1
+Morocco,2020,Stagflation,Original_11,Weighted XGBoost,0,0.4974532127380371,1
+Morocco,2021,Stagflation,Original_11,Weighted XGBoost,0,0.11163091659545898,0
+Myanmar,2018,Stagflation,Original_11,Weighted XGBoost,0,0.045090947300195694,0
+Myanmar,2019,Stagflation,Original_11,Weighted XGBoost,0,0.07288067042827606,0
+Myanmar,2020,Stagflation,Original_11,Weighted XGBoost,0,0.046818338334560394,0
+Myanmar,2021,Stagflation,Original_11,Weighted XGBoost,0,0.026218313723802567,0
+Nepal,2018,Stagflation,Original_11,Weighted XGBoost,0,0.10352432727813721,0
+Nepal,2019,Stagflation,Original_11,Weighted XGBoost,0,0.13094979524612427,0
+Nepal,2020,Stagflation,Original_11,Weighted XGBoost,0,0.4331413209438324,1
+Nepal,2021,Stagflation,Original_11,Weighted XGBoost,0,0.15093296766281128,0
+Nigeria,2018,Stagflation,Original_11,Weighted XGBoost,0,0.39878931641578674,1
+Nigeria,2019,Stagflation,Original_11,Weighted XGBoost,1,0.6197578310966492,1
+Nigeria,2020,Stagflation,Original_11,Weighted XGBoost,0,0.7745856642723083,1
+Nigeria,2021,Stagflation,Original_11,Weighted XGBoost,0,0.7663261294364929,1
+Oman,2018,Stagflation,Original_11,Weighted XGBoost,0,0.19473792612552643,0
+Oman,2019,Stagflation,Original_11,Weighted XGBoost,0,0.10603126883506775,0
+Oman,2020,Stagflation,Original_11,Weighted XGBoost,0,0.16861343383789062,0
+Oman,2021,Stagflation,Original_11,Weighted XGBoost,0,0.10775460302829742,0
+Pakistan,2018,Stagflation,Original_11,Weighted XGBoost,1,0.058810003101825714,0
+Pakistan,2019,Stagflation,Original_11,Weighted XGBoost,1,0.5771899223327637,1
+Pakistan,2020,Stagflation,Original_11,Weighted XGBoost,0,0.7295080423355103,1
+Pakistan,2021,Stagflation,Original_11,Weighted XGBoost,0,0.4976489841938019,1
+Papua New Guinea,2018,Stagflation,Original_11,Weighted XGBoost,0,0.2935379445552826,0
+Papua New Guinea,2019,Stagflation,Original_11,Weighted XGBoost,0,0.06935152411460876,0
+Papua New Guinea,2020,Stagflation,Original_11,Weighted XGBoost,0,0.05862928181886673,0
+Papua New Guinea,2021,Stagflation,Original_11,Weighted XGBoost,0,0.1712294965982437,0
+Philippines,2018,Stagflation,Original_11,Weighted XGBoost,0,0.3280009329319,1
+Philippines,2019,Stagflation,Original_11,Weighted XGBoost,0,0.2810252010822296,0
+Philippines,2020,Stagflation,Original_11,Weighted XGBoost,0,0.48326563835144043,1
+Philippines,2021,Stagflation,Original_11,Weighted XGBoost,0,0.3286789655685425,1
+Qatar,2018,Stagflation,Original_11,Weighted XGBoost,0,0.24538621306419373,0
+Qatar,2019,Stagflation,Original_11,Weighted XGBoost,0,0.05974490940570831,0
+Qatar,2020,Stagflation,Original_11,Weighted XGBoost,0,0.0969918966293335,0
+Qatar,2021,Stagflation,Original_11,Weighted XGBoost,0,0.2629717290401459,0
+Samoa,2018,Stagflation,Original_11,Weighted XGBoost,0,0.4812895953655243,1
+Samoa,2019,Stagflation,Original_11,Weighted XGBoost,0,0.11632653325796127,0
+Samoa,2020,Stagflation,Original_11,Weighted XGBoost,0,0.1243709847331047,0
+Samoa,2021,Stagflation,Original_11,Weighted XGBoost,0,0.7795543074607849,1
+Senegal,2018,Stagflation,Original_11,Weighted XGBoost,0,0.29793795943260193,0
+Senegal,2019,Stagflation,Original_11,Weighted XGBoost,1,0.5605491995811462,1
+Senegal,2020,Stagflation,Original_11,Weighted XGBoost,0,0.6719207167625427,1
+Senegal,2021,Stagflation,Original_11,Weighted XGBoost,0,0.29058852791786194,0
+Serbia,2018,Stagflation,Original_11,Weighted XGBoost,0,0.004947828594595194,0
+Serbia,2019,Stagflation,Original_11,Weighted XGBoost,0,0.00610966794192791,0
+Serbia,2020,Stagflation,Original_11,Weighted XGBoost,0,0.0144724790006876,0
+Serbia,2021,Stagflation,Original_11,Weighted XGBoost,0,0.014646735973656178,0
+South Africa,2018,Stagflation,Original_11,Weighted XGBoost,0,0.4146367907524109,1
+South Africa,2019,Stagflation,Original_11,Weighted XGBoost,0,0.2940142750740051,0
+South Africa,2020,Stagflation,Original_11,Weighted XGBoost,0,0.3445146977901459,1
+South Africa,2021,Stagflation,Original_11,Weighted XGBoost,0,0.24786968529224396,0
+Syrian Arab Republic,2018,Stagflation,Original_11,Weighted XGBoost,0,0.018847202882170677,0
+Syrian Arab Republic,2019,Stagflation,Original_11,Weighted XGBoost,0,0.1446463167667389,0
+Syrian Arab Republic,2020,Stagflation,Original_11,Weighted XGBoost,0,0.2547481060028076,0
+Syrian Arab Republic,2021,Stagflation,Original_11,Weighted XGBoost,0,0.16229665279388428,0
+Tajikistan,2018,Stagflation,Original_11,Weighted XGBoost,0,0.047215476632118225,0
+Tajikistan,2019,Stagflation,Original_11,Weighted XGBoost,0,0.1823873072862625,0
+Tajikistan,2020,Stagflation,Original_11,Weighted XGBoost,0,0.21313096582889557,0
+Tajikistan,2021,Stagflation,Original_11,Weighted XGBoost,0,0.29946818947792053,0
+Tanzania,2018,Stagflation,Original_11,Weighted XGBoost,0,0.0580243282020092,0
+Tanzania,2019,Stagflation,Original_11,Weighted XGBoost,0,0.06560349464416504,0
+Tanzania,2020,Stagflation,Original_11,Weighted XGBoost,0,0.19507794082164764,0
+Tanzania,2021,Stagflation,Original_11,Weighted XGBoost,0,0.08790352195501328,0
+Thailand,2018,Stagflation,Original_11,Weighted XGBoost,0,0.2741418778896332,0
+Thailand,2019,Stagflation,Original_11,Weighted XGBoost,0,0.2647636830806732,0
+Thailand,2020,Stagflation,Original_11,Weighted XGBoost,0,0.32881960272789,1
+Thailand,2021,Stagflation,Original_11,Weighted XGBoost,0,0.47798702120780945,1
+Tonga,2018,Stagflation,Original_11,Weighted XGBoost,0,0.26672229170799255,0
+Tonga,2019,Stagflation,Original_11,Weighted XGBoost,0,0.09541255980730057,0
+Tonga,2020,Stagflation,Original_11,Weighted XGBoost,0,0.05520167574286461,0
+Tonga,2021,Stagflation,Original_11,Weighted XGBoost,0,0.15544427931308746,0
+Tunisia,2018,Stagflation,Original_11,Weighted XGBoost,1,0.4958919286727905,1
+Tunisia,2019,Stagflation,Original_11,Weighted XGBoost,1,0.737349808216095,1
+Tunisia,2020,Stagflation,Original_11,Weighted XGBoost,0,0.7511407732963562,1
+Tunisia,2021,Stagflation,Original_11,Weighted XGBoost,0,0.3410279452800751,1
+Turkiye,2018,Stagflation,Original_11,Weighted XGBoost,0,0.12821297347545624,0
+Turkiye,2019,Stagflation,Original_11,Weighted XGBoost,0,0.1116400957107544,0
+Turkiye,2020,Stagflation,Original_11,Weighted XGBoost,0,0.21153029799461365,0
+Turkiye,2021,Stagflation,Original_11,Weighted XGBoost,0,0.07182285934686661,0
+Ukraine,2018,Stagflation,Original_11,Weighted XGBoost,0,0.20875567197799683,0
+Ukraine,2019,Stagflation,Original_11,Weighted XGBoost,0,0.22423423826694489,0
+Ukraine,2020,Stagflation,Original_11,Weighted XGBoost,0,0.06536833196878433,0
+Ukraine,2021,Stagflation,Original_11,Weighted XGBoost,0,0.2965554893016815,0
+Viet Nam,2018,Stagflation,Original_11,Weighted XGBoost,0,0.07725153118371964,0
+Viet Nam,2019,Stagflation,Original_11,Weighted XGBoost,0,0.049509674310684204,0
+Viet Nam,2020,Stagflation,Original_11,Weighted XGBoost,0,0.15942099690437317,0
+Viet Nam,2021,Stagflation,Original_11,Weighted XGBoost,0,0.08828886598348618,0
+West Bank and Gaza,2018,Stagflation,Original_11,Weighted XGBoost,0,0.14730946719646454,0
+West Bank and Gaza,2019,Stagflation,Original_11,Weighted XGBoost,0,0.32560470700263977,1
+West Bank and Gaza,2020,Stagflation,Original_11,Weighted XGBoost,0,0.10912102460861206,0
+West Bank and Gaza,2021,Stagflation,Original_11,Weighted XGBoost,0,0.11967045813798904,0
+"Yemen, Rep.",2018,Stagflation,Original_11,Weighted XGBoost,0,0.3235909342765808,1
+"Yemen, Rep.",2019,Stagflation,Original_11,Weighted XGBoost,1,0.3488559126853943,1
+"Yemen, Rep.",2020,Stagflation,Original_11,Weighted XGBoost,1,0.6302893757820129,1
+"Yemen, Rep.",2021,Stagflation,Original_11,Weighted XGBoost,0,0.3914222717285156,1
+Albania,2018,Stagflation,Original_11,Balanced CatBoost,0,0.11017626453924872,0
+Albania,2019,Stagflation,Original_11,Balanced CatBoost,0,0.19788086285255072,0
+Albania,2020,Stagflation,Original_11,Balanced CatBoost,0,0.1821491178455308,0
+Albania,2021,Stagflation,Original_11,Balanced CatBoost,0,0.008520071889739005,0
+Argentina,2018,Stagflation,Original_11,Balanced CatBoost,1,0.028709996450479273,0
+Argentina,2019,Stagflation,Original_11,Balanced CatBoost,1,0.4075066532443733,1
+Argentina,2020,Stagflation,Original_11,Balanced CatBoost,0,0.03991126735117513,0
+Argentina,2021,Stagflation,Original_11,Balanced CatBoost,0,0.023851600888822152,0
+Azerbaijan,2018,Stagflation,Original_11,Balanced CatBoost,0,0.03981805130350816,0
+Azerbaijan,2019,Stagflation,Original_11,Balanced CatBoost,0,0.1299440993714994,0
+Azerbaijan,2020,Stagflation,Original_11,Balanced CatBoost,0,0.30872526793213856,1
+Azerbaijan,2021,Stagflation,Original_11,Balanced CatBoost,0,0.17768293378230954,0
+Bahrain,2018,Stagflation,Original_11,Balanced CatBoost,0,0.5570070806852195,1
+Bahrain,2019,Stagflation,Original_11,Balanced CatBoost,0,0.44296189282385556,1
+Bahrain,2020,Stagflation,Original_11,Balanced CatBoost,0,0.23894108638135217,1
+Bahrain,2021,Stagflation,Original_11,Balanced CatBoost,0,0.4057029060059934,1
+Bangladesh,2018,Stagflation,Original_11,Balanced CatBoost,0,0.12169805762210474,0
+Bangladesh,2019,Stagflation,Original_11,Balanced CatBoost,0,0.12027929353517865,0
+Bangladesh,2020,Stagflation,Original_11,Balanced CatBoost,0,0.3964549402636608,1
+Bangladesh,2021,Stagflation,Original_11,Balanced CatBoost,0,0.15058872372384763,0
+Bhutan,2018,Stagflation,Original_11,Balanced CatBoost,0,0.12441078783250359,0
+Bhutan,2019,Stagflation,Original_11,Balanced CatBoost,1,0.10989829178075985,0
+Bhutan,2020,Stagflation,Original_11,Balanced CatBoost,0,0.3670062428357116,1
+Bhutan,2021,Stagflation,Original_11,Balanced CatBoost,0,0.2890200673982858,1
+Brazil,2018,Stagflation,Original_11,Balanced CatBoost,0,0.036857265671758684,0
+Brazil,2019,Stagflation,Original_11,Balanced CatBoost,0,0.09293943023377679,0
+Brazil,2020,Stagflation,Original_11,Balanced CatBoost,0,0.14426523829107474,0
+Brazil,2021,Stagflation,Original_11,Balanced CatBoost,0,0.10819968551858224,0
+Brunei Darussalam,2018,Stagflation,Original_11,Balanced CatBoost,0,0.055313933123667586,0
+Brunei Darussalam,2019,Stagflation,Original_11,Balanced CatBoost,0,0.16693204388216903,0
+Brunei Darussalam,2020,Stagflation,Original_11,Balanced CatBoost,0,0.4485282507515174,1
+Brunei Darussalam,2021,Stagflation,Original_11,Balanced CatBoost,1,0.6247902958364326,1
+Cambodia,2018,Stagflation,Original_11,Balanced CatBoost,0,0.09045948127073798,0
+Cambodia,2019,Stagflation,Original_11,Balanced CatBoost,0,0.023776612039199545,0
+Cambodia,2020,Stagflation,Original_11,Balanced CatBoost,0,0.11944833999244793,0
+Cambodia,2021,Stagflation,Original_11,Balanced CatBoost,0,0.08738616486218395,0
+China,2018,Stagflation,Original_11,Balanced CatBoost,1,0.41995746314283133,1
+China,2019,Stagflation,Original_11,Balanced CatBoost,1,0.34480486049965786,1
+China,2020,Stagflation,Original_11,Balanced CatBoost,0,0.8168082544827033,1
+China,2021,Stagflation,Original_11,Balanced CatBoost,0,0.10648750788299134,0
+Colombia,2018,Stagflation,Original_11,Balanced CatBoost,0,0.2987388806735415,1
+Colombia,2019,Stagflation,Original_11,Balanced CatBoost,0,0.17001411873788913,0
+Colombia,2020,Stagflation,Original_11,Balanced CatBoost,0,0.23226327014519266,1
+Colombia,2021,Stagflation,Original_11,Balanced CatBoost,0,0.010359581165031306,0
+"Egypt, Arab Rep.",2018,Stagflation,Original_11,Balanced CatBoost,0,0.38037698864610775,1
+"Egypt, Arab Rep.",2019,Stagflation,Original_11,Balanced CatBoost,0,0.49195308149053285,1
+"Egypt, Arab Rep.",2020,Stagflation,Original_11,Balanced CatBoost,0,0.5725340810037577,1
+"Egypt, Arab Rep.",2021,Stagflation,Original_11,Balanced CatBoost,0,0.3971782497410975,1
+Ethiopia,2018,Stagflation,Original_11,Balanced CatBoost,1,0.47419905332760703,1
+Ethiopia,2019,Stagflation,Original_11,Balanced CatBoost,1,0.4962219522640802,1
+Ethiopia,2020,Stagflation,Original_11,Balanced CatBoost,0,0.4582570321602844,1
+Ethiopia,2021,Stagflation,Original_11,Balanced CatBoost,0,0.512152757573925,1
+Fiji,2018,Stagflation,Original_11,Balanced CatBoost,0,0.43366206425283516,1
+Fiji,2019,Stagflation,Original_11,Balanced CatBoost,0,0.5755584194074729,1
+Fiji,2020,Stagflation,Original_11,Balanced CatBoost,0,0.2661708846186765,1
+Fiji,2021,Stagflation,Original_11,Balanced CatBoost,0,0.2076925565325178,1
+Ghana,2018,Stagflation,Original_11,Balanced CatBoost,0,0.024492345271993086,0
+Ghana,2019,Stagflation,Original_11,Balanced CatBoost,0,0.014406895498059243,0
+Ghana,2020,Stagflation,Original_11,Balanced CatBoost,0,0.07829333320798744,0
+Ghana,2021,Stagflation,Original_11,Balanced CatBoost,0,0.0397192126901163,0
+India,2018,Stagflation,Original_11,Balanced CatBoost,0,0.32552257097291454,1
+India,2019,Stagflation,Original_11,Balanced CatBoost,1,0.42402053606383405,1
+India,2020,Stagflation,Original_11,Balanced CatBoost,0,0.6682920741615497,1
+India,2021,Stagflation,Original_11,Balanced CatBoost,0,0.029585894231967804,0
+Indonesia,2018,Stagflation,Original_11,Balanced CatBoost,0,0.01895452130500967,0
+Indonesia,2019,Stagflation,Original_11,Balanced CatBoost,0,0.029438536130268145,0
+Indonesia,2020,Stagflation,Original_11,Balanced CatBoost,0,0.028285002347193704,0
+Indonesia,2021,Stagflation,Original_11,Balanced CatBoost,0,0.025958822121502204,0
+"Iran, Islamic Rep.",2018,Stagflation,Original_11,Balanced CatBoost,0,0.0554690242886193,0
+"Iran, Islamic Rep.",2019,Stagflation,Original_11,Balanced CatBoost,0,0.11939533995438614,0
+"Iran, Islamic Rep.",2020,Stagflation,Original_11,Balanced CatBoost,0,0.02071012641051087,0
+"Iran, Islamic Rep.",2021,Stagflation,Original_11,Balanced CatBoost,0,0.02231271757105216,0
+Iraq,2018,Stagflation,Original_11,Balanced CatBoost,0,0.0011571462641119668,0
+Iraq,2019,Stagflation,Original_11,Balanced CatBoost,0,0.001585264358515205,0
+Iraq,2020,Stagflation,Original_11,Balanced CatBoost,0,0.007290408938105558,0
+Iraq,2021,Stagflation,Original_11,Balanced CatBoost,0,0.15048906900292808,0
+Jamaica,2018,Stagflation,Original_11,Balanced CatBoost,0,0.1665389355966583,0
+Jamaica,2019,Stagflation,Original_11,Balanced CatBoost,0,0.2375559977162374,1
+Jamaica,2020,Stagflation,Original_11,Balanced CatBoost,0,0.4044262164358264,1
+Jamaica,2021,Stagflation,Original_11,Balanced CatBoost,0,0.05308914733014711,0
+Jordan,2018,Stagflation,Original_11,Balanced CatBoost,0,0.5619047387664102,1
+Jordan,2019,Stagflation,Original_11,Balanced CatBoost,0,0.15321259759284886,0
+Jordan,2020,Stagflation,Original_11,Balanced CatBoost,0,0.12935486330715296,0
+Jordan,2021,Stagflation,Original_11,Balanced CatBoost,0,0.08060378661341891,0
+Kazakhstan,2018,Stagflation,Original_11,Balanced CatBoost,0,0.14450354978313404,0
+Kazakhstan,2019,Stagflation,Original_11,Balanced CatBoost,0,0.12488903777339404,0
+Kazakhstan,2020,Stagflation,Original_11,Balanced CatBoost,0,0.41472239870521765,1
+Kazakhstan,2021,Stagflation,Original_11,Balanced CatBoost,0,0.19607562396169595,0
+Kenya,2018,Stagflation,Original_11,Balanced CatBoost,0,0.07164814229459486,0
+Kenya,2019,Stagflation,Original_11,Balanced CatBoost,0,0.09144375108730025,0
+Kenya,2020,Stagflation,Original_11,Balanced CatBoost,0,0.32801012720886913,1
+Kenya,2021,Stagflation,Original_11,Balanced CatBoost,0,0.0898401637384539,0
+Kuwait,2018,Stagflation,Original_11,Balanced CatBoost,0,0.09548435254432683,0
+Kuwait,2019,Stagflation,Original_11,Balanced CatBoost,0,0.029449121781625523,0
+Kuwait,2020,Stagflation,Original_11,Balanced CatBoost,0,0.22763961426497087,1
+Kuwait,2021,Stagflation,Original_11,Balanced CatBoost,0,0.13630140782267572,0
+Kyrgyz Republic,2018,Stagflation,Original_11,Balanced CatBoost,0,0.018531721685626976,0
+Kyrgyz Republic,2019,Stagflation,Original_11,Balanced CatBoost,0,0.026360734125172623,0
+Kyrgyz Republic,2020,Stagflation,Original_11,Balanced CatBoost,0,0.2006054709848413,1
+Kyrgyz Republic,2021,Stagflation,Original_11,Balanced CatBoost,0,0.06665504935029848,0
+Lao PDR,2018,Stagflation,Original_11,Balanced CatBoost,0,0.006069341415299826,0
+Lao PDR,2019,Stagflation,Original_11,Balanced CatBoost,0,0.009610474452784788,0
+Lao PDR,2020,Stagflation,Original_11,Balanced CatBoost,0,0.13301774320844595,0
+Lao PDR,2021,Stagflation,Original_11,Balanced CatBoost,0,0.07280139145395895,0
+Lebanon,2018,Stagflation,Original_11,Balanced CatBoost,1,0.7206737279960048,1
+Lebanon,2019,Stagflation,Original_11,Balanced CatBoost,1,0.365427326141371,1
+Lebanon,2020,Stagflation,Original_11,Balanced CatBoost,0,0.2114787500005743,1
+Lebanon,2021,Stagflation,Original_11,Balanced CatBoost,0,0.15960458148582576,0
+Malaysia,2018,Stagflation,Original_11,Balanced CatBoost,0,0.14044075767657474,0
+Malaysia,2019,Stagflation,Original_11,Balanced CatBoost,0,0.10130411755455342,0
+Malaysia,2020,Stagflation,Original_11,Balanced CatBoost,1,0.06464437107441626,0
+Malaysia,2021,Stagflation,Original_11,Balanced CatBoost,0,0.6678327078717978,1
+Maldives,2018,Stagflation,Original_11,Balanced CatBoost,0,0.045888878288127696,0
+Maldives,2019,Stagflation,Original_11,Balanced CatBoost,0,0.051559716403332394,0
+Maldives,2020,Stagflation,Original_11,Balanced CatBoost,0,0.11777078308281087,0
+Maldives,2021,Stagflation,Original_11,Balanced CatBoost,0,0.06573521581954182,0
+Mexico,2018,Stagflation,Original_11,Balanced CatBoost,0,0.06970335737986039,0
+Mexico,2019,Stagflation,Original_11,Balanced CatBoost,0,0.10040267173245701,0
+Mexico,2020,Stagflation,Original_11,Balanced CatBoost,0,0.10555827709834646,0
+Mexico,2021,Stagflation,Original_11,Balanced CatBoost,0,0.01381038920216153,0
+Moldova,2018,Stagflation,Original_11,Balanced CatBoost,0,0.047190914043381396,0
+Moldova,2019,Stagflation,Original_11,Balanced CatBoost,0,0.08578816093484168,0
+Moldova,2020,Stagflation,Original_11,Balanced CatBoost,0,0.07220022717969864,0
+Moldova,2021,Stagflation,Original_11,Balanced CatBoost,1,0.03103762382042644,0
+Mongolia,2018,Stagflation,Original_11,Balanced CatBoost,0,0.04699266850665329,0
+Mongolia,2019,Stagflation,Original_11,Balanced CatBoost,0,0.10531030051069719,0
+Mongolia,2020,Stagflation,Original_11,Balanced CatBoost,0,0.12488541336686912,0
+Mongolia,2021,Stagflation,Original_11,Balanced CatBoost,0,0.4861520272589632,1
+Morocco,2018,Stagflation,Original_11,Balanced CatBoost,0,0.38549219445731386,1
+Morocco,2019,Stagflation,Original_11,Balanced CatBoost,0,0.32127302129396895,1
+Morocco,2020,Stagflation,Original_11,Balanced CatBoost,0,0.37040235996973425,1
+Morocco,2021,Stagflation,Original_11,Balanced CatBoost,0,0.03375429471321417,0
+Myanmar,2018,Stagflation,Original_11,Balanced CatBoost,0,0.05854040899728443,0
+Myanmar,2019,Stagflation,Original_11,Balanced CatBoost,0,0.12499746116348788,0
+Myanmar,2020,Stagflation,Original_11,Balanced CatBoost,0,0.02195454815080376,0
+Myanmar,2021,Stagflation,Original_11,Balanced CatBoost,0,0.008090882687461248,0
+Nepal,2018,Stagflation,Original_11,Balanced CatBoost,0,0.05302353197943267,0
+Nepal,2019,Stagflation,Original_11,Balanced CatBoost,0,0.1083151392729762,0
+Nepal,2020,Stagflation,Original_11,Balanced CatBoost,0,0.41218524570108267,1
+Nepal,2021,Stagflation,Original_11,Balanced CatBoost,0,0.29257722757711874,1
+Nigeria,2018,Stagflation,Original_11,Balanced CatBoost,0,0.41371766387134495,1
+Nigeria,2019,Stagflation,Original_11,Balanced CatBoost,1,0.6643104685516983,1
+Nigeria,2020,Stagflation,Original_11,Balanced CatBoost,0,0.8407569807846649,1
+Nigeria,2021,Stagflation,Original_11,Balanced CatBoost,0,0.7668463036514652,1
+Oman,2018,Stagflation,Original_11,Balanced CatBoost,0,0.20618111976864428,1
+Oman,2019,Stagflation,Original_11,Balanced CatBoost,0,0.047138064730394134,0
+Oman,2020,Stagflation,Original_11,Balanced CatBoost,0,0.023104829271113632,0
+Oman,2021,Stagflation,Original_11,Balanced CatBoost,0,0.03235786296690831,0
+Pakistan,2018,Stagflation,Original_11,Balanced CatBoost,1,0.09786745837439152,0
+Pakistan,2019,Stagflation,Original_11,Balanced CatBoost,1,0.4636188992301368,1
+Pakistan,2020,Stagflation,Original_11,Balanced CatBoost,0,0.6904770350547158,1
+Pakistan,2021,Stagflation,Original_11,Balanced CatBoost,0,0.4367703706238093,1
+Papua New Guinea,2018,Stagflation,Original_11,Balanced CatBoost,0,0.2903933522349622,1
+Papua New Guinea,2019,Stagflation,Original_11,Balanced CatBoost,0,0.061167773045870774,0
+Papua New Guinea,2020,Stagflation,Original_11,Balanced CatBoost,0,0.04223230206382365,0
+Papua New Guinea,2021,Stagflation,Original_11,Balanced CatBoost,0,0.10375797498724212,0
+Philippines,2018,Stagflation,Original_11,Balanced CatBoost,0,0.3507278385213248,1
+Philippines,2019,Stagflation,Original_11,Balanced CatBoost,0,0.27906016995109245,1
+Philippines,2020,Stagflation,Original_11,Balanced CatBoost,0,0.4881111940851256,1
+Philippines,2021,Stagflation,Original_11,Balanced CatBoost,0,0.19088615218558347,0
+Qatar,2018,Stagflation,Original_11,Balanced CatBoost,0,0.041959115874655145,0
+Qatar,2019,Stagflation,Original_11,Balanced CatBoost,0,0.0056087292020446005,0
+Qatar,2020,Stagflation,Original_11,Balanced CatBoost,0,0.014570342396439902,0
+Qatar,2021,Stagflation,Original_11,Balanced CatBoost,0,0.15313196920366182,0
+Samoa,2018,Stagflation,Original_11,Balanced CatBoost,0,0.4611267597876261,1
+Samoa,2019,Stagflation,Original_11,Balanced CatBoost,0,0.10103397981857333,0
+Samoa,2020,Stagflation,Original_11,Balanced CatBoost,0,0.09816406822859049,0
+Samoa,2021,Stagflation,Original_11,Balanced CatBoost,0,0.7933874501794586,1
+Senegal,2018,Stagflation,Original_11,Balanced CatBoost,0,0.22518671039643348,1
+Senegal,2019,Stagflation,Original_11,Balanced CatBoost,1,0.4272749562628826,1
+Senegal,2020,Stagflation,Original_11,Balanced CatBoost,0,0.7015561684871638,1
+Senegal,2021,Stagflation,Original_11,Balanced CatBoost,0,0.3042702140663272,1
+Serbia,2018,Stagflation,Original_11,Balanced CatBoost,0,0.0006389721110524926,0
+Serbia,2019,Stagflation,Original_11,Balanced CatBoost,0,0.0008602882598261495,0
+Serbia,2020,Stagflation,Original_11,Balanced CatBoost,0,0.003422901659123206,0
+Serbia,2021,Stagflation,Original_11,Balanced CatBoost,0,0.0015270472866394755,0
+South Africa,2018,Stagflation,Original_11,Balanced CatBoost,0,0.2011800897301704,1
+South Africa,2019,Stagflation,Original_11,Balanced CatBoost,0,0.08733701490870746,0
+South Africa,2020,Stagflation,Original_11,Balanced CatBoost,0,0.13199713209375122,0
+South Africa,2021,Stagflation,Original_11,Balanced CatBoost,0,0.061089332168271795,0
+Syrian Arab Republic,2018,Stagflation,Original_11,Balanced CatBoost,0,0.0035883423006236584,0
+Syrian Arab Republic,2019,Stagflation,Original_11,Balanced CatBoost,0,0.10623156224161377,0
+Syrian Arab Republic,2020,Stagflation,Original_11,Balanced CatBoost,0,0.11331776017010484,0
+Syrian Arab Republic,2021,Stagflation,Original_11,Balanced CatBoost,0,0.15093582748388806,0
+Tajikistan,2018,Stagflation,Original_11,Balanced CatBoost,0,0.017911208433973938,0
+Tajikistan,2019,Stagflation,Original_11,Balanced CatBoost,0,0.08132318137681291,0
+Tajikistan,2020,Stagflation,Original_11,Balanced CatBoost,0,0.24381410701133685,1
+Tajikistan,2021,Stagflation,Original_11,Balanced CatBoost,0,0.25362157566134674,1
+Tanzania,2018,Stagflation,Original_11,Balanced CatBoost,0,0.015620510338525162,0
+Tanzania,2019,Stagflation,Original_11,Balanced CatBoost,0,0.022606780788919492,0
+Tanzania,2020,Stagflation,Original_11,Balanced CatBoost,0,0.05556112546980688,0
+Tanzania,2021,Stagflation,Original_11,Balanced CatBoost,0,0.03049993809879521,0
+Thailand,2018,Stagflation,Original_11,Balanced CatBoost,0,0.09895281736183631,0
+Thailand,2019,Stagflation,Original_11,Balanced CatBoost,0,0.12322820596300045,0
+Thailand,2020,Stagflation,Original_11,Balanced CatBoost,0,0.0985748699954989,0
+Thailand,2021,Stagflation,Original_11,Balanced CatBoost,0,0.3235244212533782,1
+Tonga,2018,Stagflation,Original_11,Balanced CatBoost,0,0.2443093203965454,1
+Tonga,2019,Stagflation,Original_11,Balanced CatBoost,0,0.08802432691245725,0
+Tonga,2020,Stagflation,Original_11,Balanced CatBoost,0,0.022929330268058996,0
+Tonga,2021,Stagflation,Original_11,Balanced CatBoost,0,0.05826705295135074,0
+Tunisia,2018,Stagflation,Original_11,Balanced CatBoost,1,0.5027892480744073,1
+Tunisia,2019,Stagflation,Original_11,Balanced CatBoost,1,0.7063728423616111,1
+Tunisia,2020,Stagflation,Original_11,Balanced CatBoost,0,0.8014351793040515,1
+Tunisia,2021,Stagflation,Original_11,Balanced CatBoost,0,0.27901373229585597,1
+Turkiye,2018,Stagflation,Original_11,Balanced CatBoost,0,0.07757803675985636,0
+Turkiye,2019,Stagflation,Original_11,Balanced CatBoost,0,0.08680642912535706,0
+Turkiye,2020,Stagflation,Original_11,Balanced CatBoost,0,0.20037938848840167,1
+Turkiye,2021,Stagflation,Original_11,Balanced CatBoost,0,0.02558345614507313,0
+Ukraine,2018,Stagflation,Original_11,Balanced CatBoost,0,0.2445267243515919,1
+Ukraine,2019,Stagflation,Original_11,Balanced CatBoost,0,0.27432737559389914,1
+Ukraine,2020,Stagflation,Original_11,Balanced CatBoost,0,0.022532928428266995,0
+Ukraine,2021,Stagflation,Original_11,Balanced CatBoost,0,0.166180538414853,0
+Viet Nam,2018,Stagflation,Original_11,Balanced CatBoost,0,0.09912698005526104,0
+Viet Nam,2019,Stagflation,Original_11,Balanced CatBoost,0,0.05359666181269288,0
+Viet Nam,2020,Stagflation,Original_11,Balanced CatBoost,0,0.20664741150188803,1
+Viet Nam,2021,Stagflation,Original_11,Balanced CatBoost,0,0.10780659563531528,0
+West Bank and Gaza,2018,Stagflation,Original_11,Balanced CatBoost,0,0.03139003501924592,0
+West Bank and Gaza,2019,Stagflation,Original_11,Balanced CatBoost,0,0.01959620316226033,0
+West Bank and Gaza,2020,Stagflation,Original_11,Balanced CatBoost,0,0.014680774300989538,0
+West Bank and Gaza,2021,Stagflation,Original_11,Balanced CatBoost,0,0.013781297566426369,0
+"Yemen, Rep.",2018,Stagflation,Original_11,Balanced CatBoost,0,0.17687152547842022,0
+"Yemen, Rep.",2019,Stagflation,Original_11,Balanced CatBoost,1,0.1668731279923618,0
+"Yemen, Rep.",2020,Stagflation,Original_11,Balanced CatBoost,1,0.605753350698289,1
+"Yemen, Rep.",2021,Stagflation,Original_11,Balanced CatBoost,0,0.1726161879488168,0
+Albania,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.08156131207942963,0
+Albania,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.2386663258075714,0
+Albania,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.45008766651153564,1
+Albania,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.05646452307701111,0
+Argentina,2018,Stagflation,Expanded_18,Weighted XGBoost,1,0.11302228271961212,0
+Argentina,2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.5338094830513,1
+Argentina,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.04460001364350319,0
+Argentina,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.07534290850162506,0
+Azerbaijan,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.08342932164669037,0
+Azerbaijan,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.17003463208675385,0
+Azerbaijan,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.19825342297554016,0
+Azerbaijan,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.14776085317134857,0
+Bahrain,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.7133617997169495,1
+Bahrain,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.4489951729774475,1
+Bahrain,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.5010911822319031,1
+Bahrain,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.16607196629047394,0
+Bangladesh,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.09799806773662567,0
+Bangladesh,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.1756563037633896,0
+Bangladesh,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.4053141176700592,1
+Bangladesh,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.17858842015266418,0
+Bhutan,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.12391625344753265,0
+Bhutan,2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.07890039682388306,0
+Bhutan,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.4436688721179962,1
+Bhutan,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.17262142896652222,0
+Brazil,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.05700557306408882,0
+Brazil,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.06096638739109039,0
+Brazil,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.17420710623264313,0
+Brazil,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.08480998873710632,0
+Brunei Darussalam,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.06463199853897095,0
+Brunei Darussalam,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.10775437951087952,0
+Brunei Darussalam,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.5987445116043091,1
+Brunei Darussalam,2021,Stagflation,Expanded_18,Weighted XGBoost,1,0.2658054232597351,1
+Cambodia,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.13483202457427979,0
+Cambodia,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.09688334167003632,0
+Cambodia,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.44963210821151733,1
+Cambodia,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.3441191017627716,1
+China,2018,Stagflation,Expanded_18,Weighted XGBoost,1,0.18135853111743927,0
+China,2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.3461560904979706,1
+China,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.7756890058517456,1
+China,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.07517209649085999,0
+Colombia,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.5163635611534119,1
+Colombia,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.2620401680469513,1
+Colombia,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.2713393568992615,1
+Colombia,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.02876402623951435,0
+"Egypt, Arab Rep.",2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.4433869421482086,1
+"Egypt, Arab Rep.",2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.48732295632362366,1
+"Egypt, Arab Rep.",2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.5761144757270813,1
+"Egypt, Arab Rep.",2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.3363919258117676,1
+Ethiopia,2018,Stagflation,Expanded_18,Weighted XGBoost,1,0.5574483275413513,1
+Ethiopia,2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.6801722049713135,1
+Ethiopia,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.5223575830459595,1
+Ethiopia,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.6318947076797485,1
+Fiji,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.6615996956825256,1
+Fiji,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.5365479588508606,1
+Fiji,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.359534353017807,1
+Fiji,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.2693801522254944,1
+Ghana,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.06433963030576706,0
+Ghana,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.030886920168995857,0
+Ghana,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.16482508182525635,0
+Ghana,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.07704378664493561,0
+India,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.28243371844291687,1
+India,2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.22453562915325165,0
+India,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.554206132888794,1
+India,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.035374030470848083,0
+Indonesia,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.054492343217134476,0
+Indonesia,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.029019979760050774,0
+Indonesia,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.14902201294898987,0
+Indonesia,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.0202169269323349,0
+"Iran, Islamic Rep.",2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.19122515618801117,0
+"Iran, Islamic Rep.",2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.2544485032558441,1
+"Iran, Islamic Rep.",2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.023349633440375328,0
+"Iran, Islamic Rep.",2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.09027275443077087,0
+Iraq,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.049942854791879654,0
+Iraq,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.013612912967801094,0
+Iraq,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.08262752741575241,0
+Iraq,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.28788992762565613,1
+Jamaica,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.0517258420586586,0
+Jamaica,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.1286134272813797,0
+Jamaica,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.29751527309417725,1
+Jamaica,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.034519605338573456,0
+Jordan,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.6452391743659973,1
+Jordan,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.06920319050550461,0
+Jordan,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.18902364373207092,0
+Jordan,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.2615545690059662,1
+Kazakhstan,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.18903031945228577,0
+Kazakhstan,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.10977292060852051,0
+Kazakhstan,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.5097631216049194,1
+Kazakhstan,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.3565942049026489,1
+Kenya,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.11700925976037979,0
+Kenya,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.19375188648700714,0
+Kenya,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.46381431818008423,1
+Kenya,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.14932510256767273,0
+Kuwait,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.06402821838855743,0
+Kuwait,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.06455214321613312,0
+Kuwait,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.20040678977966309,0
+Kuwait,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.11991070955991745,0
+Kyrgyz Republic,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.08466991037130356,0
+Kyrgyz Republic,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.033058926463127136,0
+Kyrgyz Republic,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.404867559671402,1
+Kyrgyz Republic,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.08792384713888168,0
+Lao PDR,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.006078642792999744,0
+Lao PDR,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.020641934126615524,0
+Lao PDR,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.11268431693315506,0
+Lao PDR,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.05602400004863739,0
+Lebanon,2018,Stagflation,Expanded_18,Weighted XGBoost,1,0.6773862242698669,1
+Lebanon,2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.47837281227111816,1
+Lebanon,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.34999293088912964,1
+Lebanon,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.1485910266637802,0
+Malaysia,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.1374102532863617,0
+Malaysia,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.18253269791603088,0
+Malaysia,2020,Stagflation,Expanded_18,Weighted XGBoost,1,0.12798091769218445,0
+Malaysia,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.7558764219284058,1
+Maldives,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.06464720517396927,0
+Maldives,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.17273831367492676,0
+Maldives,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.30095669627189636,1
+Maldives,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.0609993077814579,0
+Mexico,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.1882619708776474,0
+Mexico,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.5403670072555542,1
+Mexico,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.3311226963996887,1
+Mexico,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.04807839170098305,0
+Moldova,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.029726674780249596,0
+Moldova,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.061548054218292236,0
+Moldova,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.11997449398040771,0
+Moldova,2021,Stagflation,Expanded_18,Weighted XGBoost,1,0.028653394430875778,0
+Mongolia,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.03606569394469261,0
+Mongolia,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.16657023131847382,0
+Mongolia,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.14815323054790497,0
+Mongolia,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.5066904425621033,1
+Morocco,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.5768395066261292,1
+Morocco,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.27265864610671997,1
+Morocco,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.4295801818370819,1
+Morocco,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.03938882797956467,0
+Myanmar,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.027341017499566078,0
+Myanmar,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.030993051826953888,0
+Myanmar,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.02193075232207775,0
+Myanmar,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.019681395962834358,0
+Nepal,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.07781729847192764,0
+Nepal,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.1346413493156433,0
+Nepal,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.26244452595710754,1
+Nepal,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.07166999578475952,0
+Nigeria,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.35288700461387634,1
+Nigeria,2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.6445221304893494,1
+Nigeria,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.7635452151298523,1
+Nigeria,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.6324778199195862,1
+Oman,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.11404812335968018,0
+Oman,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.21076369285583496,0
+Oman,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.1903955489397049,0
+Oman,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.06111235171556473,0
+Pakistan,2018,Stagflation,Expanded_18,Weighted XGBoost,1,0.08225160092115402,0
+Pakistan,2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.6331851482391357,1
+Pakistan,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.4970782995223999,1
+Pakistan,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.6620222926139832,1
+Papua New Guinea,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.27810776233673096,1
+Papua New Guinea,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.07267145067453384,0
+Papua New Guinea,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.08680901676416397,0
+Papua New Guinea,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.17883509397506714,0
+Philippines,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.20889459550380707,0
+Philippines,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.14635033905506134,0
+Philippines,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.5339398980140686,1
+Philippines,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.27843523025512695,1
+Qatar,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.14858151972293854,0
+Qatar,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.05962977558374405,0
+Qatar,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.11802445352077484,0
+Qatar,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.23700076341629028,0
+Samoa,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.40358442068099976,1
+Samoa,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.05971507355570793,0
+Samoa,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.08080555498600006,0
+Samoa,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.6483575105667114,1
+Senegal,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.20942719280719757,0
+Senegal,2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.437791109085083,1
+Senegal,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.6953184604644775,1
+Senegal,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.2956863343715668,1
+Serbia,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.005979533772915602,0
+Serbia,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.007110062055289745,0
+Serbia,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.01754695363342762,0
+Serbia,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.016963262110948563,0
+South Africa,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.3916763663291931,1
+South Africa,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.23424385488033295,0
+South Africa,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.4605482518672943,1
+South Africa,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.17634160816669464,0
+Syrian Arab Republic,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.018682274967432022,0
+Syrian Arab Republic,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.1713896542787552,0
+Syrian Arab Republic,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.4100939631462097,1
+Syrian Arab Republic,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.1674504429101944,0
+Tajikistan,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.02103515714406967,0
+Tajikistan,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.24230355024337769,1
+Tajikistan,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.2516191601753235,1
+Tajikistan,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.22790081799030304,0
+Tanzania,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.08490369468927383,0
+Tanzania,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.10065925121307373,0
+Tanzania,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.24037271738052368,1
+Tanzania,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.10165439546108246,0
+Thailand,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.14343197643756866,0
+Thailand,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.29993200302124023,1
+Thailand,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.39809173345565796,1
+Thailand,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.38671422004699707,1
+Tonga,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.22711890935897827,0
+Tonga,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.08529359847307205,0
+Tonga,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.07313983887434006,0
+Tonga,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.11925161629915237,0
+Tunisia,2018,Stagflation,Expanded_18,Weighted XGBoost,1,0.6398923993110657,1
+Tunisia,2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.5026223063468933,1
+Tunisia,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.7995664477348328,1
+Tunisia,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.2584471106529236,1
+Turkiye,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.19344745576381683,0
+Turkiye,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.08246038109064102,0
+Turkiye,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.21200931072235107,0
+Turkiye,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.06308654695749283,0
+Ukraine,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.14205539226531982,0
+Ukraine,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.15180443227291107,0
+Ukraine,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.023956364020705223,0
+Ukraine,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.3698461055755615,1
+Viet Nam,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.0291216429322958,0
+Viet Nam,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.0453437939286232,0
+Viet Nam,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.3058251440525055,1
+Viet Nam,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.11859181523323059,0
+West Bank and Gaza,2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.23024944961071014,0
+West Bank and Gaza,2019,Stagflation,Expanded_18,Weighted XGBoost,0,0.21532541513442993,0
+West Bank and Gaza,2020,Stagflation,Expanded_18,Weighted XGBoost,0,0.2321728616952896,0
+West Bank and Gaza,2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.21396473050117493,0
+"Yemen, Rep.",2018,Stagflation,Expanded_18,Weighted XGBoost,0,0.2663543224334717,1
+"Yemen, Rep.",2019,Stagflation,Expanded_18,Weighted XGBoost,1,0.3685494363307953,1
+"Yemen, Rep.",2020,Stagflation,Expanded_18,Weighted XGBoost,1,0.6955709457397461,1
+"Yemen, Rep.",2021,Stagflation,Expanded_18,Weighted XGBoost,0,0.4549742639064789,1
+Albania,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.0915959986101848,0
+Albania,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.27601254186827545,1
+Albania,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.4409663569911879,1
+Albania,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.042942675074141214,0
+Argentina,2018,Stagflation,Expanded_18,Balanced CatBoost,1,0.04230261986973024,0
+Argentina,2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.4745772924733973,1
+Argentina,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.01659329550071903,0
+Argentina,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.010649940089938525,0
+Azerbaijan,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.03093605730038932,0
+Azerbaijan,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.29817980005789796,1
+Azerbaijan,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.3048679620410831,1
+Azerbaijan,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.07747210679589182,0
+Bahrain,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.6778085309518485,1
+Bahrain,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.41457494249530524,1
+Bahrain,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.26372234545882606,1
+Bahrain,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.04728720208898259,0
+Bangladesh,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.05712899582663679,0
+Bangladesh,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.16388255941769114,0
+Bangladesh,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.3983847939050125,1
+Bangladesh,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.1812796882116489,1
+Bhutan,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.11157807304886908,0
+Bhutan,2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.1111273651755188,0
+Bhutan,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.49469907780311806,1
+Bhutan,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.03894198386960593,0
+Brazil,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.02299801310786508,0
+Brazil,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.0790019939024178,0
+Brazil,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.141263548676504,0
+Brazil,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.05500422531401813,0
+Brunei Darussalam,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.013497013136649813,0
+Brunei Darussalam,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.06075824969035144,0
+Brunei Darussalam,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.6147169467527237,1
+Brunei Darussalam,2021,Stagflation,Expanded_18,Balanced CatBoost,1,0.34027318067996537,1
+Cambodia,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.09154905939787367,0
+Cambodia,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.041035023916439234,0
+Cambodia,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.2145885781006282,1
+Cambodia,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.11816382394688034,0
+China,2018,Stagflation,Expanded_18,Balanced CatBoost,1,0.07312819140126808,0
+China,2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.21309870327915748,1
+China,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.838467387070657,1
+China,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.07203387747681235,0
+Colombia,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.36408597555423694,1
+Colombia,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.32764535307670445,1
+Colombia,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.3994570701337074,1
+Colombia,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.024635467484214486,0
+"Egypt, Arab Rep.",2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.4110919558119572,1
+"Egypt, Arab Rep.",2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.5719338145847679,1
+"Egypt, Arab Rep.",2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.5344961450335072,1
+"Egypt, Arab Rep.",2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.16027332516318532,0
+Ethiopia,2018,Stagflation,Expanded_18,Balanced CatBoost,1,0.4184886753096174,1
+Ethiopia,2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.5150912455038787,1
+Ethiopia,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.3191459969753003,1
+Ethiopia,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.3978189754736213,1
+Fiji,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.6336005582670855,1
+Fiji,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.542551676224305,1
+Fiji,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.3654984960866585,1
+Fiji,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.0980456564789658,0
+Ghana,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.04911431328008432,0
+Ghana,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.023656859192841516,0
+Ghana,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.16136411543824236,0
+Ghana,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.07540112549199185,0
+India,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.31659975571990423,1
+India,2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.4056108497424042,1
+India,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.5929582741775914,1
+India,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.050355896230825314,0
+Indonesia,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.026575400153497918,0
+Indonesia,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.014508064863533081,0
+Indonesia,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.12649838281343861,0
+Indonesia,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.027695843777721135,0
+"Iran, Islamic Rep.",2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.13273425086871204,0
+"Iran, Islamic Rep.",2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.10833186272177119,0
+"Iran, Islamic Rep.",2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.005787149504403567,0
+"Iran, Islamic Rep.",2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.08030433830577602,0
+Iraq,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.014905901931695168,0
+Iraq,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.00384070693176065,0
+Iraq,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.028577206452518898,0
+Iraq,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.13608614469760538,0
+Jamaica,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.05641869989527774,0
+Jamaica,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.13145894590567986,0
+Jamaica,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.32550835289668456,1
+Jamaica,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.018154259306437867,0
+Jordan,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.461867140174407,1
+Jordan,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.06921378076222522,0
+Jordan,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.09056768692235925,0
+Jordan,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.18592301126878089,1
+Kazakhstan,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.11416145580203012,0
+Kazakhstan,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.06079123607270274,0
+Kazakhstan,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.45120419042081217,1
+Kazakhstan,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.20457001288545057,1
+Kenya,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.06739557936269626,0
+Kenya,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.1306299913133794,0
+Kenya,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.42017132140981306,1
+Kenya,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.06723604401287805,0
+Kuwait,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.04771316876625366,0
+Kuwait,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.020526255460707233,0
+Kuwait,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.2796043369278296,1
+Kuwait,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.06362865118414164,0
+Kyrgyz Republic,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.03751543903426636,0
+Kyrgyz Republic,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.03188391610698003,0
+Kyrgyz Republic,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.22700158094358683,1
+Kyrgyz Republic,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.03432604566372028,0
+Lao PDR,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.0066940479181831075,0
+Lao PDR,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.011311784078102606,0
+Lao PDR,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.09829678556270635,0
+Lao PDR,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.02086785732850378,0
+Lebanon,2018,Stagflation,Expanded_18,Balanced CatBoost,1,0.6643649123860009,1
+Lebanon,2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.5089844616607321,1
+Lebanon,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.21192343573937686,1
+Lebanon,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.061340653948394976,0
+Malaysia,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.23427905804647847,1
+Malaysia,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.1664899718088312,0
+Malaysia,2020,Stagflation,Expanded_18,Balanced CatBoost,1,0.059532924749553615,0
+Malaysia,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.41655500754808894,1
+Maldives,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.05513739301682174,0
+Maldives,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.16109204113388073,0
+Maldives,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.27406707154144067,1
+Maldives,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.02823110901759194,0
+Mexico,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.048050242410313075,0
+Mexico,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.2173544442193619,1
+Mexico,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.2063712780366725,1
+Mexico,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.007873390761005612,0
+Moldova,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.030038686992482137,0
+Moldova,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.02581546129776317,0
+Moldova,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.10073424950727865,0
+Moldova,2021,Stagflation,Expanded_18,Balanced CatBoost,1,0.03619968512173955,0
+Mongolia,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.02282288864101895,0
+Mongolia,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.07186133222289269,0
+Mongolia,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.15869610039295193,0
+Mongolia,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.41936081924932106,1
+Morocco,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.6614513689892563,1
+Morocco,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.3136748339298253,1
+Morocco,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.46828651552355965,1
+Morocco,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.03359838038183613,0
+Myanmar,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.036844025924444274,0
+Myanmar,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.09298798403963589,0
+Myanmar,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.01310793967382333,0
+Myanmar,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.00875969420490903,0
+Nepal,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.06513043261689902,0
+Nepal,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.18735513996013964,1
+Nepal,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.25838041272081363,1
+Nepal,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.06899820575663798,0
+Nigeria,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.18308076146609165,1
+Nigeria,2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.595815208974162,1
+Nigeria,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.7658390484413714,1
+Nigeria,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.5336886044019317,1
+Oman,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.13706039430802022,0
+Oman,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.1572626772886299,0
+Oman,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.09302003133843544,0
+Oman,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.037711350377996354,0
+Pakistan,2018,Stagflation,Expanded_18,Balanced CatBoost,1,0.04035058173722341,0
+Pakistan,2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.4485198838749994,1
+Pakistan,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.362052569476831,1
+Pakistan,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.49531711870962514,1
+Papua New Guinea,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.33212734013710105,1
+Papua New Guinea,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.0601061362782801,0
+Papua New Guinea,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.06505077259387787,0
+Papua New Guinea,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.07984232480725838,0
+Philippines,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.16361257221385014,0
+Philippines,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.21712786355822264,1
+Philippines,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.43653939791687785,1
+Philippines,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.13776231459245783,0
+Qatar,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.06977152580922573,0
+Qatar,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.006448381846344236,0
+Qatar,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.03691759039023275,0
+Qatar,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.07447584292497293,0
+Samoa,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.555477963592512,1
+Samoa,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.047593822049489046,0
+Samoa,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.053332974875865156,0
+Samoa,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.7735138281866935,1
+Senegal,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.13039615187271467,0
+Senegal,2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.40446970811571786,1
+Senegal,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.7350802974935837,1
+Senegal,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.2023145397503508,1
+Serbia,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.0009821401315916,0
+Serbia,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.0024383332824640083,0
+Serbia,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.005991911594585409,0
+Serbia,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.012147962269820482,0
+South Africa,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.14958932342846934,0
+South Africa,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.08999390417291135,0
+South Africa,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.3329755887627804,1
+South Africa,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.06523203264057048,0
+Syrian Arab Republic,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.0026168247832600708,0
+Syrian Arab Republic,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.09973417298888686,0
+Syrian Arab Republic,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.23575709309689516,1
+Syrian Arab Republic,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.18156880571221806,1
+Tajikistan,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.008657760073939891,0
+Tajikistan,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.12114194648643775,0
+Tajikistan,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.27468983541019526,1
+Tajikistan,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.2752005291794465,1
+Tanzania,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.03267312827194419,0
+Tanzania,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.0338211387814118,0
+Tanzania,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.16740803427521375,0
+Tanzania,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.027352173314054044,0
+Thailand,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.0721493492329772,0
+Thailand,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.22998712397606202,1
+Thailand,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.20470642835075917,1
+Thailand,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.14081441426495453,0
+Tonga,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.2998124312754498,1
+Tonga,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.09471126049869903,0
+Tonga,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.07673274579091176,0
+Tonga,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.07023538882158278,0
+Tunisia,2018,Stagflation,Expanded_18,Balanced CatBoost,1,0.7062201983437632,1
+Tunisia,2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.42707415797443093,1
+Tunisia,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.8234669149342111,1
+Tunisia,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.15698954192557651,0
+Turkiye,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.16384047404936108,0
+Turkiye,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.040039165158175447,0
+Turkiye,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.256297079595711,1
+Turkiye,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.029054377606672028,0
+Ukraine,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.12637354367676068,0
+Ukraine,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.14870832971425174,0
+Ukraine,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.01077564914255051,0
+Ukraine,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.3405417501555742,1
+Viet Nam,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.03716063472337212,0
+Viet Nam,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.044183922259647866,0
+Viet Nam,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.4768176378902978,1
+Viet Nam,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.13765746893571418,0
+West Bank and Gaza,2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.11082978967969966,0
+West Bank and Gaza,2019,Stagflation,Expanded_18,Balanced CatBoost,0,0.028628244757059003,0
+West Bank and Gaza,2020,Stagflation,Expanded_18,Balanced CatBoost,0,0.0981170484977325,0
+West Bank and Gaza,2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.02982806118449077,0
+"Yemen, Rep.",2018,Stagflation,Expanded_18,Balanced CatBoost,0,0.07117715948170662,0
+"Yemen, Rep.",2019,Stagflation,Expanded_18,Balanced CatBoost,1,0.2550094832658945,1
+"Yemen, Rep.",2020,Stagflation,Expanded_18,Balanced CatBoost,1,0.6586941662153221,1
+"Yemen, Rep.",2021,Stagflation,Expanded_18,Balanced CatBoost,0,0.19575099531767612,1
+Albania,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.27787676453590393,0
+Albania,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.13576491177082062,0
+Albania,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.0514187291264534,0
+Albania,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.7012428641319275,1
+Argentina,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2130185216665268,0
+Argentina,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.28096431493759155,0
+Argentina,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2686295211315155,0
+Argentina,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.9273031949996948,1
+Azerbaijan,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2996600270271301,0
+Azerbaijan,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.38719090819358826,1
+Azerbaijan,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.06666148453950882,0
+Azerbaijan,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.7404405474662781,1
+Bahrain,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2981908917427063,0
+Bahrain,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.28392693400382996,0
+Bahrain,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.13303984701633453,0
+Bahrain,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.6225119233131409,1
+Bangladesh,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.1954861581325531,0
+Bangladesh,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.37216314673423767,1
+Bangladesh,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2523479163646698,0
+Bangladesh,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.19833295047283173,0
+Bhutan,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.19900089502334595,0
+Bhutan,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.48955368995666504,1
+Bhutan,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.09781958907842636,0
+Bhutan,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.5213557481765747,1
+Brazil,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2796865403652191,0
+Brazil,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.22444796562194824,0
+Brazil,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.06530500203371048,0
+Brazil,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.531682014465332,1
+Brunei Darussalam,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.32257917523384094,1
+Brunei Darussalam,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.5773097276687622,1
+Brunei Darussalam,2020,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.5153756737709045,1
+Brunei Darussalam,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.13973335921764374,0
+Cambodia,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.3190057873725891,1
+Cambodia,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.30940863490104675,0
+Cambodia,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.06333570182323456,0
+Cambodia,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2708278000354767,0
+China,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.12458287924528122,0
+China,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.1185520738363266,0
+China,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.10861790925264359,0
+China,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.595745325088501,1
+Colombia,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.22198215126991272,0
+Colombia,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.39626285433769226,1
+Colombia,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.039250776171684265,0
+Colombia,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.7782938480377197,1
+"Egypt, Arab Rep.",2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.37200841307640076,1
+"Egypt, Arab Rep.",2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.711090087890625,1
+"Egypt, Arab Rep.",2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.36595723032951355,1
+"Egypt, Arab Rep.",2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.3577892482280731,1
+Ethiopia,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.3781639337539673,1
+Ethiopia,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.5370071530342102,1
+Ethiopia,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.3077651560306549,0
+Ethiopia,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2772938907146454,0
+Fiji,2018,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.26144522428512573,0
+Fiji,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.09430357813835144,0
+Fiji,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.10782302170991898,0
+Fiji,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.19221952557563782,0
+Ghana,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.7045162916183472,1
+Ghana,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.20735713839530945,0
+Ghana,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.1549154371023178,0
+Ghana,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2604144513607025,0
+India,2018,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.22962084412574768,0
+India,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.29355522990226746,0
+India,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.0610751174390316,0
+India,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.7426992058753967,1
+Indonesia,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.24373210966587067,0
+Indonesia,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.2549847662448883,0
+Indonesia,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.05894122272729874,0
+Indonesia,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.27705687284469604,0
+"Iran, Islamic Rep.",2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.08512280881404877,0
+"Iran, Islamic Rep.",2019,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.09545154124498367,0
+"Iran, Islamic Rep.",2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.7608085870742798,1
+"Iran, Islamic Rep.",2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.6073123216629028,1
+Iraq,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.1900765299797058,0
+Iraq,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.6102129817008972,1
+Iraq,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.08089938759803772,0
+Iraq,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.27510756254196167,0
+Jamaica,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.3657977879047394,1
+Jamaica,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.3575635552406311,1
+Jamaica,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.09178366512060165,0
+Jamaica,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.651644229888916,1
+Jordan,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.1309140920639038,0
+Jordan,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.13680824637413025,0
+Jordan,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.06973113119602203,0
+Jordan,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.30884209275245667,0
+Kazakhstan,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2659011781215668,0
+Kazakhstan,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.3797428011894226,1
+Kazakhstan,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.0803842693567276,0
+Kazakhstan,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.4771472215652466,1
+Kenya,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.33323320746421814,1
+Kenya,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.45741233229637146,1
+Kenya,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.13635972142219543,0
+Kenya,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.6486750245094299,1
+Kuwait,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.40707123279571533,1
+Kuwait,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.4714059829711914,1
+Kuwait,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.09335747361183167,0
+Kuwait,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.25284910202026367,0
+Kyrgyz Republic,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.17900432646274567,0
+Kyrgyz Republic,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.2827579081058502,0
+Kyrgyz Republic,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.08502962440252304,0
+Kyrgyz Republic,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.635814368724823,1
+Lao PDR,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.13287197053432465,0
+Lao PDR,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.14264944195747375,0
+Lao PDR,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.08501948416233063,0
+Lao PDR,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.22372236847877502,0
+Lebanon,2018,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.08097610622644424,0
+Lebanon,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.06725998967885971,0
+Lebanon,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.16278953850269318,0
+Lebanon,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.10913681238889694,0
+Malaysia,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.4693058729171753,1
+Malaysia,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.3673112690448761,1
+Malaysia,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.07594985514879227,0
+Malaysia,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.49475204944610596,1
+Maldives,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.5497563481330872,1
+Maldives,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.22101937234401703,0
+Maldives,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.0551973432302475,0
+Maldives,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.8888334035873413,1
+Mexico,2018,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.32634004950523376,1
+Mexico,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.22271262109279633,0
+Mexico,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.08550262451171875,0
+Mexico,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.7743157148361206,1
+Moldova,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.1567118614912033,0
+Moldova,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.29910480976104736,0
+Moldova,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.07554936408996582,0
+Moldova,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.8890453577041626,1
+Mongolia,2018,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.7565146088600159,1
+Mongolia,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.3676999509334564,1
+Mongolia,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.02853669598698616,0
+Mongolia,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.38424623012542725,1
+Morocco,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2625594437122345,0
+Morocco,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.31226587295532227,1
+Morocco,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.07360003888607025,0
+Morocco,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.6768807768821716,1
+Myanmar,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2680986821651459,0
+Myanmar,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.1443016231060028,0
+Myanmar,2020,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.021427340805530548,0
+Myanmar,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.045810338109731674,0
+Nepal,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.8548460602760315,1
+Nepal,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.4355287551879883,1
+Nepal,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.08869761228561401,0
+Nepal,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.30124548077583313,0
+Nigeria,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.29690083861351013,0
+Nigeria,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.4345819354057312,1
+Nigeria,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.13977451622486115,0
+Nigeria,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.5758252143859863,1
+Oman,2018,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.32995688915252686,1
+Oman,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.13537511229515076,0
+Oman,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.15020065009593964,0
+Oman,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.5165916085243225,1
+Pakistan,2018,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.23619188368320465,0
+Pakistan,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.41655391454696655,1
+Pakistan,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.03811250254511833,0
+Pakistan,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.6351636052131653,1
+Papua New Guinea,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.09229536354541779,0
+Papua New Guinea,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.36488059163093567,1
+Papua New Guinea,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.0600680448114872,0
+Papua New Guinea,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.19599325954914093,0
+Philippines,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.18351149559020996,0
+Philippines,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.20134639739990234,0
+Philippines,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.05343728885054588,0
+Philippines,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.3795059323310852,1
+Qatar,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.43146517872810364,1
+Qatar,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.3669971525669098,1
+Qatar,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.15988092124462128,0
+Qatar,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.42234304547309875,1
+Samoa,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.1084456667304039,0
+Samoa,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.5444924831390381,1
+Samoa,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.1372314691543579,0
+Samoa,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2660472095012665,0
+Senegal,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.3585382103919983,1
+Senegal,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.2064031958580017,0
+Senegal,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.14093834161758423,0
+Senegal,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.548948347568512,1
+Serbia,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.30125340819358826,0
+Serbia,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.4065256416797638,1
+Serbia,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.05103617161512375,0
+Serbia,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.8106481432914734,1
+South Africa,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.18959319591522217,0
+South Africa,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.1384667605161667,0
+South Africa,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.06402617692947388,0
+South Africa,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.5931902527809143,1
+Syrian Arab Republic,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.30981728434562683,0
+Syrian Arab Republic,2019,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.5360230207443237,1
+Syrian Arab Republic,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.4224901497364044,1
+Syrian Arab Republic,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.3763521611690521,1
+Tajikistan,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.1898336261510849,0
+Tajikistan,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.3901342749595642,1
+Tajikistan,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.2775801718235016,0
+Tajikistan,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.5482698678970337,1
+Tanzania,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.17051540315151215,0
+Tanzania,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.1990453004837036,0
+Tanzania,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.17788201570510864,0
+Tanzania,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.37342703342437744,1
+Thailand,2018,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.35384175181388855,1
+Thailand,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.29538822174072266,0
+Thailand,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.10520032048225403,0
+Thailand,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.47877296805381775,1
+Tonga,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.15204821527004242,0
+Tonga,2019,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.24948996305465698,0
+Tonga,2020,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.35934239625930786,1
+Tonga,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.202687069773674,0
+Tunisia,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.24278296530246735,0
+Tunisia,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.16258367896080017,0
+Tunisia,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.04758433997631073,0
+Tunisia,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.3568141460418701,1
+Turkiye,2018,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.6448870301246643,1
+Turkiye,2019,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.14493021368980408,0
+Turkiye,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.3096122443675995,0
+Turkiye,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.923874020576477,1
+Ukraine,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.47584834694862366,1
+Ukraine,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.5846936702728271,1
+Ukraine,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.0709415152668953,0
+Ukraine,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.41790905594825745,1
+Viet Nam,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.22428324818611145,0
+Viet Nam,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.1998240053653717,0
+Viet Nam,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.19425790011882782,0
+Viet Nam,2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.10436062514781952,0
+West Bank and Gaza,2018,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.13865168392658234,0
+West Bank and Gaza,2019,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.176780104637146,0
+West Bank and Gaza,2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.04247355833649635,0
+West Bank and Gaza,2021,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.5515098571777344,1
+"Yemen, Rep.",2018,Growth_Slowdown,Original_11,Weighted XGBoost,1,0.3341338336467743,1
+"Yemen, Rep.",2019,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.14339135587215424,0
+"Yemen, Rep.",2020,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.10506711155176163,0
+"Yemen, Rep.",2021,Growth_Slowdown,Original_11,Weighted XGBoost,0,0.11776988953351974,0
+Albania,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.22845904082587867,0
+Albania,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.14634628917630668,0
+Albania,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.029440641907411507,0
+Albania,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.5889994345910515,1
+Argentina,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.1762528096347361,0
+Argentina,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.2662323187728405,0
+Argentina,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.3113056553638626,1
+Argentina,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.9638980369789193,1
+Azerbaijan,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.3254397953555045,1
+Azerbaijan,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.4193042377158066,1
+Azerbaijan,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.0628798704834536,0
+Azerbaijan,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.5462468053706568,1
+Bahrain,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.28720080084181754,1
+Bahrain,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.3328575320591249,1
+Bahrain,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.03505677580882413,0
+Bahrain,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.54854821927694,1
+Bangladesh,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.09038300134958019,0
+Bangladesh,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.14835065084619137,0
+Bangladesh,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.10466557862484259,0
+Bangladesh,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.07129860186331606,0
+Bhutan,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.1781842534199491,0
+Bhutan,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.5320733755082805,1
+Bhutan,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.05332947507681845,0
+Bhutan,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.37169634536079144,1
+Brazil,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.23541120379265576,0
+Brazil,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.23288362368636192,0
+Brazil,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.04974888019651211,0
+Brazil,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.4375367952757228,1
+Brunei Darussalam,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.3879809140577359,1
+Brunei Darussalam,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.6749985432878554,1
+Brunei Darussalam,2020,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.4627076585224637,1
+Brunei Darussalam,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.08449585417017912,0
+Cambodia,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.3891480733527729,1
+Cambodia,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.39638570582617155,1
+Cambodia,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.021287395127856393,0
+Cambodia,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.21411910740754253,0
+China,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.10616116269709626,0
+China,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.11038328849391406,0
+China,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.05220081426524662,0
+China,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.4604334820498113,1
+Colombia,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.27208390627626255,0
+Colombia,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.3218022636679313,1
+Colombia,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.014253256007698967,0
+Colombia,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.7479009022070985,1
+"Egypt, Arab Rep.",2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.3832382754984265,1
+"Egypt, Arab Rep.",2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.5821917186894044,1
+"Egypt, Arab Rep.",2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.4286926246228526,1
+"Egypt, Arab Rep.",2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.363814900848072,1
+Ethiopia,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.47366950561703525,1
+Ethiopia,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.6735655152099108,1
+Ethiopia,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.4669266607372248,1
+Ethiopia,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.2521844774931018,0
+Fiji,2018,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.37606872721920664,1
+Fiji,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.1182836725072682,0
+Fiji,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.041198154803390945,0
+Fiji,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.1476206677855207,0
+Ghana,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.6827930297138703,1
+Ghana,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.2348231780272295,0
+Ghana,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.1732901271873171,0
+Ghana,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.28156347766088424,1
+India,2018,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.1572661991044477,0
+India,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.17051834020118953,0
+India,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.013745602255193563,0
+India,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.7787237921704879,1
+Indonesia,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.11595083829451175,0
+Indonesia,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.11912065649176912,0
+Indonesia,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.017306696100481054,0
+Indonesia,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.2080118077341299,0
+"Iran, Islamic Rep.",2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.04765424718130981,0
+"Iran, Islamic Rep.",2019,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.057018703308586195,0
+"Iran, Islamic Rep.",2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.8068518018313826,1
+"Iran, Islamic Rep.",2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.7284515067018733,1
+Iraq,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.11554512084578283,0
+Iraq,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.6641895007830072,1
+Iraq,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.0188396598740627,0
+Iraq,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.06424625093134549,0
+Jamaica,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.3325021609382761,1
+Jamaica,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.3334802417782456,1
+Jamaica,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.06993479959785798,0
+Jamaica,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.4560792308992856,1
+Jordan,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.05965859592816263,0
+Jordan,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.05705971305023899,0
+Jordan,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.01847538496114894,0
+Jordan,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.20284781423878975,0
+Kazakhstan,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.354885576822199,1
+Kazakhstan,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.4091313611610286,1
+Kazakhstan,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.06351892230277248,0
+Kazakhstan,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.40155390653558803,1
+Kenya,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.35160502047778014,1
+Kenya,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.47247891289104726,1
+Kenya,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.19324709750601254,0
+Kenya,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.6915292949238839,1
+Kuwait,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.273880582319544,0
+Kuwait,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.5133421034812432,1
+Kuwait,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.05332240149748533,0
+Kuwait,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.24621871483927105,0
+Kyrgyz Republic,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.26905548930799983,0
+Kyrgyz Republic,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.38359797579190946,1
+Kyrgyz Republic,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.04288991139985739,0
+Kyrgyz Republic,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.4217269314893567,1
+Lao PDR,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.07144022979153819,0
+Lao PDR,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.08395265794983149,0
+Lao PDR,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.06535988257499424,0
+Lao PDR,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.16067936281416692,0
+Lebanon,2018,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.06037813427149205,0
+Lebanon,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.04981693023725114,0
+Lebanon,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.21443839011304242,0
+Lebanon,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.09294804651926429,0
+Malaysia,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.3461639813068143,1
+Malaysia,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.245218113850409,0
+Malaysia,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.020205045194006288,0
+Malaysia,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.4758540175157679,1
+Maldives,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.5428164887448671,1
+Maldives,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.47153596606441334,1
+Maldives,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.018276732143781334,0
+Maldives,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.9555163997792026,1
+Mexico,2018,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.26795874589002877,0
+Mexico,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.19862503574009385,0
+Mexico,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.050915823909480594,0
+Mexico,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.5212288976788476,1
+Moldova,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.20564817673865457,0
+Moldova,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.3166269177177714,1
+Moldova,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.035597301942561756,0
+Moldova,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.9155573447004411,1
+Mongolia,2018,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.7545486208268986,1
+Mongolia,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.45238037186307056,1
+Mongolia,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.013015194085486492,0
+Mongolia,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.2514031191301595,0
+Morocco,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.21515885356050904,0
+Morocco,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.29436054434573106,1
+Morocco,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.05530204351839246,0
+Morocco,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.4925969605441895,1
+Myanmar,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.20197663112528658,0
+Myanmar,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.22493909739522522,0
+Myanmar,2020,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.0046732714597058625,0
+Myanmar,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.014925869515612145,0
+Nepal,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.8440038645388477,1
+Nepal,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.5076453547487766,1
+Nepal,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.04459779926427379,0
+Nepal,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.28614094340354557,1
+Nigeria,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.3097204006536476,1
+Nigeria,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.4590365382040785,1
+Nigeria,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.10708441914885539,0
+Nigeria,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.4166362421062504,1
+Oman,2018,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.3075418031324538,1
+Oman,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.0728179776989121,0
+Oman,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.0883555302133392,0
+Oman,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.3976168617034887,1
+Pakistan,2018,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.2507097985271674,0
+Pakistan,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.4409828437968023,1
+Pakistan,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.054498478858738125,0
+Pakistan,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.6174398854919954,1
+Papua New Guinea,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.11297615189111333,0
+Papua New Guinea,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.4231690664063071,1
+Papua New Guinea,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.03592483260423201,0
+Papua New Guinea,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.14829573511198355,0
+Philippines,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.23791135684637196,0
+Philippines,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.20642756618447175,0
+Philippines,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.013759231130766054,0
+Philippines,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.33667395999844074,1
+Qatar,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.5598084966047369,1
+Qatar,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.5339970189677032,1
+Qatar,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.1541105804728034,0
+Qatar,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.5265898686387761,1
+Samoa,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.11187371846721879,0
+Samoa,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.6516001874832856,1
+Samoa,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.10071400138276825,0
+Samoa,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.09137419085749253,0
+Senegal,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.16652171461172693,0
+Senegal,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.07295006613717388,0
+Senegal,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.07623618975538136,0
+Senegal,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.34337829983305596,1
+Serbia,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.24004717011169086,0
+Serbia,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.39032580740694844,1
+Serbia,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.0820076564596388,0
+Serbia,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.8430893411443702,1
+South Africa,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.09994343186703625,0
+South Africa,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.10321796199484151,0
+South Africa,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.023478293313392868,0
+South Africa,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.19325355711484885,0
+Syrian Arab Republic,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.14934649119374754,0
+Syrian Arab Republic,2019,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.2810159362679124,1
+Syrian Arab Republic,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.24714777166235669,0
+Syrian Arab Republic,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.2901486261259244,1
+Tajikistan,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.21300547546737159,0
+Tajikistan,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.3012323266231625,1
+Tajikistan,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.2506136171556074,0
+Tajikistan,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.5518641475786275,1
+Tanzania,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.15628473234112045,0
+Tanzania,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.17181452399852054,0
+Tanzania,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.14810212003614287,0
+Tanzania,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.30224233336700274,1
+Thailand,2018,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.21758180291288515,0
+Thailand,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.16164964455738604,0
+Thailand,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.013830636791170968,0
+Thailand,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.27899166723689134,0
+Tonga,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.11205118042209386,0
+Tonga,2019,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.1850449030625898,0
+Tonga,2020,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.27806077157490366,0
+Tonga,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.12785711394169166,0
+Tunisia,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.19141434683045747,0
+Tunisia,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.1228790219696351,0
+Tunisia,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.024178555701115437,0
+Tunisia,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.1661020851190472,0
+Turkiye,2018,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.611236239954086,1
+Turkiye,2019,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.13495918648793,0
+Turkiye,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.2510675547553289,0
+Turkiye,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.9468091602405907,1
+Ukraine,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.38390391102075044,1
+Ukraine,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.47111838192996064,1
+Ukraine,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.04473275382163477,0
+Ukraine,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.25396715947189236,0
+Viet Nam,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.12280315590128515,0
+Viet Nam,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.10115454044056893,0
+Viet Nam,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.09095177967274799,0
+Viet Nam,2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.05241851074149591,0
+West Bank and Gaza,2018,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.061927943963733516,0
+West Bank and Gaza,2019,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.07547170702182637,0
+West Bank and Gaza,2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.012507657059755815,0
+West Bank and Gaza,2021,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.22724671287680695,0
+"Yemen, Rep.",2018,Growth_Slowdown,Original_11,Balanced CatBoost,1,0.1891608449623145,0
+"Yemen, Rep.",2019,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.07787527218042628,0
+"Yemen, Rep.",2020,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.051263427976272785,0
+"Yemen, Rep.",2021,Growth_Slowdown,Original_11,Balanced CatBoost,0,0.05307762754713304,0

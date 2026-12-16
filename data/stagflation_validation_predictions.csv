@@ -1,0 +1,673 @@
+Country,Year,Actual_Stagflation,Predicted_Stagflation,Stagflation_Probability,Model
+Albania,2018,0,0,0.0,Majority Baseline
+Albania,2019,0,0,0.0,Majority Baseline
+Albania,2020,0,0,0.0,Majority Baseline
+Albania,2021,0,0,0.0,Majority Baseline
+Argentina,2018,1,0,0.0,Majority Baseline
+Argentina,2019,1,0,0.0,Majority Baseline
+Argentina,2020,0,0,0.0,Majority Baseline
+Argentina,2021,0,0,0.0,Majority Baseline
+Azerbaijan,2018,0,0,0.0,Majority Baseline
+Azerbaijan,2019,0,0,0.0,Majority Baseline
+Azerbaijan,2020,0,0,0.0,Majority Baseline
+Azerbaijan,2021,0,0,0.0,Majority Baseline
+Bahrain,2018,0,0,0.0,Majority Baseline
+Bahrain,2019,0,0,0.0,Majority Baseline
+Bahrain,2020,0,0,0.0,Majority Baseline
+Bahrain,2021,0,0,0.0,Majority Baseline
+Bangladesh,2018,0,0,0.0,Majority Baseline
+Bangladesh,2019,0,0,0.0,Majority Baseline
+Bangladesh,2020,0,0,0.0,Majority Baseline
+Bangladesh,2021,0,0,0.0,Majority Baseline
+Bhutan,2018,0,0,0.0,Majority Baseline
+Bhutan,2019,1,0,0.0,Majority Baseline
+Bhutan,2020,0,0,0.0,Majority Baseline
+Bhutan,2021,0,0,0.0,Majority Baseline
+Brazil,2018,0,0,0.0,Majority Baseline
+Brazil,2019,0,0,0.0,Majority Baseline
+Brazil,2020,0,0,0.0,Majority Baseline
+Brazil,2021,0,0,0.0,Majority Baseline
+Brunei Darussalam,2018,0,0,0.0,Majority Baseline
+Brunei Darussalam,2019,0,0,0.0,Majority Baseline
+Brunei Darussalam,2020,0,0,0.0,Majority Baseline
+Brunei Darussalam,2021,1,0,0.0,Majority Baseline
+Cambodia,2018,0,0,0.0,Majority Baseline
+Cambodia,2019,0,0,0.0,Majority Baseline
+Cambodia,2020,0,0,0.0,Majority Baseline
+Cambodia,2021,0,0,0.0,Majority Baseline
+China,2018,1,0,0.0,Majority Baseline
+China,2019,1,0,0.0,Majority Baseline
+China,2020,0,0,0.0,Majority Baseline
+China,2021,0,0,0.0,Majority Baseline
+Colombia,2018,0,0,0.0,Majority Baseline
+Colombia,2019,0,0,0.0,Majority Baseline
+Colombia,2020,0,0,0.0,Majority Baseline
+Colombia,2021,0,0,0.0,Majority Baseline
+"Egypt, Arab Rep.",2018,0,0,0.0,Majority Baseline
+"Egypt, Arab Rep.",2019,0,0,0.0,Majority Baseline
+"Egypt, Arab Rep.",2020,0,0,0.0,Majority Baseline
+"Egypt, Arab Rep.",2021,0,0,0.0,Majority Baseline
+Ethiopia,2018,1,0,0.0,Majority Baseline
+Ethiopia,2019,1,0,0.0,Majority Baseline
+Ethiopia,2020,0,0,0.0,Majority Baseline
+Ethiopia,2021,0,0,0.0,Majority Baseline
+Fiji,2018,0,0,0.0,Majority Baseline
+Fiji,2019,0,0,0.0,Majority Baseline
+Fiji,2020,0,0,0.0,Majority Baseline
+Fiji,2021,0,0,0.0,Majority Baseline
+Ghana,2018,0,0,0.0,Majority Baseline
+Ghana,2019,0,0,0.0,Majority Baseline
+Ghana,2020,0,0,0.0,Majority Baseline
+Ghana,2021,0,0,0.0,Majority Baseline
+India,2018,0,0,0.0,Majority Baseline
+India,2019,1,0,0.0,Majority Baseline
+India,2020,0,0,0.0,Majority Baseline
+India,2021,0,0,0.0,Majority Baseline
+Indonesia,2018,0,0,0.0,Majority Baseline
+Indonesia,2019,0,0,0.0,Majority Baseline
+Indonesia,2020,0,0,0.0,Majority Baseline
+Indonesia,2021,0,0,0.0,Majority Baseline
+"Iran, Islamic Rep.",2018,0,0,0.0,Majority Baseline
+"Iran, Islamic Rep.",2019,0,0,0.0,Majority Baseline
+"Iran, Islamic Rep.",2020,0,0,0.0,Majority Baseline
+"Iran, Islamic Rep.",2021,0,0,0.0,Majority Baseline
+Iraq,2018,0,0,0.0,Majority Baseline
+Iraq,2019,0,0,0.0,Majority Baseline
+Iraq,2020,0,0,0.0,Majority Baseline
+Iraq,2021,0,0,0.0,Majority Baseline
+Jamaica,2018,0,0,0.0,Majority Baseline
+Jamaica,2019,0,0,0.0,Majority Baseline
+Jamaica,2020,0,0,0.0,Majority Baseline
+Jamaica,2021,0,0,0.0,Majority Baseline
+Jordan,2018,0,0,0.0,Majority Baseline
+Jordan,2019,0,0,0.0,Majority Baseline
+Jordan,2020,0,0,0.0,Majority Baseline
+Jordan,2021,0,0,0.0,Majority Baseline
+Kazakhstan,2018,0,0,0.0,Majority Baseline
+Kazakhstan,2019,0,0,0.0,Majority Baseline
+Kazakhstan,2020,0,0,0.0,Majority Baseline
+Kazakhstan,2021,0,0,0.0,Majority Baseline
+Kenya,2018,0,0,0.0,Majority Baseline
+Kenya,2019,0,0,0.0,Majority Baseline
+Kenya,2020,0,0,0.0,Majority Baseline
+Kenya,2021,0,0,0.0,Majority Baseline
+Kuwait,2018,0,0,0.0,Majority Baseline
+Kuwait,2019,0,0,0.0,Majority Baseline
+Kuwait,2020,0,0,0.0,Majority Baseline
+Kuwait,2021,0,0,0.0,Majority Baseline
+Kyrgyz Republic,2018,0,0,0.0,Majority Baseline
+Kyrgyz Republic,2019,0,0,0.0,Majority Baseline
+Kyrgyz Republic,2020,0,0,0.0,Majority Baseline
+Kyrgyz Republic,2021,0,0,0.0,Majority Baseline
+Lao PDR,2018,0,0,0.0,Majority Baseline
+Lao PDR,2019,0,0,0.0,Majority Baseline
+Lao PDR,2020,0,0,0.0,Majority Baseline
+Lao PDR,2021,0,0,0.0,Majority Baseline
+Lebanon,2018,1,0,0.0,Majority Baseline
+Lebanon,2019,1,0,0.0,Majority Baseline
+Lebanon,2020,0,0,0.0,Majority Baseline
+Lebanon,2021,0,0,0.0,Majority Baseline
+Malaysia,2018,0,0,0.0,Majority Baseline
+Malaysia,2019,0,0,0.0,Majority Baseline
+Malaysia,2020,1,0,0.0,Majority Baseline
+Malaysia,2021,0,0,0.0,Majority Baseline
+Maldives,2018,0,0,0.0,Majority Baseline
+Maldives,2019,0,0,0.0,Majority Baseline
+Maldives,2020,0,0,0.0,Majority Baseline
+Maldives,2021,0,0,0.0,Majority Baseline
+Mexico,2018,0,0,0.0,Majority Baseline
+Mexico,2019,0,0,0.0,Majority Baseline
+Mexico,2020,0,0,0.0,Majority Baseline
+Mexico,2021,0,0,0.0,Majority Baseline
+Moldova,2018,0,0,0.0,Majority Baseline
+Moldova,2019,0,0,0.0,Majority Baseline
+Moldova,2020,0,0,0.0,Majority Baseline
+Moldova,2021,1,0,0.0,Majority Baseline
+Mongolia,2018,0,0,0.0,Majority Baseline
+Mongolia,2019,0,0,0.0,Majority Baseline
+Mongolia,2020,0,0,0.0,Majority Baseline
+Mongolia,2021,0,0,0.0,Majority Baseline
+Morocco,2018,0,0,0.0,Majority Baseline
+Morocco,2019,0,0,0.0,Majority Baseline
+Morocco,2020,0,0,0.0,Majority Baseline
+Morocco,2021,0,0,0.0,Majority Baseline
+Myanmar,2018,0,0,0.0,Majority Baseline
+Myanmar,2019,0,0,0.0,Majority Baseline
+Myanmar,2020,0,0,0.0,Majority Baseline
+Myanmar,2021,0,0,0.0,Majority Baseline
+Nepal,2018,0,0,0.0,Majority Baseline
+Nepal,2019,0,0,0.0,Majority Baseline
+Nepal,2020,0,0,0.0,Majority Baseline
+Nepal,2021,0,0,0.0,Majority Baseline
+Nigeria,2018,0,0,0.0,Majority Baseline
+Nigeria,2019,1,0,0.0,Majority Baseline
+Nigeria,2020,0,0,0.0,Majority Baseline
+Nigeria,2021,0,0,0.0,Majority Baseline
+Oman,2018,0,0,0.0,Majority Baseline
+Oman,2019,0,0,0.0,Majority Baseline
+Oman,2020,0,0,0.0,Majority Baseline
+Oman,2021,0,0,0.0,Majority Baseline
+Pakistan,2018,1,0,0.0,Majority Baseline
+Pakistan,2019,1,0,0.0,Majority Baseline
+Pakistan,2020,0,0,0.0,Majority Baseline
+Pakistan,2021,0,0,0.0,Majority Baseline
+Papua New Guinea,2018,0,0,0.0,Majority Baseline
+Papua New Guinea,2019,0,0,0.0,Majority Baseline
+Papua New Guinea,2020,0,0,0.0,Majority Baseline
+Papua New Guinea,2021,0,0,0.0,Majority Baseline
+Philippines,2018,0,0,0.0,Majority Baseline
+Philippines,2019,0,0,0.0,Majority Baseline
+Philippines,2020,1,0,0.0,Majority Baseline
+Philippines,2021,0,0,0.0,Majority Baseline
+Qatar,2018,0,0,0.0,Majority Baseline
+Qatar,2019,0,0,0.0,Majority Baseline
+Qatar,2020,0,0,0.0,Majority Baseline
+Qatar,2021,0,0,0.0,Majority Baseline
+Samoa,2018,0,0,0.0,Majority Baseline
+Samoa,2019,0,0,0.0,Majority Baseline
+Samoa,2020,0,0,0.0,Majority Baseline
+Samoa,2021,0,0,0.0,Majority Baseline
+Senegal,2018,0,0,0.0,Majority Baseline
+Senegal,2019,1,0,0.0,Majority Baseline
+Senegal,2020,0,0,0.0,Majority Baseline
+Senegal,2021,0,0,0.0,Majority Baseline
+Serbia,2018,0,0,0.0,Majority Baseline
+Serbia,2019,0,0,0.0,Majority Baseline
+Serbia,2020,0,0,0.0,Majority Baseline
+Serbia,2021,0,0,0.0,Majority Baseline
+South Africa,2018,0,0,0.0,Majority Baseline
+South Africa,2019,0,0,0.0,Majority Baseline
+South Africa,2020,0,0,0.0,Majority Baseline
+South Africa,2021,0,0,0.0,Majority Baseline
+Syrian Arab Republic,2018,0,0,0.0,Majority Baseline
+Syrian Arab Republic,2019,0,0,0.0,Majority Baseline
+Syrian Arab Republic,2020,0,0,0.0,Majority Baseline
+Syrian Arab Republic,2021,0,0,0.0,Majority Baseline
+Tajikistan,2018,0,0,0.0,Majority Baseline
+Tajikistan,2019,0,0,0.0,Majority Baseline
+Tajikistan,2020,0,0,0.0,Majority Baseline
+Tajikistan,2021,0,0,0.0,Majority Baseline
+Tanzania,2018,0,0,0.0,Majority Baseline
+Tanzania,2019,0,0,0.0,Majority Baseline
+Tanzania,2020,0,0,0.0,Majority Baseline
+Tanzania,2021,0,0,0.0,Majority Baseline
+Thailand,2018,0,0,0.0,Majority Baseline
+Thailand,2019,0,0,0.0,Majority Baseline
+Thailand,2020,0,0,0.0,Majority Baseline
+Thailand,2021,0,0,0.0,Majority Baseline
+Tonga,2018,0,0,0.0,Majority Baseline
+Tonga,2019,0,0,0.0,Majority Baseline
+Tonga,2020,0,0,0.0,Majority Baseline
+Tonga,2021,0,0,0.0,Majority Baseline
+Tunisia,2018,1,0,0.0,Majority Baseline
+Tunisia,2019,1,0,0.0,Majority Baseline
+Tunisia,2020,0,0,0.0,Majority Baseline
+Tunisia,2021,0,0,0.0,Majority Baseline
+Turkiye,2018,0,0,0.0,Majority Baseline
+Turkiye,2019,0,0,0.0,Majority Baseline
+Turkiye,2020,0,0,0.0,Majority Baseline
+Turkiye,2021,0,0,0.0,Majority Baseline
+Ukraine,2018,0,0,0.0,Majority Baseline
+Ukraine,2019,0,0,0.0,Majority Baseline
+Ukraine,2020,0,0,0.0,Majority Baseline
+Ukraine,2021,0,0,0.0,Majority Baseline
+Viet Nam,2018,0,0,0.0,Majority Baseline
+Viet Nam,2019,0,0,0.0,Majority Baseline
+Viet Nam,2020,0,0,0.0,Majority Baseline
+Viet Nam,2021,0,0,0.0,Majority Baseline
+West Bank and Gaza,2018,0,0,0.0,Majority Baseline
+West Bank and Gaza,2019,0,0,0.0,Majority Baseline
+West Bank and Gaza,2020,0,0,0.0,Majority Baseline
+West Bank and Gaza,2021,0,0,0.0,Majority Baseline
+"Yemen, Rep.",2018,0,0,0.0,Majority Baseline
+"Yemen, Rep.",2019,1,0,0.0,Majority Baseline
+"Yemen, Rep.",2020,1,0,0.0,Majority Baseline
+"Yemen, Rep.",2021,0,0,0.0,Majority Baseline
+Albania,2018,0,0,0.27258613711936486,Logistic Regression
+Albania,2019,0,0,0.3097440801457881,Logistic Regression
+Albania,2020,0,0,0.4735321826123715,Logistic Regression
+Albania,2021,0,0,0.18127153491983752,Logistic Regression
+Argentina,2018,1,1,0.739054393113479,Logistic Regression
+Argentina,2019,1,1,0.9224583276266446,Logistic Regression
+Argentina,2020,0,1,0.8194569845081697,Logistic Regression
+Argentina,2021,0,1,0.5266846288985975,Logistic Regression
+Azerbaijan,2018,0,0,0.11833986643610078,Logistic Regression
+Azerbaijan,2019,0,0,0.1602245465585354,Logistic Regression
+Azerbaijan,2020,0,0,0.26813827324601264,Logistic Regression
+Azerbaijan,2021,0,0,0.14524276848049922,Logistic Regression
+Bahrain,2018,0,1,0.738008643152878,Logistic Regression
+Bahrain,2019,0,1,0.7272148009444913,Logistic Regression
+Bahrain,2020,0,1,0.7966610320035847,Logistic Regression
+Bahrain,2021,0,1,0.5994058217225757,Logistic Regression
+Bangladesh,2018,0,0,0.3150644050586902,Logistic Regression
+Bangladesh,2019,0,0,0.3006098958428961,Logistic Regression
+Bangladesh,2020,0,0,0.4338788752952853,Logistic Regression
+Bangladesh,2021,0,0,0.3485151549001943,Logistic Regression
+Bhutan,2018,0,1,0.6416295078548216,Logistic Regression
+Bhutan,2019,1,0,0.4795295522883946,Logistic Regression
+Bhutan,2020,0,1,0.8691815866878582,Logistic Regression
+Bhutan,2021,0,1,0.6105125074657809,Logistic Regression
+Brazil,2018,0,0,0.24407124806219355,Logistic Regression
+Brazil,2019,0,0,0.29595151837961703,Logistic Regression
+Brazil,2020,0,0,0.43028906054167565,Logistic Regression
+Brazil,2021,0,0,0.31459736297028007,Logistic Regression
+Brunei Darussalam,2018,0,1,0.5020249400510868,Logistic Regression
+Brunei Darussalam,2019,0,0,0.46400678734123185,Logistic Regression
+Brunei Darussalam,2020,0,1,0.5924704617734928,Logistic Regression
+Brunei Darussalam,2021,1,1,0.7103751357231758,Logistic Regression
+Cambodia,2018,0,0,0.13440650528436424,Logistic Regression
+Cambodia,2019,0,0,0.1480806816241485,Logistic Regression
+Cambodia,2020,0,0,0.39539480930049076,Logistic Regression
+Cambodia,2021,0,0,0.21855356847220525,Logistic Regression
+China,2018,1,1,0.6063436764583984,Logistic Regression
+China,2019,1,1,0.6334169474254033,Logistic Regression
+China,2020,0,1,0.7053968396121237,Logistic Regression
+China,2021,0,1,0.5072542562507099,Logistic Regression
+Colombia,2018,0,0,0.4713569293368233,Logistic Regression
+Colombia,2019,0,0,0.42967994320088093,Logistic Regression
+Colombia,2020,0,1,0.7182303191963022,Logistic Regression
+Colombia,2021,0,0,0.25881093266664434,Logistic Regression
+"Egypt, Arab Rep.",2018,0,0,0.35752540162972485,Logistic Regression
+"Egypt, Arab Rep.",2019,0,0,0.4194041912625821,Logistic Regression
+"Egypt, Arab Rep.",2020,0,0,0.41058253209062817,Logistic Regression
+"Egypt, Arab Rep.",2021,0,0,0.43651433450434923,Logistic Regression
+Ethiopia,2018,1,0,0.3626908637753825,Logistic Regression
+Ethiopia,2019,1,0,0.35062419221475066,Logistic Regression
+Ethiopia,2020,0,0,0.42189309940392283,Logistic Regression
+Ethiopia,2021,0,1,0.5251568712835561,Logistic Regression
+Fiji,2018,0,1,0.5744164735823901,Logistic Regression
+Fiji,2019,0,1,0.689847449120655,Logistic Regression
+Fiji,2020,0,1,0.8966951864901533,Logistic Regression
+Fiji,2021,0,1,0.6299176453237857,Logistic Regression
+Ghana,2018,0,0,0.05559496751865052,Logistic Regression
+Ghana,2019,0,0,0.08172389081431482,Logistic Regression
+Ghana,2020,0,0,0.1505744199389191,Logistic Regression
+Ghana,2021,0,0,0.10238227524327398,Logistic Regression
+India,2018,0,1,0.5999524932287432,Logistic Regression
+India,2019,1,1,0.6158944884698736,Logistic Regression
+India,2020,0,1,0.8445282468121696,Logistic Regression
+India,2021,0,0,0.3883983998820929,Logistic Regression
+Indonesia,2018,0,0,0.1310784772295545,Logistic Regression
+Indonesia,2019,0,0,0.13425163896478404,Logistic Regression
+Indonesia,2020,0,0,0.2381545720297376,Logistic Regression
+Indonesia,2021,0,0,0.14246597847083087,Logistic Regression
+"Iran, Islamic Rep.",2018,0,0,0.22057580113635253,Logistic Regression
+"Iran, Islamic Rep.",2019,0,0,0.3468471147976139,Logistic Regression
+"Iran, Islamic Rep.",2020,0,0,0.046946238214891765,Logistic Regression
+"Iran, Islamic Rep.",2021,0,0,0.20729697613660947,Logistic Regression
+Iraq,2018,0,0,0.1519149637521407,Logistic Regression
+Iraq,2019,0,0,0.03162095976534691,Logistic Regression
+Iraq,2020,0,0,0.2573852009533374,Logistic Regression
+Iraq,2021,0,0,0.12450161885362968,Logistic Regression
+Jamaica,2018,0,0,0.40946599039109527,Logistic Regression
+Jamaica,2019,0,0,0.4672540282021222,Logistic Regression
+Jamaica,2020,0,1,0.7648652544565665,Logistic Regression
+Jamaica,2021,0,0,0.4009695600539034,Logistic Regression
+Jordan,2018,0,1,0.5955297991638279,Logistic Regression
+Jordan,2019,0,1,0.5178581007777068,Logistic Regression
+Jordan,2020,0,1,0.6219115950416945,Logistic Regression
+Jordan,2021,0,0,0.49881628082332885,Logistic Regression
+Kazakhstan,2018,0,0,0.21382861552463167,Logistic Regression
+Kazakhstan,2019,0,0,0.21530613121814807,Logistic Regression
+Kazakhstan,2020,0,0,0.38691135788879566,Logistic Regression
+Kazakhstan,2021,0,0,0.25627604031182305,Logistic Regression
+Kenya,2018,0,0,0.23472848862259435,Logistic Regression
+Kenya,2019,0,0,0.2712401865255802,Logistic Regression
+Kenya,2020,0,0,0.4133382288468799,Logistic Regression
+Kenya,2021,0,0,0.23164872673277787,Logistic Regression
+Kuwait,2018,0,0,0.3578680062038364,Logistic Regression
+Kuwait,2019,0,0,0.2455808429735826,Logistic Regression
+Kuwait,2020,0,1,0.5785252177381757,Logistic Regression
+Kuwait,2021,0,0,0.40719196797926777,Logistic Regression
+Kyrgyz Republic,2018,0,0,0.10627613805931316,Logistic Regression
+Kyrgyz Republic,2019,0,0,0.10403540350481837,Logistic Regression
+Kyrgyz Republic,2020,0,0,0.34027622432193133,Logistic Regression
+Kyrgyz Republic,2021,0,0,0.14525881593722825,Logistic Regression
+Lao PDR,2018,0,0,0.12306503461297245,Logistic Regression
+Lao PDR,2019,0,0,0.13900990320120965,Logistic Regression
+Lao PDR,2020,0,0,0.23109105566860846,Logistic Regression
+Lao PDR,2021,0,0,0.16939180601495585,Logistic Regression
+Lebanon,2018,1,1,0.790565383804019,Logistic Regression
+Lebanon,2019,1,1,0.8255518865136139,Logistic Regression
+Lebanon,2020,0,1,0.9997418593416796,Logistic Regression
+Lebanon,2021,0,1,0.9997939311083649,Logistic Regression
+Malaysia,2018,0,0,0.31492281868472627,Logistic Regression
+Malaysia,2019,0,0,0.37405442979606146,Logistic Regression
+Malaysia,2020,1,1,0.5679190550294684,Logistic Regression
+Malaysia,2021,0,0,0.38182483806415063,Logistic Regression
+Maldives,2018,0,0,0.2709296941028329,Logistic Regression
+Maldives,2019,0,0,0.35787532714507003,Logistic Regression
+Maldives,2020,0,1,0.9712366407871792,Logistic Regression
+Maldives,2021,0,0,0.019221433014405754,Logistic Regression
+Mexico,2018,0,0,0.14668642806291524,Logistic Regression
+Mexico,2019,0,0,0.1890040532608537,Logistic Regression
+Mexico,2020,0,0,0.3475175757224092,Logistic Regression
+Mexico,2021,0,0,0.08998104852609487,Logistic Regression
+Moldova,2018,0,0,0.10818294666504427,Logistic Regression
+Moldova,2019,0,0,0.12887869129042334,Logistic Regression
+Moldova,2020,0,0,0.2949949526904897,Logistic Regression
+Moldova,2021,1,0,0.04525674506335679,Logistic Regression
+Mongolia,2018,0,0,0.21315474877205864,Logistic Regression
+Mongolia,2019,0,0,0.3567756124067237,Logistic Regression
+Mongolia,2020,0,1,0.5719555373307911,Logistic Regression
+Mongolia,2021,0,0,0.4470230150274303,Logistic Regression
+Morocco,2018,0,0,0.2956517928926491,Logistic Regression
+Morocco,2019,0,0,0.3479908738084658,Logistic Regression
+Morocco,2020,0,1,0.6000429960319701,Logistic Regression
+Morocco,2021,0,0,0.2080568934977699,Logistic Regression
+Myanmar,2018,0,0,0.38011104530639334,Logistic Regression
+Myanmar,2019,0,0,0.3864229613903603,Logistic Regression
+Myanmar,2020,0,1,0.6867579535494154,Logistic Regression
+Myanmar,2021,0,1,0.7772771905745468,Logistic Regression
+Nepal,2018,0,0,0.49917018974125277,Logistic Regression
+Nepal,2019,0,1,0.6882217872131797,Logistic Regression
+Nepal,2020,0,1,0.8461818671430068,Logistic Regression
+Nepal,2021,0,1,0.682617645377556,Logistic Regression
+Nigeria,2018,0,0,0.4549948635129887,Logistic Regression
+Nigeria,2019,1,0,0.4856216740457207,Logistic Regression
+Nigeria,2020,0,1,0.7095370212714779,Logistic Regression
+Nigeria,2021,0,1,0.557716987930107,Logistic Regression
+Oman,2018,0,0,0.35614761534672085,Logistic Regression
+Oman,2019,0,0,0.32218232745766145,Logistic Regression
+Oman,2020,0,0,0.3873615199904633,Logistic Regression
+Oman,2021,0,0,0.21696645387562863,Logistic Regression
+Pakistan,2018,1,1,0.5925282480098171,Logistic Regression
+Pakistan,2019,1,1,0.7181180340383935,Logistic Regression
+Pakistan,2020,0,1,0.7848287502497374,Logistic Regression
+Pakistan,2021,0,1,0.5521313082693905,Logistic Regression
+Papua New Guinea,2018,0,0,0.26807458533834316,Logistic Regression
+Papua New Guinea,2019,0,0,0.15349851090509276,Logistic Regression
+Papua New Guinea,2020,0,0,0.20647793663564937,Logistic Regression
+Papua New Guinea,2021,0,0,0.20161203751397463,Logistic Regression
+Philippines,2018,0,0,0.4256342499510608,Logistic Regression
+Philippines,2019,0,0,0.3758599979250667,Logistic Regression
+Philippines,2020,1,1,0.7666715449121841,Logistic Regression
+Philippines,2021,0,0,0.39055152659608783,Logistic Regression
+Qatar,2018,0,0,0.12964511709621312,Logistic Regression
+Qatar,2019,0,0,0.08517869723488483,Logistic Regression
+Qatar,2020,0,0,0.13595072096861902,Logistic Regression
+Qatar,2021,0,0,0.10430336104220024,Logistic Regression
+Samoa,2018,0,1,0.6983602939496272,Logistic Regression
+Samoa,2019,0,0,0.38182544366775406,Logistic Regression
+Samoa,2020,0,1,0.5365093719818881,Logistic Regression
+Samoa,2021,0,1,0.7381218052883056,Logistic Regression
+Senegal,2018,0,1,0.568825727658102,Logistic Regression
+Senegal,2019,1,1,0.6737903910545785,Logistic Regression
+Senegal,2020,0,1,0.7331373633181694,Logistic Regression
+Senegal,2021,0,1,0.5703215923087863,Logistic Regression
+Serbia,2018,0,0,0.034193331634195925,Logistic Regression
+Serbia,2019,0,0,0.03974162863145716,Logistic Regression
+Serbia,2020,0,0,0.09778322501076861,Logistic Regression
+Serbia,2021,0,0,0.06210011808164231,Logistic Regression
+South Africa,2018,0,1,0.6208627389535293,Logistic Regression
+South Africa,2019,0,1,0.6566675210777481,Logistic Regression
+South Africa,2020,0,1,0.7815126956213468,Logistic Regression
+South Africa,2021,0,1,0.5444057155946979,Logistic Regression
+Syrian Arab Republic,2018,0,0,0.14212957954225827,Logistic Regression
+Syrian Arab Republic,2019,0,0,0.43505211711008235,Logistic Regression
+Syrian Arab Republic,2020,0,1,0.6337904640469841,Logistic Regression
+Syrian Arab Republic,2021,0,1,0.6137904697738288,Logistic Regression
+Tajikistan,2018,0,0,0.2605854334017973,Logistic Regression
+Tajikistan,2019,0,0,0.35774610933326734,Logistic Regression
+Tajikistan,2020,0,0,0.43284239094352633,Logistic Regression
+Tajikistan,2021,0,0,0.33435193467283963,Logistic Regression
+Tanzania,2018,0,0,0.1355028350129059,Logistic Regression
+Tanzania,2019,0,0,0.13714307052702632,Logistic Regression
+Tanzania,2020,0,0,0.17005530958358075,Logistic Regression
+Tanzania,2021,0,0,0.14424025452399583,Logistic Regression
+Thailand,2018,0,0,0.31262831743154734,Logistic Regression
+Thailand,2019,0,0,0.37594956967391646,Logistic Regression
+Thailand,2020,0,1,0.577871857252588,Logistic Regression
+Thailand,2021,0,0,0.36654736295344037,Logistic Regression
+Tonga,2018,0,0,0.24326811985541935,Logistic Regression
+Tonga,2019,0,0,0.19761422941363954,Logistic Regression
+Tonga,2020,0,0,0.13085956054165412,Logistic Regression
+Tonga,2021,0,0,0.20923284080520013,Logistic Regression
+Tunisia,2018,1,1,0.6077384265498167,Logistic Regression
+Tunisia,2019,1,1,0.6529824579365265,Logistic Regression
+Tunisia,2020,0,1,0.8409859895400742,Logistic Regression
+Tunisia,2021,0,0,0.499475298863717,Logistic Regression
+Turkiye,2018,0,0,0.11854035942941228,Logistic Regression
+Turkiye,2019,0,0,0.18765933889968925,Logistic Regression
+Turkiye,2020,0,0,0.11758477359924174,Logistic Regression
+Turkiye,2021,0,0,0.05462270865703796,Logistic Regression
+Ukraine,2018,0,0,0.29587478015610064,Logistic Regression
+Ukraine,2019,0,0,0.2870900142837341,Logistic Regression
+Ukraine,2020,0,0,0.4703793505239997,Logistic Regression
+Ukraine,2021,0,0,0.4581536796470013,Logistic Regression
+Viet Nam,2018,0,0,0.22701868381625598,Logistic Regression
+Viet Nam,2019,0,0,0.24125521063508104,Logistic Regression
+Viet Nam,2020,0,0,0.3704525738620807,Logistic Regression
+Viet Nam,2021,0,0,0.34263402226469897,Logistic Regression
+West Bank and Gaza,2018,0,0,0.1880502926870283,Logistic Regression
+West Bank and Gaza,2019,0,0,0.11134540728060845,Logistic Regression
+West Bank and Gaza,2020,0,0,0.2813294604981756,Logistic Regression
+West Bank and Gaza,2021,0,0,0.06450554148927894,Logistic Regression
+"Yemen, Rep.",2018,0,0,0.305043972062267,Logistic Regression
+"Yemen, Rep.",2019,1,1,0.5631798366400436,Logistic Regression
+"Yemen, Rep.",2020,1,1,0.693297065232478,Logistic Regression
+"Yemen, Rep.",2021,0,1,0.6392889312273803,Logistic Regression
+Albania,2018,0,0,0.29132227888812084,Random Forest
+Albania,2019,0,0,0.4265424484267351,Random Forest
+Albania,2020,0,0,0.4418472574620872,Random Forest
+Albania,2021,0,0,0.20898638962217453,Random Forest
+Argentina,2018,1,0,0.2088250349330711,Random Forest
+Argentina,2019,1,0,0.3157240654546113,Random Forest
+Argentina,2020,0,0,0.20891411505178267,Random Forest
+Argentina,2021,0,0,0.16445431294678825,Random Forest
+Azerbaijan,2018,0,0,0.22272016499284916,Random Forest
+Azerbaijan,2019,0,0,0.29580574595481274,Random Forest
+Azerbaijan,2020,0,0,0.38916065199708083,Random Forest
+Azerbaijan,2021,0,0,0.3026271962725895,Random Forest
+Bahrain,2018,0,0,0.49580225189188565,Random Forest
+Bahrain,2019,0,0,0.4537981622888479,Random Forest
+Bahrain,2020,0,0,0.3894029743364435,Random Forest
+Bahrain,2021,0,0,0.3905018571714973,Random Forest
+Bangladesh,2018,0,0,0.29231784964982394,Random Forest
+Bangladesh,2019,0,0,0.3045279116487462,Random Forest
+Bangladesh,2020,0,0,0.448784094817909,Random Forest
+Bangladesh,2021,0,0,0.3412758408515603,Random Forest
+Bhutan,2018,0,0,0.3073733285476287,Random Forest
+Bhutan,2019,1,0,0.2562090044019983,Random Forest
+Bhutan,2020,0,0,0.4222519616142923,Random Forest
+Bhutan,2021,0,0,0.32985710712431887,Random Forest
+Brazil,2018,0,0,0.24436259428859813,Random Forest
+Brazil,2019,0,0,0.34049301337076854,Random Forest
+Brazil,2020,0,0,0.3678232359476106,Random Forest
+Brazil,2021,0,0,0.2713175856412338,Random Forest
+Brunei Darussalam,2018,0,0,0.3118120397795058,Random Forest
+Brunei Darussalam,2019,0,0,0.3812110341045607,Random Forest
+Brunei Darussalam,2020,0,0,0.4475012258891521,Random Forest
+Brunei Darussalam,2021,1,0,0.4782009363154281,Random Forest
+Cambodia,2018,0,0,0.19936137576200058,Random Forest
+Cambodia,2019,0,0,0.1884228766977095,Random Forest
+Cambodia,2020,0,0,0.3107735430728805,Random Forest
+Cambodia,2021,0,0,0.28989084713633617,Random Forest
+China,2018,1,0,0.3862935566409234,Random Forest
+China,2019,1,0,0.4474322798542643,Random Forest
+China,2020,0,1,0.5429546293448263,Random Forest
+China,2021,0,0,0.3400377612398394,Random Forest
+Colombia,2018,0,0,0.46955177415292887,Random Forest
+Colombia,2019,0,0,0.39777515966551147,Random Forest
+Colombia,2020,0,1,0.5005593686054169,Random Forest
+Colombia,2021,0,0,0.24268871034259865,Random Forest
+"Egypt, Arab Rep.",2018,0,0,0.4732070138521005,Random Forest
+"Egypt, Arab Rep.",2019,0,0,0.4915891151159249,Random Forest
+"Egypt, Arab Rep.",2020,0,1,0.525290630338292,Random Forest
+"Egypt, Arab Rep.",2021,0,1,0.5297490047157222,Random Forest
+Ethiopia,2018,1,0,0.3616391913268807,Random Forest
+Ethiopia,2019,1,0,0.3662470664195366,Random Forest
+Ethiopia,2020,0,0,0.324906414183738,Random Forest
+Ethiopia,2021,0,0,0.3424496485422742,Random Forest
+Fiji,2018,0,0,0.41927052388032826,Random Forest
+Fiji,2019,0,0,0.4758935111079482,Random Forest
+Fiji,2020,0,0,0.4832679299368499,Random Forest
+Fiji,2021,0,0,0.3649537537602657,Random Forest
+Ghana,2018,0,0,0.13450809201072467,Random Forest
+Ghana,2019,0,0,0.132266819852381,Random Forest
+Ghana,2020,0,0,0.20028003072070846,Random Forest
+Ghana,2021,0,0,0.1771190013257248,Random Forest
+India,2018,0,0,0.4229917351396293,Random Forest
+India,2019,1,0,0.465409783029758,Random Forest
+India,2020,0,1,0.6411778249596478,Random Forest
+India,2021,0,0,0.324974488340835,Random Forest
+Indonesia,2018,0,0,0.24483788902767742,Random Forest
+Indonesia,2019,0,0,0.2561399247757573,Random Forest
+Indonesia,2020,0,0,0.3503616087049119,Random Forest
+Indonesia,2021,0,0,0.284058222005821,Random Forest
+"Iran, Islamic Rep.",2018,0,0,0.21956206336494197,Random Forest
+"Iran, Islamic Rep.",2019,0,0,0.2525009102604932,Random Forest
+"Iran, Islamic Rep.",2020,0,0,0.1403493516932226,Random Forest
+"Iran, Islamic Rep.",2021,0,0,0.14259842126149722,Random Forest
+Iraq,2018,0,0,0.38431564819829095,Random Forest
+Iraq,2019,0,0,0.21094699367750122,Random Forest
+Iraq,2020,0,0,0.41131609966488863,Random Forest
+Iraq,2021,0,0,0.48671091893256363,Random Forest
+Jamaica,2018,0,0,0.48607714756240133,Random Forest
+Jamaica,2019,0,1,0.5073784125845979,Random Forest
+Jamaica,2020,0,1,0.5662630742798975,Random Forest
+Jamaica,2021,0,0,0.22437551263997857,Random Forest
+Jordan,2018,0,1,0.60042599243946,Random Forest
+Jordan,2019,0,0,0.458725885812799,Random Forest
+Jordan,2020,0,0,0.42748268552507845,Random Forest
+Jordan,2021,0,0,0.3165056565650451,Random Forest
+Kazakhstan,2018,0,0,0.2955379100492174,Random Forest
+Kazakhstan,2019,0,0,0.32534019842908596,Random Forest
+Kazakhstan,2020,0,1,0.5195355182063214,Random Forest
+Kazakhstan,2021,0,0,0.36705853388312093,Random Forest
+Kenya,2018,0,0,0.22079503048443722,Random Forest
+Kenya,2019,0,0,0.2925865905075505,Random Forest
+Kenya,2020,0,1,0.5091763063138163,Random Forest
+Kenya,2021,0,0,0.282883763658537,Random Forest
+Kuwait,2018,0,0,0.23468046220931826,Random Forest
+Kuwait,2019,0,0,0.21486835343789512,Random Forest
+Kuwait,2020,0,0,0.2698136740013178,Random Forest
+Kuwait,2021,0,0,0.2318814998537362,Random Forest
+Kyrgyz Republic,2018,0,0,0.3126558373843108,Random Forest
+Kyrgyz Republic,2019,0,0,0.31982217853398387,Random Forest
+Kyrgyz Republic,2020,0,1,0.5665596376359596,Random Forest
+Kyrgyz Republic,2021,0,0,0.3280088934700102,Random Forest
+Lao PDR,2018,0,0,0.17185390713258877,Random Forest
+Lao PDR,2019,0,0,0.21189541224346373,Random Forest
+Lao PDR,2020,0,0,0.2746770232576272,Random Forest
+Lao PDR,2021,0,0,0.2474567031346659,Random Forest
+Lebanon,2018,1,1,0.5143200887254717,Random Forest
+Lebanon,2019,1,0,0.4098819715774704,Random Forest
+Lebanon,2020,0,0,0.3458356063897747,Random Forest
+Lebanon,2021,0,0,0.3593981279045015,Random Forest
+Malaysia,2018,0,0,0.28420136280064096,Random Forest
+Malaysia,2019,0,0,0.28933780260424097,Random Forest
+Malaysia,2020,1,0,0.4103119732892581,Random Forest
+Malaysia,2021,0,1,0.5478035249102526,Random Forest
+Maldives,2018,0,0,0.31370475372817275,Random Forest
+Maldives,2019,0,0,0.3718484211294435,Random Forest
+Maldives,2020,0,1,0.5260976665055025,Random Forest
+Maldives,2021,0,0,0.3867327530441455,Random Forest
+Mexico,2018,0,0,0.216252390831949,Random Forest
+Mexico,2019,0,0,0.207787726827144,Random Forest
+Mexico,2020,0,0,0.2548386914906749,Random Forest
+Mexico,2021,0,0,0.13849155027229737,Random Forest
+Moldova,2018,0,0,0.22687131154687856,Random Forest
+Moldova,2019,0,0,0.257820763681044,Random Forest
+Moldova,2020,0,0,0.30058764001815325,Random Forest
+Moldova,2021,1,0,0.20161327705742704,Random Forest
+Mongolia,2018,0,0,0.297806375781867,Random Forest
+Mongolia,2019,0,0,0.38392361150876114,Random Forest
+Mongolia,2020,0,1,0.517563613412599,Random Forest
+Mongolia,2021,0,1,0.5992843089599205,Random Forest
+Morocco,2018,0,0,0.3953825416172936,Random Forest
+Morocco,2019,0,0,0.44735894877045673,Random Forest
+Morocco,2020,0,0,0.49798456248689393,Random Forest
+Morocco,2021,0,0,0.24208600734037353,Random Forest
+Myanmar,2018,0,0,0.16158306825795807,Random Forest
+Myanmar,2019,0,0,0.21371865157794004,Random Forest
+Myanmar,2020,0,0,0.29370454354129305,Random Forest
+Myanmar,2021,0,0,0.2735201562475565,Random Forest
+Nepal,2018,0,0,0.36695112460835966,Random Forest
+Nepal,2019,0,0,0.44511339844203596,Random Forest
+Nepal,2020,0,1,0.5877378803001898,Random Forest
+Nepal,2021,0,0,0.4495950626751546,Random Forest
+Nigeria,2018,0,0,0.4218235427306183,Random Forest
+Nigeria,2019,1,0,0.4660035216575555,Random Forest
+Nigeria,2020,0,1,0.5535822797629742,Random Forest
+Nigeria,2021,0,1,0.5075292810708829,Random Forest
+Oman,2018,0,0,0.3038366266318385,Random Forest
+Oman,2019,0,0,0.2371977312706296,Random Forest
+Oman,2020,0,0,0.3040554745817892,Random Forest
+Oman,2021,0,0,0.24708009906018955,Random Forest
+Pakistan,2018,1,0,0.2499149538407363,Random Forest
+Pakistan,2019,1,0,0.4901770867336084,Random Forest
+Pakistan,2020,0,1,0.5807063282073218,Random Forest
+Pakistan,2021,0,0,0.4064694451751103,Random Forest
+Papua New Guinea,2018,0,0,0.2850158231501922,Random Forest
+Papua New Guinea,2019,0,0,0.2000237245071649,Random Forest
+Papua New Guinea,2020,0,0,0.18760231884335754,Random Forest
+Papua New Guinea,2021,0,0,0.2359542637361316,Random Forest
+Philippines,2018,0,0,0.2803361843931324,Random Forest
+Philippines,2019,0,0,0.2903963997789769,Random Forest
+Philippines,2020,1,0,0.34067148559684785,Random Forest
+Philippines,2021,0,0,0.2640806644824494,Random Forest
+Qatar,2018,0,0,0.2692616606769196,Random Forest
+Qatar,2019,0,0,0.18886038890272122,Random Forest
+Qatar,2020,0,0,0.24880572457238026,Random Forest
+Qatar,2021,0,0,0.2728028492720842,Random Forest
+Samoa,2018,0,1,0.5451905047604401,Random Forest
+Samoa,2019,0,0,0.3164561891410715,Random Forest
+Samoa,2020,0,0,0.37875467868262436,Random Forest
+Samoa,2021,0,1,0.6018380659390468,Random Forest
+Senegal,2018,0,0,0.37516860411795266,Random Forest
+Senegal,2019,1,0,0.45983880315529735,Random Forest
+Senegal,2020,0,0,0.4387751754702588,Random Forest
+Senegal,2021,0,0,0.28479262841445213,Random Forest
+Serbia,2018,0,0,0.11921935323376341,Random Forest
+Serbia,2019,0,0,0.1399129308302398,Random Forest
+Serbia,2020,0,0,0.21217612621948667,Random Forest
+Serbia,2021,0,0,0.15656634908582368,Random Forest
+South Africa,2018,0,0,0.4767628545606023,Random Forest
+South Africa,2019,0,0,0.4333846104800008,Random Forest
+South Africa,2020,0,0,0.4008149788467521,Random Forest
+South Africa,2021,0,0,0.3236999158930812,Random Forest
+Syrian Arab Republic,2018,0,0,0.20768610620987918,Random Forest
+Syrian Arab Republic,2019,0,0,0.3327883056335239,Random Forest
+Syrian Arab Republic,2020,0,0,0.39556471480710115,Random Forest
+Syrian Arab Republic,2021,0,0,0.35979210180231314,Random Forest
+Tajikistan,2018,0,0,0.22179435619898513,Random Forest
+Tajikistan,2019,0,0,0.2848675826263923,Random Forest
+Tajikistan,2020,0,0,0.39630953507689304,Random Forest
+Tajikistan,2021,0,0,0.3544982196427811,Random Forest
+Tanzania,2018,0,0,0.18757431933930482,Random Forest
+Tanzania,2019,0,0,0.23267036086753212,Random Forest
+Tanzania,2020,0,0,0.2901053502065667,Random Forest
+Tanzania,2021,0,0,0.23130860036746995,Random Forest
+Thailand,2018,0,0,0.2729593089458688,Random Forest
+Thailand,2019,0,0,0.3094195572406795,Random Forest
+Thailand,2020,0,0,0.30985382942985423,Random Forest
+Thailand,2021,0,0,0.32823586779792874,Random Forest
+Tonga,2018,0,0,0.26235024045176136,Random Forest
+Tonga,2019,0,0,0.2321196137448979,Random Forest
+Tonga,2020,0,0,0.17050834816339538,Random Forest
+Tonga,2021,0,0,0.2206268356722381,Random Forest
+Tunisia,2018,1,0,0.48147850578130064,Random Forest
+Tunisia,2019,1,1,0.5972158861835297,Random Forest
+Tunisia,2020,0,1,0.5792720731436598,Random Forest
+Tunisia,2021,0,0,0.2843852984226315,Random Forest
+Turkiye,2018,0,0,0.20812261964865364,Random Forest
+Turkiye,2019,0,0,0.19669928376326212,Random Forest
+Turkiye,2020,0,0,0.22128608200519248,Random Forest
+Turkiye,2021,0,0,0.13905208870629823,Random Forest
+Ukraine,2018,0,0,0.34723601730177006,Random Forest
+Ukraine,2019,0,0,0.3794805515568287,Random Forest
+Ukraine,2020,0,0,0.3534574077564854,Random Forest
+Ukraine,2021,0,0,0.3763876870557401,Random Forest
+Viet Nam,2018,0,0,0.25345440904491967,Random Forest
+Viet Nam,2019,0,0,0.21265437351675098,Random Forest
+Viet Nam,2020,0,0,0.3092971453545367,Random Forest
+Viet Nam,2021,0,0,0.3249972616809069,Random Forest
+West Bank and Gaza,2018,0,0,0.42833247469081015,Random Forest
+West Bank and Gaza,2019,0,0,0.3931514120545204,Random Forest
+West Bank and Gaza,2020,0,0,0.3657618286964573,Random Forest
+West Bank and Gaza,2021,0,0,0.2682326488170182,Random Forest
+"Yemen, Rep.",2018,0,0,0.33244104705955113,Random Forest
+"Yemen, Rep.",2019,1,0,0.36266556914556086,Random Forest
+"Yemen, Rep.",2020,1,0,0.47149390998746715,Random Forest
+"Yemen, Rep.",2021,0,0,0.3629716730437466,Random Forest
